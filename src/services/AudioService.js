@@ -24,6 +24,7 @@ class AudioService {
         // Debounce timestamps for hover/graph sounds
         this.lastTickTime = 0;
         this.lastSpatialTime = 0;
+        this.isMobileDevice = false;
 
         // Generative ambient timers & progression state
         this.chordTimer = null;
@@ -83,44 +84,93 @@ class AudioService {
         }
 
         try {
-            this.ctx = new AudioContextClass();
+            this.isMobileDevice =
+                /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '') ||
+                Boolean(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+
+            // Use 'playback' latencyHint for a larger audio buffer that prevents crackles on Android/mobile
+            try {
+                this.ctx = new AudioContextClass({ latencyHint: 'playback' });
+            } catch {
+                this.ctx = new AudioContextClass();
+            }
             const now = this.ctx.currentTime;
 
-            // Master bus: masterGain -> soft studio limiter -> destination
+            // Master bus: masterGain -> subsonic HPF (45Hz) -> soft studio limiter -> destination
             this.masterGain = this.ctx.createGain();
             this.masterGain.gain.setValueAtTime(
                 this.mode === 'silent' || document.hidden ? 0.0001 : 1.0,
                 now
             );
 
+            const masterHighpass = this.ctx.createBiquadFilter();
+            masterHighpass.type = 'highpass';
+            masterHighpass.frequency.setValueAtTime(this.isMobileDevice ? 55 : 40, now);
+
             this.masterCompressor = this.ctx.createDynamicsCompressor();
-            this.masterCompressor.threshold.setValueAtTime(-10, now);
-            this.masterCompressor.knee.setValueAtTime(12, now);
+            this.masterCompressor.threshold.setValueAtTime(-12, now);
+            this.masterCompressor.knee.setValueAtTime(14, now);
             this.masterCompressor.ratio.setValueAtTime(6, now);
             this.masterCompressor.attack.setValueAtTime(0.005, now);
-            this.masterCompressor.release.setValueAtTime(0.15, now);
+            this.masterCompressor.release.setValueAtTime(0.16, now);
 
-            this.masterGain.connect(this.masterCompressor);
+            this.masterGain.connect(masterHighpass);
+            masterHighpass.connect(this.masterCompressor);
             this.masterCompressor.connect(this.ctx.destination);
 
-            // Procedural Stereo Reverb bus
+            // Spatial Reverb bus:
+            // - Mobile: ultra-lightweight dual-tap stereo diffusion network (zero FFT overhead, no underruns)
+            // - Desktop: procedural stereo ConvolverNode (1.7s lush plate/hall)
             this.reverbSend = this.ctx.createGain();
             this.reverbSend.gain.setValueAtTime(1.0, now);
 
-            const convolver = this.ctx.createConvolver();
-            convolver.buffer = this.createReverbImpulse(2.4, 2.8);
+            if (this.isMobileDevice) {
+                const diffDelayL = this.ctx.createDelay(0.2);
+                const diffDelayR = this.ctx.createDelay(0.2);
+                diffDelayL.delayTime.setValueAtTime(0.037, now);
+                diffDelayR.delayTime.setValueAtTime(0.061, now);
 
-            const reverbTone = this.ctx.createBiquadFilter();
-            reverbTone.type = 'lowpass';
-            reverbTone.frequency.setValueAtTime(2400, now);
+                const diffFbL = this.ctx.createGain();
+                const diffFbR = this.ctx.createGain();
+                diffFbL.gain.setValueAtTime(0.38, now);
+                diffFbR.gain.setValueAtTime(0.38, now);
 
-            const reverbWet = this.ctx.createGain();
-            reverbWet.gain.setValueAtTime(0.26, now);
+                const diffFilter = this.ctx.createBiquadFilter();
+                diffFilter.type = 'lowpass';
+                diffFilter.frequency.setValueAtTime(1800, now);
 
-            this.reverbSend.connect(convolver);
-            convolver.connect(reverbTone);
-            reverbTone.connect(reverbWet);
-            reverbWet.connect(this.masterGain);
+                const diffWet = this.ctx.createGain();
+                diffWet.gain.setValueAtTime(0.24, now);
+
+                this.reverbSend.connect(diffFilter);
+                diffFilter.connect(diffDelayL);
+                diffFilter.connect(diffDelayR);
+
+                // Cross-coupled feedback for smooth stereo bloom
+                diffDelayL.connect(diffFbL);
+                diffFbL.connect(diffDelayR);
+                diffDelayR.connect(diffFbR);
+                diffFbR.connect(diffDelayL);
+
+                diffDelayL.connect(diffWet);
+                diffDelayR.connect(diffWet);
+                diffWet.connect(this.masterGain);
+            } else {
+                const convolver = this.ctx.createConvolver();
+                convolver.buffer = this.createReverbImpulse(1.7, 2.8);
+
+                const reverbTone = this.ctx.createBiquadFilter();
+                reverbTone.type = 'lowpass';
+                reverbTone.frequency.setValueAtTime(2400, now);
+
+                const reverbWet = this.ctx.createGain();
+                reverbWet.gain.setValueAtTime(0.26, now);
+
+                this.reverbSend.connect(convolver);
+                convolver.connect(reverbTone);
+                reverbTone.connect(reverbWet);
+                reverbWet.connect(this.masterGain);
+            }
 
             // Analog Tape-style Delay loop (filtered feedback so repeats darken naturally)
             this.delayInput = this.ctx.createGain();
@@ -461,9 +511,9 @@ class AudioService {
         osc2.start(now);
         lfo.start(now);
 
-        // Smooth fade-in to subtle ambient level
+        // Smooth fade-in to subtle ambient level (slightly gentler on mobile speakers)
         droneGain.gain.cancelScheduledValues(now);
-        droneGain.gain.setTargetAtTime(0.095, now, 1.8);
+        droneGain.gain.setTargetAtTime(this.isMobileDevice ? 0.075 : 0.095, now, 1.8);
 
         // Start generative chord drift + sparse ambient shimmer notes
         this.startGenerativeAmbient();

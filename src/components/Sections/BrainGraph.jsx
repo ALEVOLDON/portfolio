@@ -203,10 +203,24 @@ const postMatchesSelectedTag = (post, selectedTag) => {
   return rawTags.includes(selectedTag.toLowerCase());
 };
 
+const MEDIA_BASE_URL = String(import.meta.env.VITE_MEDIA_BASE_URL || '').trim().replace(/\/+$/, '');
+
 const normalizeMediaUrl = (url) => {
   const clean = String(url || '').trim();
   if (!clean || clean.endsWith('...')) return '';
-  return clean.replace(/^https?:\/\/(www\.)?alevoldon\.com\/media\//i, '/media/');
+  const normalized = clean.replace(/^https?:\/\/(www\.)?alevoldon\.com\/media\//i, '/media/');
+  if (MEDIA_BASE_URL && normalized.startsWith('/media/')) {
+    return `${MEDIA_BASE_URL}${normalized}`;
+  }
+  return normalized;
+};
+
+const rewriteMarkdownMediaUrls = (markdown) => {
+  if (!MEDIA_BASE_URL) return markdown;
+  return String(markdown || '').replace(
+    /(\]\()((?:https?:\/\/(?:www\.)?alevoldon\.com)?\/media\/[^)\s]+)(\))/gi,
+    (_, open, rawUrl, close) => `${open}${normalizeMediaUrl(rawUrl)}${close}`
+  );
 };
 
 const extractPostMedia = (post) => {
@@ -554,9 +568,11 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
     try {
       const displayTitle = resolvePostTitle(selectedPost, t.untitledPost, language);
       const postContent = resolvePostContent(selectedPost, language);
-      const displayContent = stripSyncMetadata(
-        stripHeadingMatchingTitle(postContent, displayTitle)
-      ).replace(/^!\[[^\]]*\]\([^)]+\)\s*/i, '');
+      const displayContent = rewriteMarkdownMediaUrls(
+        stripSyncMetadata(
+          stripHeadingMatchingTitle(postContent, displayTitle)
+        ).replace(/^!\[[^\]]*\]\([^)]+\)\s*/i, '')
+      );
       const rawHtml = marked.parse(displayContent);
       return DOMPurify.sanitize(rawHtml);
     } catch {

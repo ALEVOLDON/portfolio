@@ -101,10 +101,12 @@ export async function handler(event) {
         }
 
         try {
+            const rawIp = event.headers['client-ip'] || event.headers['x-forwarded-for'] || '';
+            const clientIp = String(rawIp).split(',')[0].trim();
             const verification = await verifyTurnstileToken({
                 secretKey: turnstileSecretKey,
                 token: turnstileToken,
-                ip: event.headers['client-ip'] || event.headers['x-forwarded-for'] || ''
+                ip: clientIp
             });
 
             if (!verification.success) {
@@ -122,6 +124,7 @@ export async function handler(event) {
             : `@${telegram}`
         : '';
     const telegramHandle = normalizedTelegram.replace(/^@/, '');
+    const isValidTelegramHandle = /^[a-zA-Z0-9_]{5,32}$/.test(telegramHandle);
     const submittedAt = formatTimestamp();
 
     const text = [
@@ -134,32 +137,38 @@ export async function handler(event) {
         `<b>Time</b>: ${submittedAt} MSK`,
         '',
         '<b>Message</b>',
-        `<blockquote>${escapeHtml(message).replaceAll('\n', '\n')}</blockquote>`
+        `<blockquote>${escapeHtml(message)}</blockquote>`
     ].filter(Boolean).join('\n');
 
-    const response = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-            chat_id: chatId,
-            text,
-            parse_mode: 'HTML',
-            ...(telegramHandle ? {
-                reply_markup: {
-                    inline_keyboard: [
-                        [
-                            {
-                                text: 'Open Telegram',
-                                url: `https://t.me/${telegramHandle}`
-                            }
+    let response;
+    try {
+        response = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                chat_id: chatId,
+                text,
+                parse_mode: 'HTML',
+                ...(isValidTelegramHandle ? {
+                    reply_markup: {
+                        inline_keyboard: [
+                            [
+                                {
+                                    text: 'Open Telegram',
+                                    url: `https://t.me/${telegramHandle}`
+                                }
+                            ]
                         ]
-                    ]
-                }
-            } : {})
-        })
-    });
+                    }
+                } : {})
+            })
+        });
+    } catch (error) {
+        console.error('Telegram API network error:', error);
+        return json({ error: 'Failed to forward message to Telegram.' }, 502);
+    }
 
     if (!response.ok) {
         const errorText = await response.text();

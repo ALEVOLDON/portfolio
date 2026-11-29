@@ -131,12 +131,14 @@ const Contact = ({ language = 'en' }) => {
         };
     }, [siteKey, turnstileEnabled, retryCount]);
 
-    const resetTurnstile = () => {
+    const resetTurnstile = (preserveFeedback = false) => {
         setTurnstileToken('');
         setTurnstileReady(false);
         setTurnstileError(null);
-        setStatus('idle');
-        setFeedback('');
+        if (!preserveFeedback) {
+            setStatus('idle');
+            setFeedback('');
+        }
 
         if (window.turnstile && widgetIdRef.current !== null) {
             try {
@@ -164,21 +166,21 @@ const Contact = ({ language = 'en' }) => {
 
         if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
             setStatus('error');
-            setFeedback('Fill in name, email, and message.');
+            setFeedback(t.fillRequiredMsg);
             return;
         }
 
         if (turnstileEnabled && !turnstileToken) {
             setStatus('error');
-            setFeedback('Complete the spam check before sending.');
+            setFeedback(t.protectLabel);
             return;
         }
 
         if (form.company.trim()) {
             setStatus('success');
-            setFeedback('Message sent.');
+            setFeedback(t.successMsg);
             setForm(INITIAL_FORM);
-            if (turnstileEnabled) resetTurnstile();
+            if (turnstileEnabled) resetTurnstile(true);
             return;
         }
 
@@ -204,18 +206,18 @@ const Contact = ({ language = 'en' }) => {
             const data = await response.json().catch(() => ({}));
 
             if (!response.ok) {
-                throw new Error(data.error || 'Failed to send message.');
+                throw new Error(data.error || t.sendFailedMsg);
             }
 
             setStatus('success');
-            setFeedback('Message sent. I will get it in Telegram.');
+            setFeedback(t.successMsg);
             setForm(INITIAL_FORM);
-            if (turnstileEnabled) resetTurnstile();
+            if (turnstileEnabled) resetTurnstile(true);
         } catch (err) {
             console.error('Failed to send message:', err);
             setStatus('error');
-            setFeedback(err.message || 'Failed to send message.');
-            if (turnstileEnabled) resetTurnstile();
+            setFeedback(err.message || t.sendFailedMsg);
+            if (turnstileEnabled) resetTurnstile(true);
         }
     };
 

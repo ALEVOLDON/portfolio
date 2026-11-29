@@ -248,6 +248,8 @@ export const translations = {
             btnSending: "Sending...",
             successMsg: "Message sent. I will get it in Telegram.",
             errorMsg: "Spam protection failed to load. Refresh and try again.",
+            fillRequiredMsg: "Fill in name, email, and message.",
+            sendFailedMsg: "Failed to send message.",
             turnstileProtected: "Protected by Cloudflare Turnstile."
         },
         controls: {
@@ -539,6 +541,8 @@ export const translations = {
             btnSending: "Отправка...",
             successMsg: "Сообщение отправлено. Я получу его в Telegram.",
             errorMsg: "Проверка на спам не загрузилась. Обновите страницу.",
+            fillRequiredMsg: "Заполните имя, email и сообщение.",
+            sendFailedMsg: "Не удалось отправить сообщение.",
             turnstileProtected: "Защищено Cloudflare Turnstile."
         },
         controls: {

@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useState, useEffect, useRef } from 'react';
+import React, { Suspense, lazy, useState, useEffect, useCallback } from 'react';
 import CustomCursor from './components/UI/CustomCursor';
 import BackgroundControls from './components/UI/BackgroundControls';
 import Navbar from './components/UI/Navbar';
@@ -37,102 +37,97 @@ const getChronoTheme = (hour) => {
   return 'void';                                  // Night (12 AM - 6 AM)
 };
 
+const readStorage = (key, fallback) => {
+  try {
+    const value = localStorage.getItem(key);
+    return value !== null ? value : fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+const readNumberStorage = (key, fallback) => {
+  const raw = readStorage(key, null);
+  if (raw === null) return fallback;
+  const parsed = parseFloat(raw);
+  return Number.isFinite(parsed) ? parsed : fallback;
+};
+
+const writeStorage = (key, value) => {
+  try {
+    localStorage.setItem(key, String(value));
+  } catch {
+    /* ignore storage quota or privacy mode errors */
+  }
+};
+
 const App = () => {
   const { profile, repos, stats, readme, loading } = usePortfolioData();
   const [activeSection, setActiveSection] = useState('home');
   const [language, setLanguage] = useState(() => {
-    try {
-      const saved = localStorage.getItem(LANGUAGE_KEY);
-      return saved === 'ru' || saved === 'en' ? saved : 'en';
-    } catch {
-      return 'en';
-    }
+    const saved = readStorage(LANGUAGE_KEY, 'en');
+    return saved === 'ru' || saved === 'en' ? saved : 'en';
   });
-  const [showBackground, setShowBackground] = useState(true);
-  const [bgMode, setBgMode] = useState(() => {
-    try {
-      return localStorage.getItem(BG_MODE_KEY) || 'video';
-    } catch {
-      return 'video';
-    }
-  });
-  const [avatarMode, setAvatarMode] = useState(() => {
-    try {
-      return localStorage.getItem(AVATAR_MODE_KEY) || 'video';
-    } catch {
-      return 'video';
-    }
-  });
-  const [bgConfig, setBgConfig] = useState(() => {
-    const storedTheme = localStorage.getItem('theme') || 'cyber';
-    const storedBrightness = localStorage.getItem('themeBrightness') ? parseFloat(localStorage.getItem('themeBrightness')) : 1.0;
-    const storedSpeed = localStorage.getItem('themeSpeed') ? parseFloat(localStorage.getItem('themeSpeed')) : 1.0;
-    const storedQuality = localStorage.getItem('themeQuality') || 'balanced';
-    return {
-      brightness: storedBrightness,
-      speed: storedSpeed,
-      theme: storedTheme,
-      quality: storedQuality
-    };
-  });
-  const [themeMode, setThemeMode] = useState(() => {
-    return localStorage.getItem('themeMode') || 'manual';
-  });
+  const [bgMode, setBgMode] = useState(() => readStorage(BG_MODE_KEY, 'video'));
+  const [avatarMode, setAvatarMode] = useState(() => readStorage(AVATAR_MODE_KEY, 'video'));
+  const [bgConfig, setBgConfigState] = useState(() => ({
+    brightness: readNumberStorage('themeBrightness', 1.0),
+    speed: readNumberStorage('themeSpeed', 1.0),
+    theme: readStorage('theme', 'cyber'),
+    quality: readStorage('themeQuality', 'balanced')
+  }));
+  const [themeMode, setThemeMode] = useState(() => readStorage('themeMode', 'manual'));
   const [cycleProgress, setCycleProgress] = useState(0);
   const [showSynth, setShowSynth] = useState(false);
 
-  const isFirstThemeRender = useRef(true);
-  const prevThemeRef = useRef(bgConfig.theme);
-
-  // Persistence hooks
-  useEffect(() => {
-    localStorage.setItem('theme', bgConfig.theme);
-  }, [bgConfig.theme]);
-
-  useEffect(() => {
-    localStorage.setItem('themeBrightness', bgConfig.brightness);
-  }, [bgConfig.brightness]);
-
-  useEffect(() => {
-    localStorage.setItem('themeSpeed', bgConfig.speed);
-  }, [bgConfig.speed]);
-
-  useEffect(() => {
-    localStorage.setItem('themeQuality', bgConfig.quality);
-  }, [bgConfig.quality]);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(BG_MODE_KEY, bgMode);
-    } catch {
-      /* ignore */
-    }
-  }, [bgMode]);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(AVATAR_MODE_KEY, avatarMode);
-    } catch {
-      /* ignore */
-    }
-  }, [avatarMode]);
-
-  useEffect(() => {
-    localStorage.setItem('themeMode', themeMode);
-  }, [themeMode]);
-
-  // When theme changes:
-  // - Cyber theme: switch background mode to 'video' and avatar mode to 'video'
-  // - Other themes (solar, emerald, void): switch background mode to 'shader' and avatar mode to '3d'
-  useEffect(() => {
-    if (bgConfig.theme === 'cyber') {
+  const syncModesForTheme = useCallback((nextTheme) => {
+    if (nextTheme === 'cyber') {
       setBgMode('video');
       setAvatarMode('video');
     } else {
       setBgMode('shader');
       setAvatarMode('3d');
     }
+  }, []);
+
+  const setBgConfig = useCallback((updater) => {
+    setBgConfigState((prev) => {
+      const next = typeof updater === 'function' ? updater(prev) : updater;
+      if (next?.theme && next.theme !== prev.theme) {
+        syncModesForTheme(next.theme);
+      }
+      return next;
+    });
+  }, [syncModesForTheme]);
+
+  // Persistence hooks
+  useEffect(() => {
+    writeStorage('theme', bgConfig.theme);
   }, [bgConfig.theme]);
+
+  useEffect(() => {
+    writeStorage('themeBrightness', bgConfig.brightness);
+  }, [bgConfig.brightness]);
+
+  useEffect(() => {
+    writeStorage('themeSpeed', bgConfig.speed);
+  }, [bgConfig.speed]);
+
+  useEffect(() => {
+    writeStorage('themeQuality', bgConfig.quality);
+  }, [bgConfig.quality]);
+
+  useEffect(() => {
+    writeStorage(BG_MODE_KEY, bgMode);
+  }, [bgMode]);
+
+  useEffect(() => {
+    writeStorage(AVATAR_MODE_KEY, avatarMode);
+  }, [avatarMode]);
+
+  useEffect(() => {
+    writeStorage('themeMode', themeMode);
+  }, [themeMode]);
 
   // Chrono Sync logic
   useEffect(() => {
@@ -150,7 +145,7 @@ const App = () => {
     const interval = setInterval(updateChronoTheme, 10000); // Check every 10 seconds
 
     return () => clearInterval(interval);
-  }, [themeMode, bgConfig.theme]);
+  }, [themeMode, bgConfig.theme, setBgConfig]);
 
   // Matrix Cycle logic
   useEffect(() => {
@@ -177,7 +172,7 @@ const App = () => {
     }, intervalTime);
 
     return () => clearInterval(timer);
-  }, [themeMode]);
+  }, [themeMode, setBgConfig]);
 
   // Removed pointermove/scroll listeners so background loads immediately
 
@@ -270,14 +265,10 @@ const App = () => {
       />
       {showSynth && <ModularSynth onClose={() => setShowSynth(false)} />}
       <Suspense fallback={<StaticBackground />}>
-        {showBackground ? (
-          bgMode === 'video' ? (
-            <VideoBackground brightness={bgConfig.brightness} />
-          ) : (
-            <PlasmaBackground key={bgConfig.theme} {...bgConfig} />
-          )
+        {bgMode === 'video' ? (
+          <VideoBackground brightness={bgConfig.brightness} />
         ) : (
-          <StaticBackground />
+          <PlasmaBackground key={bgConfig.theme} {...bgConfig} />
         )}
       </Suspense>
       <div className="cyber-grid-overlay" />

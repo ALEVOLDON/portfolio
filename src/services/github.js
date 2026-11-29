@@ -13,24 +13,6 @@ export const FALLBACK_README = "# Hello World\n\nI am a full-stack developer pas
 const CACHE_KEY = 'portfolio-cache-v3';
 const CACHE_TTL_MS = 15 * 60 * 1000;
 
-const PINNED_REPO_NAMES = [
-  'jukrainian',
-  'habit-tracker',
-  'sc_liked_to_playlist_web',
-  'acid-synth',
-  'Smart-Daw-Landing-React',
-  'CineBlocker'
-];
-
-const REPO_IMAGE_MAP = {
-  'jukrainian': "/projects/jukrainian.png",
-  'habit-tracker': "/projects/habit-tracker.png",
-  'acid-synth': "/projects/acid-synth.png",
-  'sc_liked_to_playlist_web': "/projects/sc_liked_to_playlist_web.png",
-  'Smart-Daw-Landing-React': "/projects/Smart-Daw-Landing-React.png",
-  'CineBlocker': "/projects/CineBlocker.png"
-};
-
 const isRateLimited = (response) => {
   if (!response) return false;
   if (response.status === 429) return true;
@@ -186,7 +168,7 @@ export const fetchPortfolioData = async (username, cachedData = null) => {
       pinnedRepos = reposForStats
         .filter((repo) => !repo.fork && repo.name.toLowerCase() !== username.toLowerCase())
         .slice(0, 6)
-        .map((repo) => ({ ...repo, image: REPO_IMAGE_MAP[repo.name] || null }));
+        .map((repo) => ({ ...repo, image: null }));
     } else if (isRateLimited(statsRes)) {
       rateLimited = true;
     }

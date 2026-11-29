@@ -2,7 +2,11 @@ class AudioService {
     constructor() {
         this.ctx = null;
         // Modes: 'silent', 'ui', 'immersive'
-        this.mode = localStorage.getItem('audioMode') || 'silent';
+        try {
+            this.mode = localStorage.getItem('audioMode') || 'silent';
+        } catch {
+            this.mode = 'silent';
+        }
         this.theme = 'cyber'; // Default visual theme
         
         // Web Audio nodes
@@ -111,7 +115,11 @@ class AudioService {
         
         console.log(`AudioService: Mode changing from "${this.mode}" to "${newMode}"`);
         this.mode = newMode;
-        localStorage.setItem('audioMode', newMode);
+        try {
+            localStorage.setItem('audioMode', newMode);
+        } catch {
+            /* ignore */
+        }
         
         // Dispatch custom event to notify React components of state changes
         window.dispatchEvent(new CustomEvent('audioModeChanged', { detail: newMode }));

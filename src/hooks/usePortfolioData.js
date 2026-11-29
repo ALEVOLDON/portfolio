@@ -58,8 +58,17 @@ export const usePortfolioData = () => {
       }
     };
 
+    let hasTriggered = false;
+    const removeInteractionListeners = () => {
+      window.removeEventListener('pointermove', scheduleSync);
+      window.removeEventListener('scroll', scheduleSync);
+      window.removeEventListener('keydown', scheduleSync);
+    };
+
     const scheduleSync = () => {
-      if (cancelled) return;
+      if (cancelled || hasTriggered) return;
+      hasTriggered = true;
+      removeInteractionListeners();
       loadPortfolio();
     };
 
@@ -69,9 +78,7 @@ export const usePortfolioData = () => {
 
     return () => {
       cancelled = true;
-      window.removeEventListener('pointermove', scheduleSync);
-      window.removeEventListener('scroll', scheduleSync);
-      window.removeEventListener('keydown', scheduleSync);
+      removeInteractionListeners();
     };
   }, []);
 

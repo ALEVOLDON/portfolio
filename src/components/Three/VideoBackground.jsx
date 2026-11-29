@@ -8,6 +8,7 @@ import React, { useEffect, useRef, useState } from 'react';
 const VideoBackground = ({ brightness = 1.0 }) => {
   const videoRef1 = useRef(null);
   const videoRef2 = useRef(null);
+  const activeVideoRef = useRef(1);
   const [activeVideo, setActiveVideo] = useState(1);
 
   useEffect(() => {
@@ -19,22 +20,27 @@ const VideoBackground = ({ brightness = 1.0 }) => {
     v2.muted = true; v2.playsInline = true;
 
     // Crossfade duration in seconds
-    const fadeDuration = 2.0; 
+    const fadeDuration = 2.0;
 
     const handleTimeUpdate = (e) => {
       const video = e.target;
+      const isCurrentActive = (video === v1 && activeVideoRef.current === 1) || (video === v2 && activeVideoRef.current === 2);
+      if (!isCurrentActive) return;
+
       const otherVideo = video === v1 ? v2 : v1;
-      
+
       // If we are within `fadeDuration` seconds of the end, start the other video
       if (video.duration && video.currentTime >= video.duration - fadeDuration && otherVideo.paused) {
+        const nextActive = video === v1 ? 2 : 1;
+        activeVideoRef.current = nextActive;
         otherVideo.currentTime = 0;
         otherVideo.play().catch(() => {});
-        setActiveVideo(video === v1 ? 2 : 1);
+        setActiveVideo(nextActive);
       }
     };
 
     const tryPlay = () => {
-      const activeV = activeVideo === 1 ? v1 : v2;
+      const activeV = activeVideoRef.current === 1 ? v1 : v2;
       activeV.play().catch(() => {});
     };
 
@@ -60,7 +66,7 @@ const VideoBackground = ({ brightness = 1.0 }) => {
       v1.pause();
       v2.pause();
     };
-  }, [activeVideo]);
+  }, []);
 
   // Higher brightness → slightly less dark overlay; floor keeps text readable
   const overlayAlpha = Math.min(0.72, Math.max(0.35, 0.78 - brightness * 0.28));

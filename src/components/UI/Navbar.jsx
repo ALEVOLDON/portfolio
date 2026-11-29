@@ -7,7 +7,13 @@ const Navbar = ({ activeSection, scrollTo, language, setLanguage }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [isScrolled, setIsScrolled] = useState(false);
     const [audioMode, setAudioMode] = useState(AudioService.mode);
-    const [prevActiveMode, setPrevActiveMode] = useState(localStorage.getItem('prevActiveAudioMode') || 'immersive');
+    const [prevActiveMode, setPrevActiveMode] = useState(() => {
+        try {
+            return localStorage.getItem('prevActiveAudioMode') || 'immersive';
+        } catch {
+            return 'immersive';
+        }
+    });
     const navItems = ['Home', 'Create', 'Projects', 'About', 'Brain', 'Contact'];
 
     const containerRef = useRef(null);
@@ -29,7 +35,11 @@ const Navbar = ({ activeSection, scrollTo, language, setLanguage }) => {
             setAudioMode(newMode);
             if (newMode !== 'silent') {
                 setPrevActiveMode(newMode);
-                localStorage.setItem('prevActiveAudioMode', newMode);
+                try {
+                    localStorage.setItem('prevActiveAudioMode', newMode);
+                } catch {
+                    /* ignore */
+                }
             }
         };
         window.addEventListener('audioModeChanged', handleModeChange);

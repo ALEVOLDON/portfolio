@@ -51,8 +51,11 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
     }
   }, [theme]);
 
+  const themeColorsRef = useRef(themeColors);
+
   // Live theme color updater — updates Three.js lights & materials without scene disposal
   useEffect(() => {
+    themeColorsRef.current = themeColors;
     const objs = themeObjectsRef.current;
     if (objs.rimLight) objs.rimLight.color.set(themeColors.secondaryHex);
     if (objs.rimPrimary) objs.rimPrimary.color.set(themeColors.primaryHex);
@@ -134,12 +137,13 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
       scene.add(fillLight);
 
       // Thin site-color rims (edge fire, not body tint)
+      const initialColors = themeColorsRef.current;
       rimBaseIntensity = 1.15;
-      rimLight = new THREE.DirectionalLight(themeColors.secondaryHex, rimBaseIntensity);
+      rimLight = new THREE.DirectionalLight(initialColors.secondaryHex, rimBaseIntensity);
       rimLight.position.set(-3.2, 2.6, -4.0);
       scene.add(rimLight);
 
-      const rimPrimary = new THREE.DirectionalLight(themeColors.primaryHex, 1.05);
+      const rimPrimary = new THREE.DirectionalLight(initialColors.primaryHex, 1.05);
       rimPrimary.position.set(3.8, 1.2, -2.6);
       scene.add(rimPrimary);
 
@@ -155,11 +159,11 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
       scene.add(pointLight);
 
       // Tiny colored edge fire (primary / secondary)
-      accentPoint = new THREE.PointLight(themeColors.primaryHex, 0.7, 8, 2.2);
+      accentPoint = new THREE.PointLight(initialColors.primaryHex, 0.7, 8, 2.2);
       accentPoint.position.set(1.35, 0.7, 1.6);
       scene.add(accentPoint);
 
-      const secondaryGlint = new THREE.PointLight(themeColors.secondaryHex, 0.65, 8, 2.2);
+      const secondaryGlint = new THREE.PointLight(initialColors.secondaryHex, 0.65, 8, 2.2);
       secondaryGlint.position.set(-1.35, 0.55, 1.5);
       scene.add(secondaryGlint);
 
@@ -192,8 +196,8 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
       addEnvPanel(0xf8fafc, 1.5, 6.2, -3, 4, 0.5);
       addEnvPanel(0xffffff, -4.5, 2, -2, 0.5, 3);
       // Small site-color fire in the reflections only
-      addEnvPanel(themeColors.primaryHex, 5.6, 1.5, 2.0, 1.6, 2.4);
-      addEnvPanel(themeColors.secondaryHex, -5.6, 1.8, 1.0, 1.6, 2.4);
+      addEnvPanel(initialColors.primaryHex, 5.6, 1.5, 2.0, 1.6, 2.4);
+      addEnvPanel(initialColors.secondaryHex, -5.6, 1.8, 1.0, 1.6, 2.4);
       addEnvPanel(0x000000, 0, -5, 0, 18, 10);
       addEnvPanel(0x000000, 0, 0, 8, 14, 10);
       const envMap = pmrem.fromScene(envScene, 0.018).texture;
@@ -212,7 +216,7 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
 
       const ringGeom = new THREE.RingGeometry(1.42, 1.44, 64);
       const ringMat = new THREE.MeshBasicMaterial({
-        color: themeColors.primaryHex,
+        color: initialColors.primaryHex,
         transparent: true,
         opacity: 0.45,
         side: THREE.DoubleSide,
@@ -225,7 +229,7 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
       // Technical dotted / wireframe ring
       const dotRingGeom = new THREE.RingGeometry(1.5, 1.51, 32);
       const dotRingMat = new THREE.MeshBasicMaterial({
-        color: themeColors.secondaryHex,
+        color: initialColors.secondaryHex,
         transparent: true,
         opacity: 0.35,
         wireframe: true,
@@ -239,7 +243,7 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
       // Thin outermost scan ring
       const scanRingGeom = new THREE.RingGeometry(1.58, 1.59, 64);
       const scanRingMat = new THREE.MeshBasicMaterial({
-        color: themeColors.primaryHex,
+        color: initialColors.primaryHex,
         transparent: true,
         opacity: 0.25,
         side: THREE.DoubleSide,

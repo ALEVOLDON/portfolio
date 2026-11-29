@@ -1,3 +1,5 @@
+const PENTATONIC_RATIOS = [1, 1.2, 1.3333, 1.5, 1.8, 2.0, 2.4];
+
 class AudioService {
     constructor() {
         this.ctx = null;
@@ -7,78 +9,178 @@ class AudioService {
         } catch {
             this.mode = 'silent';
         }
-        this.theme = 'cyber'; // Default visual theme
-        
+        this.theme = 'cyber';
+
         // Web Audio nodes
         this.ambientDrone = null;
         this.masterGain = null;
+        this.masterCompressor = null;
+        this.delayInput = null;
         this.delayNode = null;
         this.delayFeedback = null;
+        this.reverbSend = null;
         this.initialized = false;
-        
+
+        // Debounce timestamps for hover/graph sounds
+        this.lastTickTime = 0;
+        this.lastSpatialTime = 0;
+
+        // Generative ambient timers & progression state
+        this.chordTimer = null;
+        this.shimmerTimer = null;
+        this.chordStep = 0;
+        this.lastShimmerIndex = -1;
+
         // Synth parameters (default values, modifiable via Eurorack panel)
         this.synthParams = {
             vcoTune: 55.0,        // 50Hz to 150Hz
             vcoInterval: 1.5,     // 1.0 to 2.0 (1.5 = perfect fifth)
-            vcfCutoff: 130.0,     // 80Hz to 600Hz
-            vcfReso: 0.8,         // 0.5 to 7.0 (Q-factor)
-            lfoRate: 0.05,        // 0.01Hz to 1.5Hz
-            lfoDepth: 35.0,       // 10Hz to 300Hz
-            delayTime: 0.3,       // 0.0s to 1.0s
-            delayFeedback: 0.4    // 0.0 to 0.85
+            vcfCutoff: 240.0,     // 80Hz to 600Hz
+            vcfReso: 1.4,         // 0.5 to 7.0 (Q-factor)
+            lfoRate: 0.06,        // 0.01Hz to 1.5Hz
+            lfoDepth: 85.0,       // 10Hz to 300Hz
+            delayTime: 0.34,      // 0.0s to 1.0s
+            delayFeedback: 0.42   // 0.0 to 0.85
         };
-        
+
         this.isSynthTweaked = false;
-        
-        // Interaction listener
+
+        // Listeners
         this.resumeListener = this.resumeContext.bind(this);
+        this.visibilityListener = this.handleVisibilityChange.bind(this);
     }
-    
+
+    // Generate a warm, dark procedural stereo impulse response (0 KB external assets)
+    createReverbImpulse(duration = 2.4, decay = 2.8) {
+        const sampleRate = this.ctx.sampleRate;
+        const length = Math.floor(sampleRate * duration);
+        const impulse = this.ctx.createBuffer(2, length, sampleRate);
+
+        for (let channel = 0; channel < 2; channel++) {
+            const data = impulse.getChannelData(channel);
+            let lastOut = 0;
+            for (let i = 0; i < length; i++) {
+                const progress = i / length;
+                // Gentle fade-in over first 15ms to avoid pre-ringing click, exponential tail
+                const attack = Math.min(1, i / (sampleRate * 0.015));
+                const env = attack * Math.pow(1 - progress, decay);
+                const white = Math.random() * 2 - 1;
+                // Simple 1-pole lowpass damping for warm plate/hall tail
+                lastOut = lastOut * 0.65 + white * 0.35;
+                data[i] = lastOut * env * 0.55;
+            }
+        }
+        return impulse;
+    }
+
     // Initialize context on first user interaction
     init() {
         if (this.initialized) return;
-        
-        const AudioContext = window.AudioContext || window.webkitAudioContext;
-        if (!AudioContext) {
-            console.warn("AudioService: Web Audio API not supported in this browser.");
+
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) {
             return;
         }
-        
+
         try {
-            this.ctx = new AudioContext();
-            
-            // Create master gain node
+            this.ctx = new AudioContextClass();
+            const now = this.ctx.currentTime;
+
+            // Master bus: masterGain -> soft studio limiter -> destination
             this.masterGain = this.ctx.createGain();
-            this.masterGain.gain.setValueAtTime(this.mode === 'silent' ? 0.0001 : 1.0, this.ctx.currentTime);
-            this.masterGain.connect(this.ctx.destination);
-            
-            // Create global delay node and feedback loop
-            this.delayNode = this.ctx.createDelay(1.0); // 1.0s max delay
+            this.masterGain.gain.setValueAtTime(
+                this.mode === 'silent' || document.hidden ? 0.0001 : 1.0,
+                now
+            );
+
+            this.masterCompressor = this.ctx.createDynamicsCompressor();
+            this.masterCompressor.threshold.setValueAtTime(-10, now);
+            this.masterCompressor.knee.setValueAtTime(12, now);
+            this.masterCompressor.ratio.setValueAtTime(6, now);
+            this.masterCompressor.attack.setValueAtTime(0.005, now);
+            this.masterCompressor.release.setValueAtTime(0.15, now);
+
+            this.masterGain.connect(this.masterCompressor);
+            this.masterCompressor.connect(this.ctx.destination);
+
+            // Procedural Stereo Reverb bus
+            this.reverbSend = this.ctx.createGain();
+            this.reverbSend.gain.setValueAtTime(1.0, now);
+
+            const convolver = this.ctx.createConvolver();
+            convolver.buffer = this.createReverbImpulse(2.4, 2.8);
+
+            const reverbTone = this.ctx.createBiquadFilter();
+            reverbTone.type = 'lowpass';
+            reverbTone.frequency.setValueAtTime(2400, now);
+
+            const reverbWet = this.ctx.createGain();
+            reverbWet.gain.setValueAtTime(0.26, now);
+
+            this.reverbSend.connect(convolver);
+            convolver.connect(reverbTone);
+            reverbTone.connect(reverbWet);
+            reverbWet.connect(this.masterGain);
+
+            // Analog Tape-style Delay loop (filtered feedback so repeats darken naturally)
+            this.delayInput = this.ctx.createGain();
+            this.delayInput.gain.setValueAtTime(0.45, now);
+
+            this.delayNode = this.ctx.createDelay(1.0);
             this.delayFeedback = this.ctx.createGain();
-            
-            this.delayNode.connect(this.delayFeedback);
+
+            const delayLowpass = this.ctx.createBiquadFilter();
+            delayLowpass.type = 'lowpass';
+            delayLowpass.frequency.setValueAtTime(1850, now);
+
+            const delayHighpass = this.ctx.createBiquadFilter();
+            delayHighpass.type = 'highpass';
+            delayHighpass.frequency.setValueAtTime(120, now);
+
+            const delayWet = this.ctx.createGain();
+            delayWet.gain.setValueAtTime(0.4, now);
+
+            this.delayInput.connect(this.delayNode);
+            this.delayNode.connect(delayLowpass);
+            delayLowpass.connect(delayHighpass);
+            delayHighpass.connect(this.delayFeedback);
             this.delayFeedback.connect(this.delayNode);
-            this.delayNode.connect(this.masterGain);
-            
+
+            delayHighpass.connect(delayWet);
+            delayWet.connect(this.masterGain);
+            delayWet.connect(this.reverbSend);
+
             this.initialized = true;
-            console.log("AudioService: Web Audio API context & delay loop initialized. State:", this.ctx.state);
-            
-            // Load visual theme defaults or restore custom values
+
             if (!this.isSynthTweaked) {
                 this.loadThemeDefaults();
             } else {
                 this.updateSynthAudio();
             }
-            
-            // If immersive mode is set, start the drone
+
             if (this.mode === 'immersive') {
                 this.startAmbientDrone();
             }
         } catch (e) {
-            console.error("AudioService: Failed to initialize audio context", e);
+            console.error('AudioService: Failed to initialize audio context', e);
         }
     }
-    
+
+    handleVisibilityChange() {
+        if (!this.ctx || !this.masterGain) return;
+        const now = this.ctx.currentTime;
+        this.masterGain.gain.cancelScheduledValues(now);
+
+        if (document.hidden) {
+            this.masterGain.gain.setTargetAtTime(0.0001, now, 0.12);
+        } else if (this.mode !== 'silent') {
+            if (this.ctx.state === 'suspended') {
+                this.ctx.resume().catch(() => {});
+            }
+            this.masterGain.gain.setTargetAtTime(1.0, now, 0.2);
+        }
+    }
+
     // Called on body clicks/touches/keypresses to resume context if suspended
     resumeContext() {
         if (!this.initialized) {
@@ -86,51 +188,48 @@ class AudioService {
         }
         if (this.ctx && this.ctx.state === 'suspended') {
             this.ctx.resume().then(() => {
-                console.log("AudioService: Web Audio Context resumed successfully. State:", this.ctx.state);
-                this.cleanupInteractionListeners();
-            }).catch(err => {
-                console.warn("AudioService: Could not resume audio context yet:", err);
-            });
+                this.removeUnlockListeners();
+            }).catch(() => {});
         } else if (this.ctx && this.ctx.state === 'running') {
-            this.cleanupInteractionListeners();
+            this.removeUnlockListeners();
         }
     }
-    
-    setupInteractionListeners() {
-        console.log("AudioService: Setting up interaction listeners to unlock audio.");
-        window.addEventListener('click', this.resumeListener, { passive: true });
-        window.addEventListener('touchstart', this.resumeListener, { passive: true });
-        window.addEventListener('keydown', this.resumeListener, { passive: true });
-    }
-    
-    cleanupInteractionListeners() {
-        console.log("AudioService: Cleaning up interaction listeners.");
+
+    removeUnlockListeners() {
         window.removeEventListener('click', this.resumeListener);
         window.removeEventListener('touchstart', this.resumeListener);
         window.removeEventListener('keydown', this.resumeListener);
     }
-    
+
+    setupInteractionListeners() {
+        window.addEventListener('click', this.resumeListener, { passive: true });
+        window.addEventListener('touchstart', this.resumeListener, { passive: true });
+        window.addEventListener('keydown', this.resumeListener, { passive: true });
+        document.addEventListener('visibilitychange', this.visibilityListener);
+    }
+
+    cleanupInteractionListeners() {
+        this.removeUnlockListeners();
+        document.removeEventListener('visibilitychange', this.visibilityListener);
+    }
+
     setMode(newMode) {
         if (this.mode === newMode) return;
-        
-        console.log(`AudioService: Mode changing from "${this.mode}" to "${newMode}"`);
+
         this.mode = newMode;
         try {
             localStorage.setItem('audioMode', newMode);
         } catch {
             /* ignore */
         }
-        
-        // Dispatch custom event to notify React components of state changes
+
         window.dispatchEvent(new CustomEvent('audioModeChanged', { detail: newMode }));
-        
+
         if (newMode === 'silent') {
             if (this.masterGain && this.ctx) {
-                // Smoothly fade out master volume first to avoid clicks
                 this.masterGain.gain.cancelScheduledValues(this.ctx.currentTime);
                 this.masterGain.gain.setTargetAtTime(0.0001, this.ctx.currentTime, 0.1);
             }
-            // Delay stopping drone until fade out completes
             setTimeout(() => {
                 if (this.mode === 'silent') {
                     this.stopAmbientDrone();
@@ -140,21 +239,18 @@ class AudioService {
             if (!this.initialized) {
                 this.init();
             }
-            
+
             if (this.ctx) {
                 if (this.ctx.state === 'suspended') {
-                    console.log("AudioService: Resuming suspended context inside setMode.");
-                    this.ctx.resume().then(() => {
-                        console.log("AudioService: Context resumed inside setMode. State:", this.ctx.state);
-                    }).catch(e => console.warn(e));
+                    this.ctx.resume().catch(() => {});
                 }
-                
-                if (this.masterGain) {
+
+                if (this.masterGain && !document.hidden) {
                     this.masterGain.gain.cancelScheduledValues(this.ctx.currentTime);
-                    this.masterGain.gain.setTargetAtTime(1.0, this.ctx.currentTime, 0.1);
+                    this.masterGain.gain.setTargetAtTime(1.0, this.ctx.currentTime, 0.12);
                 }
             }
-            
+
             if (newMode === 'immersive') {
                 this.startAmbientDrone();
             } else {
@@ -162,18 +258,16 @@ class AudioService {
             }
         }
     }
-    
+
     setTheme(newTheme) {
         if (this.theme === newTheme) return;
-        console.log(`AudioService: Theme changing from "${this.theme}" to "${newTheme}"`);
         this.theme = newTheme;
-        
-        // Only load defaults if the user hasn't tweaked the synth parameters
+
         if (!this.isSynthTweaked) {
             this.loadThemeDefaults();
         }
     }
-    
+
     loadThemeDefaults() {
         const params = this.getThemeParams();
         this.synthParams.vcoTune = params.freq1;
@@ -182,16 +276,13 @@ class AudioService {
         this.synthParams.vcfReso = params.filterQ;
         this.synthParams.lfoRate = params.lfoRate;
         this.synthParams.lfoDepth = params.filterDepth;
-        // Default delay values for themes
-        this.synthParams.delayTime = 0.3;
-        this.synthParams.delayFeedback = 0.45;
-        
+        this.synthParams.delayTime = 0.34;
+        this.synthParams.delayFeedback = 0.42;
+
         this.updateSynthAudio();
-        
-        // Dispatch custom event to notify ModularSynth UI component to refresh its knob states!
         window.dispatchEvent(new CustomEvent('synthParamsUpdated'));
     }
-    
+
     // Dynamic setters for the modular rack knobs
     setVcoTune(val) {
         this.synthParams.vcoTune = parseFloat(val);
@@ -224,348 +315,544 @@ class AudioService {
         this.updateSynthAudio();
     }
     setDelayTime(val) {
-        this.synthParams.delayTime = parseFloat(val);
+        this.synthParams.delayTime = Math.min(1.0, Math.max(0.01, parseFloat(val)));
         this.isSynthTweaked = true;
         this.updateSynthAudio();
     }
     setDelayFeedback(val) {
-        this.synthParams.delayFeedback = parseFloat(val);
+        this.synthParams.delayFeedback = Math.min(0.85, Math.max(0, parseFloat(val)));
         this.isSynthTweaked = true;
         this.updateSynthAudio();
     }
-    
+
     resetSynth() {
         this.isSynthTweaked = false;
         this.loadThemeDefaults();
     }
-    
+
     // Update live Web Audio nodes with the modified synth parameters
     updateSynthAudio() {
         if (!this.ctx) return;
-        
+
         const now = this.ctx.currentTime;
-        
-        // 1. Update delay node parameters (if they exist)
+
         if (this.delayNode) {
-            this.delayNode.delayTime.setTargetAtTime(this.synthParams.delayTime, now, 0.1);
+            const safeTime = Math.min(1.0, Math.max(0.01, this.synthParams.delayTime));
+            this.delayNode.delayTime.setTargetAtTime(safeTime, now, 0.12);
         }
         if (this.delayFeedback) {
-            this.delayFeedback.gain.setTargetAtTime(this.synthParams.delayFeedback, now, 0.1);
+            const safeFb = Math.min(0.85, Math.max(0, this.synthParams.delayFeedback));
+            this.delayFeedback.gain.setTargetAtTime(safeFb, now, 0.1);
         }
-        
-        // 2. Update ambient drone oscillators (if drone is running)
+
         if (this.ambientDrone) {
             const drone = this.ambientDrone;
-            
-            drone.osc1.frequency.setTargetAtTime(this.synthParams.vcoTune, now, 0.15);
-            drone.osc2.frequency.setTargetAtTime(this.synthParams.vcoTune * this.synthParams.vcoInterval, now, 0.15);
-            
+            const root = this.synthParams.vcoTune;
+            const interval = this.synthParams.vcoInterval;
+
+            drone.oscSub.frequency.setTargetAtTime(root, now, 0.15);
+            drone.osc1.frequency.setTargetAtTime(root * 2, now, 0.15);
+            drone.osc2.frequency.setTargetAtTime(root * interval * 2, now, 0.15);
+
             drone.lfo.frequency.setTargetAtTime(this.synthParams.lfoRate, now, 0.1);
-            
+
+            const cutoff = Math.max(60, this.synthParams.vcfCutoff);
+            const safeDepth = Math.min(this.synthParams.lfoDepth, cutoff * 0.75);
             drone.filter.Q.setTargetAtTime(this.synthParams.vcfReso, now, 0.1);
-            drone.filter.frequency.setTargetAtTime(this.synthParams.vcfCutoff, now, 0.1);
-            drone.lfoGain.gain.setTargetAtTime(this.synthParams.lfoDepth, now, 0.1);
+            drone.filter.frequency.setTargetAtTime(cutoff, now, 0.1);
+            drone.lfoGain.gain.setTargetAtTime(safeDepth, now, 0.1);
         }
     }
-    
-    // Ambient Drone synthesis
+
+    // Rich Stereo Analog Pad Drone synthesis
     startAmbientDrone() {
         if (!this.ctx || this.ambientDrone) return;
-        
-        console.log("AudioService: Starting ambient drone. Theme:", this.theme);
+
         const now = this.ctx.currentTime;
-        
-        // We will create two pure sine oscillators to achieve a warm, soft modular-like hum without harsh harmonics
+
+        // 3 oscillators: warm sine sub + stereo detuned triangle & soft sawtooth for rich filter sweeps
+        const oscSub = this.ctx.createOscillator();
+        oscSub.type = 'sine';
+
         const osc1 = this.ctx.createOscillator();
+        osc1.type = 'triangle';
+        osc1.detune.setValueAtTime(-6, now);
+
         const osc2 = this.ctx.createOscillator();
-        
-        // LFO for filter sweep
+        osc2.type = 'sawtooth';
+        osc2.detune.setValueAtTime(6, now);
+
+        const subGain = this.ctx.createGain();
+        subGain.gain.setValueAtTime(0.55, now);
+
+        const osc1Gain = this.ctx.createGain();
+        osc1Gain.gain.setValueAtTime(0.32, now);
+
+        const osc2Gain = this.ctx.createGain();
+        osc2Gain.gain.setValueAtTime(0.16, now);
+
+        const pan1 = this.ctx.createStereoPanner ? this.ctx.createStereoPanner() : null;
+        const pan2 = this.ctx.createStereoPanner ? this.ctx.createStereoPanner() : null;
+        if (pan1) pan1.pan.setValueAtTime(-0.38, now);
+        if (pan2) pan2.pan.setValueAtTime(0.38, now);
+
+        // LFO for organic filter breathing
         const lfo = this.ctx.createOscillator();
+        lfo.type = 'sine';
         const lfoGain = this.ctx.createGain();
-        
-        // Lowpass filter
+
+        // Warm resonant lowpass filter
         const filter = this.ctx.createBiquadFilter();
         filter.type = 'lowpass';
-        
-        // Soft gain node for breathing effect
+
         const droneGain = this.ctx.createGain();
         droneGain.gain.setValueAtTime(0.0001, now);
-        
-        // Connection tree:
-        // osc1, osc2 -> filter -> droneGain -> masterGain
-        // and droneGain -> delayNode (for spatial wet echo)
-        // lfo -> lfoGain -> filter.frequency
-        osc1.connect(filter);
-        osc2.connect(filter);
-        filter.connect(droneGain);
-        
-        droneGain.connect(this.masterGain);
-        if (this.delayNode) {
-            droneGain.connect(this.delayNode);
+
+        oscSub.connect(subGain);
+        subGain.connect(filter);
+
+        osc1.connect(osc1Gain);
+        if (pan1) {
+            osc1Gain.connect(pan1);
+            pan1.connect(filter);
+        } else {
+            osc1Gain.connect(filter);
         }
-        
+
+        osc2.connect(osc2Gain);
+        if (pan2) {
+            osc2Gain.connect(pan2);
+            pan2.connect(filter);
+        } else {
+            osc2Gain.connect(filter);
+        }
+
+        filter.connect(droneGain);
+        droneGain.connect(this.masterGain);
+        if (this.delayInput) {
+            droneGain.connect(this.delayInput);
+        }
+        if (this.reverbSend) {
+            droneGain.connect(this.reverbSend);
+        }
+
         lfo.connect(lfoGain);
         lfoGain.connect(filter.frequency);
-        
-        // Store nodes reference
+
         this.ambientDrone = {
+            oscSub,
             osc1,
             osc2,
+            subGain,
+            osc1Gain,
+            osc2Gain,
+            pan1,
+            pan2,
             lfo,
             lfoGain,
             filter,
             droneGain
         };
-        
-        // Configure notes and speeds based on theme or custom parameters
+
         this.updateSynthAudio();
-        
+
+        oscSub.start(now);
         osc1.start(now);
         osc2.start(now);
         lfo.start(now);
-        
-        // Smooth fade-in to a very subtle background volume level (0.08)
+
+        // Smooth fade-in to subtle ambient level
         droneGain.gain.cancelScheduledValues(now);
-        droneGain.gain.setTargetAtTime(0.08, now, 2.0);
+        droneGain.gain.setTargetAtTime(0.095, now, 1.8);
+
+        // Start generative chord drift + sparse ambient shimmer notes
+        this.startGenerativeAmbient();
     }
-    
+
+    startGenerativeAmbient() {
+        this.stopGenerativeAmbient();
+        this.chordStep = 0;
+
+        const scheduleNextChord = () => {
+            const delayMs = 11000 + Math.random() * 6000; // 11–17s organic drift
+            this.chordTimer = setTimeout(() => {
+                if (!this.ambientDrone || !this.ctx || this.mode !== 'immersive') return;
+                if (!document.hidden && !this.isSynthTweaked) {
+                    const params = this.getThemeParams();
+                    const progression = params.chordProgression;
+                    this.chordStep = (this.chordStep + 1) % progression.length;
+                    const [rootMul, upperMul] = progression[this.chordStep];
+                    const now = this.ctx.currentTime;
+                    const base = params.freq1;
+
+                    this.ambientDrone.oscSub.frequency.setTargetAtTime(base * rootMul, now, 2.4);
+                    this.ambientDrone.osc1.frequency.setTargetAtTime(base * rootMul * 2, now, 2.4);
+                    this.ambientDrone.osc2.frequency.setTargetAtTime(base * upperMul * 2, now, 2.6);
+                }
+                scheduleNextChord();
+            }, delayMs);
+        };
+
+        const scheduleNextShimmer = () => {
+            const delayMs = 3400 + Math.random() * 4200; // 3.4–7.6s sparse melodic droplets
+            this.shimmerTimer = setTimeout(() => {
+                if (!this.ambientDrone || !this.ctx || this.mode !== 'immersive') return;
+                if (!document.hidden && this.ctx.state === 'running') {
+                    this.playAmbientShimmerNote();
+                }
+                scheduleNextShimmer();
+            }, delayMs);
+        };
+
+        scheduleNextChord();
+        scheduleNextShimmer();
+    }
+
+    stopGenerativeAmbient() {
+        if (this.chordTimer) {
+            clearTimeout(this.chordTimer);
+            this.chordTimer = null;
+        }
+        if (this.shimmerTimer) {
+            clearTimeout(this.shimmerTimer);
+            this.shimmerTimer = null;
+        }
+    }
+
+    playAmbientShimmerNote() {
+        if (!this.ctx || !this.masterGain) return;
+
+        const now = this.ctx.currentTime;
+        const params = this.getThemeParams();
+        const scale = params.scaleRatios || PENTATONIC_RATIOS;
+
+        // Avoid repeating the exact same note twice in a row
+        let idx = Math.floor(Math.random() * scale.length);
+        if (idx === this.lastShimmerIndex) {
+            idx = (idx + 1 + Math.floor(Math.random() * (scale.length - 1))) % scale.length;
+        }
+        this.lastShimmerIndex = idx;
+
+        const octave = Math.random() > 0.65 ? 2.0 : 1.0;
+        const freq = params.scaleRoot * scale[idx] * octave;
+        const duration = 2.4 + Math.random() * 1.8;
+        const panPos = (Math.random() * 1.3) - 0.65;
+
+        const osc = this.ctx.createOscillator();
+        const filter = this.ctx.createBiquadFilter();
+        const gain = this.ctx.createGain();
+        const panner = this.ctx.createStereoPanner ? this.ctx.createStereoPanner() : null;
+
+        osc.type = Math.random() > 0.5 ? 'sine' : 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+        osc.frequency.exponentialRampToValueAtTime(freq * 0.996, now + duration);
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(Math.min(2200, freq * 3.2), now);
+
+        // Soft pad-like attack (90ms) and long atmospheric decay
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.038, now + 0.09);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(filter);
+        filter.connect(gain);
+
+        if (panner) {
+            panner.pan.setValueAtTime(panPos, now);
+            gain.connect(panner);
+            panner.connect(this.masterGain);
+            if (this.delayInput) panner.connect(this.delayInput);
+            if (this.reverbSend) panner.connect(this.reverbSend);
+        } else {
+            gain.connect(this.masterGain);
+            if (this.delayInput) gain.connect(this.delayInput);
+            if (this.reverbSend) gain.connect(this.reverbSend);
+        }
+
+        osc.onended = () => {
+            osc.disconnect();
+            filter.disconnect();
+            gain.disconnect();
+            panner?.disconnect();
+        };
+
+        osc.start(now);
+        osc.stop(now + duration + 0.05);
+    }
+
     stopAmbientDrone() {
+        this.stopGenerativeAmbient();
         if (!this.ambientDrone || !this.ctx) return;
-        
-        console.log("AudioService: Stopping ambient drone.");
+
         const drone = this.ambientDrone;
         const now = this.ctx.currentTime;
-        
-        // Fade out drone gain first
+
         drone.droneGain.gain.cancelScheduledValues(now);
         drone.droneGain.gain.setTargetAtTime(0.0001, now, 0.1);
-        
-        // Stop oscillators after fade out completes
-        const stopOscs = drone;
+
+        const stopNodes = drone;
         setTimeout(() => {
             try {
-                stopOscs.osc1.stop();
-                stopOscs.osc2.stop();
-                stopOscs.lfo.stop();
-                
-                stopOscs.osc1.disconnect();
-                stopOscs.osc2.disconnect();
-                stopOscs.lfo.disconnect();
-                stopOscs.lfoGain.disconnect();
-                stopOscs.filter.disconnect();
-                stopOscs.droneGain.disconnect();
+                stopNodes.oscSub.stop();
+                stopNodes.osc1.stop();
+                stopNodes.osc2.stop();
+                stopNodes.lfo.stop();
+
+                stopNodes.oscSub.disconnect();
+                stopNodes.osc1.disconnect();
+                stopNodes.osc2.disconnect();
+                stopNodes.subGain.disconnect();
+                stopNodes.osc1Gain.disconnect();
+                stopNodes.osc2Gain.disconnect();
+                stopNodes.pan1?.disconnect();
+                stopNodes.pan2?.disconnect();
+                stopNodes.lfo.disconnect();
+                stopNodes.lfoGain.disconnect();
+                stopNodes.filter.disconnect();
+                stopNodes.droneGain.disconnect();
             } catch {
                 // Safe check if stopped already
             }
-        }, 200);
-        
+        }, 250);
+
         this.ambientDrone = null;
     }
-    
+
     getThemeParams() {
-        // We use perfect fifth intervals (1.5:1 ratio) to ensure deep, relaxing musicality.
-        // Q values and filter cutoffs are kept extremely low to completely eliminate harshness.
         switch (this.theme) {
             case 'solar':
                 return {
-                    freq1: 65.41,   // C2 (32.7Hz fundamental octave)
-                    freq2: 98.00,   // G2 (Warm fifth)
-                    lfoRate: 0.04,  // Slow solar drift
-                    filterBase: 160,
-                    filterDepth: 50,
-                    filterQ: 0.8,
-                    tickFreqStart: 600,
-                    tickFreqEnd: 200,
-                    tickDecay: 0.08
+                    freq1: 65.41,   // C2
+                    freq2: 98.00,   // G2
+                    scaleRoot: 261.63, // C4 major pentatonic
+                    scaleRatios: [1, 1.125, 1.25, 1.5, 1.6667, 2.0, 2.25],
+                    chordProgression: [[1, 1.5], [1.125, 1.6667], [1.3333, 2.0], [1, 1.25]],
+                    lfoRate: 0.05,
+                    filterBase: 280,
+                    filterDepth: 95,
+                    filterQ: 1.5,
+                    tickFreqStart: 620,
+                    tickFreqEnd: 240,
+                    tickDecay: 0.065
                 };
             case 'emerald':
                 return {
                     freq1: 58.27,   // A#1
-                    freq2: 87.31,   // F2 (Liquid forest resonance)
-                    lfoRate: 0.06,  // Smooth breathing
-                    filterBase: 140,
-                    filterDepth: 40,
-                    filterQ: 0.7,
-                    tickFreqStart: 1000,
-                    tickFreqEnd: 500,
-                    tickDecay: 0.04
+                    freq2: 87.31,   // F2
+                    scaleRoot: 233.08, // A#3 dorian/pentatonic
+                    scaleRatios: [1, 1.125, 1.2, 1.5, 1.6667, 2.0, 2.4],
+                    chordProgression: [[1, 1.5], [1.2, 1.8], [1.3333, 2.0], [1, 1.6667]],
+                    lfoRate: 0.07,
+                    filterBase: 250,
+                    filterDepth: 85,
+                    filterQ: 1.3,
+                    tickFreqStart: 880,
+                    tickFreqEnd: 440,
+                    tickDecay: 0.045
                 };
             case 'void':
                 return {
                     freq1: 48.99,   // G1
-                    freq2: 73.42,   // D2 (Deep outer-space hum)
-                    lfoRate: 0.02,  // Stationary drift
-                    filterBase: 90,
-                    filterDepth: 25,
-                    filterQ: 0.5,
-                    tickFreqStart: 1200,
-                    tickFreqEnd: 800,
-                    tickDecay: 0.02
+                    freq2: 73.42,   // D2
+                    scaleRoot: 196.00, // G3 deep minor
+                    scaleRatios: [1, 1.2, 1.3333, 1.5, 1.8, 2.0, 2.4],
+                    chordProgression: [[1, 1.5], [1, 1.3333], [0.8889, 1.3333], [1, 1.2]],
+                    lfoRate: 0.03,
+                    filterBase: 170,
+                    filterDepth: 55,
+                    filterQ: 1.1,
+                    tickFreqStart: 1050,
+                    tickFreqEnd: 680,
+                    tickDecay: 0.035
                 };
             case 'cyber':
             default:
                 return {
                     freq1: 55.00,   // A1
-                    freq2: 82.41,   // E2 (Soothing digital fifth)
-                    lfoRate: 0.05,  // Normal cyber pulse
-                    filterBase: 130,
-                    filterDepth: 35,
-                    filterQ: 0.8,
-                    tickFreqStart: 800,
-                    tickFreqEnd: 300,
+                    freq2: 82.41,   // E2
+                    scaleRoot: 220.00, // A3 minor pentatonic
+                    scaleRatios: [1, 1.2, 1.3333, 1.5, 1.8, 2.0, 2.4],
+                    chordProgression: [[1, 1.5], [0.8, 1.2], [1.2, 1.8], [0.8889, 1.3333]],
+                    lfoRate: 0.06,
+                    filterBase: 240,
+                    filterDepth: 85,
+                    filterQ: 1.4,
+                    tickFreqStart: 780,
+                    tickFreqEnd: 320,
                     tickDecay: 0.05
                 };
         }
     }
-    
-    // Play short hover tick for UI elements
+
+    // Play soft, click-free hover tick for UI elements
     playTick() {
-        if (this.mode === 'silent') return;
+        if (this.mode === 'silent' || document.hidden) return;
         if (!this.initialized || !this.ctx) return;
-        
+
+        const nowMs = performance.now();
+        if (nowMs - this.lastTickTime < 35) return;
+        this.lastTickTime = nowMs;
+
         if (this.ctx.state === 'suspended') {
-            this.ctx.resume().catch(e => console.warn("AudioService: Auto-resume failed in playTick:", e));
+            this.ctx.resume().catch(() => {});
         }
-        
-        console.log("AudioService: playTick execution started.");
+
         const now = this.ctx.currentTime;
         const params = this.getThemeParams();
-        
+
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();
-        
-        osc.connect(gain);
-        gain.connect(this.masterGain);
-        if (this.delayNode) {
-            gain.connect(this.delayNode); // Feed tick to modular delay loop
-        }
-        
+
         osc.type = 'sine';
         osc.frequency.setValueAtTime(params.tickFreqStart, now);
         osc.frequency.exponentialRampToValueAtTime(params.tickFreqEnd, now + params.tickDecay);
-        
-        // Subtle volume level (0.1)
-        gain.gain.setValueAtTime(0.1, now); 
+
+        // Soft 3ms attack to eliminate digital click transient
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.075, now + 0.003);
         gain.gain.exponentialRampToValueAtTime(0.0001, now + params.tickDecay);
-        
+
+        osc.connect(gain);
+        gain.connect(this.masterGain);
+        if (this.delayInput) {
+            gain.connect(this.delayInput);
+        }
+        if (this.reverbSend) {
+            gain.connect(this.reverbSend);
+        }
+
+        osc.onended = () => {
+            osc.disconnect();
+            gain.disconnect();
+        };
+
         osc.start(now);
         osc.stop(now + params.tickDecay + 0.01);
     }
-    
-    // Play double-pulse organic click feedback
+
+    // Play sample-accurate double-pulse tactile click feedback
     playClick() {
-        if (this.mode === 'silent') return;
+        if (this.mode === 'silent' || document.hidden) return;
         if (!this.initialized || !this.ctx) return;
-        
+
         if (this.ctx.state === 'suspended') {
-            this.ctx.resume().catch(e => console.warn("AudioService: Auto-resume failed in playClick:", e));
+            this.ctx.resume().catch(() => {});
         }
-        
-        console.log("AudioService: playClick execution started.");
+
         const now = this.ctx.currentTime;
         const params = this.getThemeParams();
-        
-        const osc1 = this.ctx.createOscillator();
-        const gain1 = this.ctx.createGain();
-        osc1.connect(gain1);
-        gain1.connect(this.masterGain);
-        if (this.delayNode) {
-            gain1.connect(this.delayNode); // Feed click to modular delay
-        }
-        
-        osc1.type = 'sine';
-        osc1.frequency.setValueAtTime(params.tickFreqStart * 0.8, now);
-        osc1.frequency.exponentialRampToValueAtTime(params.tickFreqEnd * 0.5, now + 0.08);
-        
-        gain1.gain.setValueAtTime(0.2, now);
-        gain1.gain.exponentialRampToValueAtTime(0.0001, now + 0.08);
-        
-        osc1.start(now);
-        osc1.stop(now + 0.09);
-        
-        // Second offset bounce
-        setTimeout(() => {
-            if (this.mode === 'silent' || !this.ctx) return;
-            const nowOffset = this.ctx.currentTime;
-            
-            const osc2 = this.ctx.createOscillator();
-            const gain2 = this.ctx.createGain();
-            osc2.connect(gain2);
-            gain2.connect(this.masterGain);
-            if (this.delayNode) {
-                gain2.connect(this.delayNode);
-            }
-            
-            osc2.type = 'sine';
-            osc2.frequency.setValueAtTime(params.tickFreqStart * 0.6, nowOffset);
-            osc2.frequency.exponentialRampToValueAtTime(params.tickFreqEnd * 0.4, nowOffset + 0.05);
-            
-            gain2.gain.setValueAtTime(0.08, nowOffset);
-            gain2.gain.exponentialRampToValueAtTime(0.0001, nowOffset + 0.05);
-            
-            osc2.start(nowOffset);
-            osc2.stop(nowOffset + 0.06);
-        }, 35);
-    }
-    
-    // Spatial Graph hover note panning based on horizontal screen position
-    playSpatialNode(nodeType, xRatio) {
-        if (this.mode === 'silent') return;
-        if (!this.initialized || !this.ctx) return;
-        
-        if (this.ctx.state === 'suspended') {
-            this.ctx.resume().catch(e => console.warn("AudioService: Auto-resume failed in playSpatialNode:", e));
-        }
-        
-        console.log(`AudioService: playSpatialNode execution. Node: ${nodeType}, Pan: ${xRatio.toFixed(2)}`);
-        const now = this.ctx.currentTime;
-        
-        const osc = this.ctx.createOscillator();
-        const gain = this.ctx.createGain();
-        
-        // Panner node connection
-        const panner = this.ctx.createStereoPanner ? this.ctx.createStereoPanner() : null;
-        
-        if (panner) {
-            osc.connect(gain);
-            gain.connect(panner);
-            panner.connect(this.masterGain);
-            if (this.delayNode) {
-                panner.connect(this.delayNode); // Panned delay feedback loop!
-            }
-            panner.pan.setValueAtTime(Math.min(Math.max(xRatio, -1.0), 1.0), now);
-        } else {
+
+        const triggerPulse = (startTime, startFreq, endFreq, peakGain, duration) => {
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(startFreq, startTime);
+            osc.frequency.exponentialRampToValueAtTime(endFreq, startTime + duration);
+
+            gain.gain.setValueAtTime(0.0001, startTime);
+            gain.gain.linearRampToValueAtTime(peakGain, startTime + 0.003);
+            gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
             osc.connect(gain);
             gain.connect(this.masterGain);
-            if (this.delayNode) {
-                gain.connect(this.delayNode);
+            if (this.delayInput) {
+                gain.connect(this.delayInput);
             }
+            if (this.reverbSend) {
+                gain.connect(this.reverbSend);
+            }
+
+            osc.onended = () => {
+                osc.disconnect();
+                gain.disconnect();
+            };
+
+            osc.start(startTime);
+            osc.stop(startTime + duration + 0.01);
+        };
+
+        triggerPulse(now, params.tickFreqStart * 0.78, params.tickFreqEnd * 0.48, 0.14, 0.075);
+        triggerPulse(now + 0.036, params.tickFreqStart * 0.58, params.tickFreqEnd * 0.38, 0.065, 0.055);
+    }
+
+    // Spatial Graph hover: pentatonic harmonic scale mapped to horizontal screen position
+    playSpatialNode(nodeType, xRatio) {
+        if (this.mode === 'silent' || document.hidden) return;
+        if (!this.initialized || !this.ctx) return;
+
+        const nowMs = performance.now();
+        if (nowMs - this.lastSpatialTime < 55) return;
+        this.lastSpatialTime = nowMs;
+
+        if (this.ctx.state === 'suspended') {
+            this.ctx.resume().catch(() => {});
         }
-        
+
+        const now = this.ctx.currentTime;
         const params = this.getThemeParams();
-        let freq, duration;
-        
+        const clampedPan = Math.min(Math.max(xRatio, -1.0), 1.0);
+
+        // Map horizontal position [-1, 1] onto the theme's 7-note pentatonic scale
+        const scale = params.scaleRatios || PENTATONIC_RATIOS;
+        const normX = (clampedPan + 1) * 0.5;
+        const noteIndex = Math.min(
+            scale.length - 1,
+            Math.max(0, Math.floor(normX * scale.length))
+        );
+        const ratio = scale[noteIndex];
+
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        const panner = this.ctx.createStereoPanner ? this.ctx.createStereoPanner() : null;
+
+        let freq;
+        let duration;
+        let peakGain;
+
         if (nodeType === 'tag') {
             osc.type = 'triangle';
-            freq = params.freq2 * 3.0; // Ethereal chime harmonics
-            duration = 0.25;
-            
-            gain.gain.setValueAtTime(0.1, now);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+            freq = params.scaleRoot * ratio * 2.0; // Crystal chime octave up
+            duration = 0.34;
+            peakGain = 0.07;
         } else {
             osc.type = 'sine';
-            freq = params.freq2 * 1.5; // Warmer resonant hum
-            duration = 0.4;
-            
-            gain.gain.setValueAtTime(0.18, now);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+            freq = params.scaleRoot * ratio; // Warm pentatonic bell
+            duration = 0.48;
+            peakGain = 0.12;
         }
-        
+
         osc.frequency.setValueAtTime(freq, now);
-        osc.frequency.exponentialRampToValueAtTime(freq * 0.7, now + duration);
-        
+        // Subtle organic micro-drift instead of harsh pitch drop
+        osc.frequency.exponentialRampToValueAtTime(freq * 0.992, now + duration);
+
+        // Smooth 6ms attack + lush exponential tail
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(peakGain, now + 0.006);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(gain);
+        if (panner) {
+            panner.pan.setValueAtTime(clampedPan * 0.85, now);
+            gain.connect(panner);
+            panner.connect(this.masterGain);
+            if (this.delayInput) panner.connect(this.delayInput);
+            if (this.reverbSend) panner.connect(this.reverbSend);
+        } else {
+            gain.connect(this.masterGain);
+            if (this.delayInput) gain.connect(this.delayInput);
+            if (this.reverbSend) gain.connect(this.reverbSend);
+        }
+
+        osc.onended = () => {
+            osc.disconnect();
+            gain.disconnect();
+            panner?.disconnect();
+        };
+
         osc.start(now);
-        osc.stop(now + duration + 0.01);
+        osc.stop(now + duration + 0.015);
     }
 }
 

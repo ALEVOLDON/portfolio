@@ -37,8 +37,9 @@
 - 🎵 **Spotify Soundtrack** slide-out widget
 - 🖱️ **Custom cursor** with trail (desktop)
 - 🔠 **Typography**: **Outfit** (hero), Orbitron (section/HUD), Space Grotesk (UI), Inter + Fira Code
-- 🖼️ **p5.js** generative project thumbnails
+- 🖼️ **Native Canvas 2D** generative project thumbnails (3D Perlin flow-field particles, zero external runtime)
 - 🐙 **Live GitHub** profile / repos / README with local cache + fallbacks
+- ☁️ **Cloudflare R2 Media CDN**: Mind Vault Telegram images & videos served via R2 with incremental sync (`scripts/sync_media_r2.py`)
 - 🚀 **Vercel** deploy + serverless contact → **Telegram** + Turnstile
 - 📊 **Analytics**: Vercel Analytics + Microsoft Clarity
 - 🧠 **Mind Vault** force-directed knowledge graph of vault posts
@@ -52,8 +53,9 @@
 | **Frontend** | React 19, Vite 7 |
 | **Styling** | Tailwind CSS v4 |
 | **Typography** | Google Fonts (Outfit, Orbitron, Space Grotesk, Inter, Fira Code) |
-| **3D / Visuals** | Three.js (WebGL plasma + avatar), compressed hero/bg video loops, p5.js |
-| **Content** | GitHub REST API, `marked` |
+| **3D / Visuals** | Three.js (WebGL plasma + avatar), compressed hero/bg video loops, native Canvas 2D |
+| **Content** | GitHub REST API, `marked`, `dompurify` |
+| **Media CDN** | Cloudflare R2 (`VITE_MEDIA_BASE_URL`) |
 | **Icons** | `lucide-react` |
 | **Hosting** | Vercel |
 | **Contact Delivery** | Vercel Serverless Functions, Telegram Bot API |
@@ -112,7 +114,7 @@
 
 ### ⚡ Performance & Optimization
 - **Dynamic Asset Deferral**: Deferred Google Fonts (`media="print"` onload) and late start of animated backgrounds / WebGL (after first pointer, scroll, or key) for better LCP and Lighthouse scores.
-- **Compressed media**: Hero video and plasma plate are pre-encoded for the web (`public/avatar-head.mp4` ~1 MB, `public/bg-plasma.mp4` ~1.5 MB); raw Imagine/Grok dumps are gitignored from the repo root.
+- **Compressed media**: Hero video and background plate are pre-encoded for the web (`public/avatar-head.mp4` ~1.1 MB, `public/grok-bg.mp4` ~1.9 MB); Mind Vault Telegram media is hosted on Cloudflare R2 with `Cache-Control: public, max-age=31536000, immutable`.
 - **Lazy API Fetching**: Delayed GitHub profile data fetch until active user interaction, avoiding blockages during critical initial paint ticks.
 - **Resource Preloading**: High-priority preloading for the profile avatar (`fetchpriority="high"`) to eliminate LCP (Largest Contentful Paint) delays.
 - **Asynchronous Analytics**: Microsoft Clarity tracking script is queued via `requestIdleCallback` to run during idle browser cycles, and Vercel Analytics is integrated directly via lightweight client-side injection.
@@ -127,11 +129,13 @@ docs/
 └── plasma-background-notes.md   # Shader / plasma design notes
 public/
 ├── avatar-head.mp4              # Compressed video avatar loop
-├── bg-plasma.mp4                # Compressed video background loop
-├── bg-plasma-reference.jpg      # Visual reference for plasma look
+├── grok-bg.mp4                  # Compressed video background loop
 ├── stylized-head.glb            # 3D head model for GLB avatar mode
 └── data/
     └── posts.json               # Mind Vault posts (Obsidian / Telegram sync)
+scripts/
+├── sync_media_r2.py             # Incremental sync of Telegram media to Cloudflare R2
+└── translate_posts.py           # Post translation helper
 src/
 ├── components/
 │   ├── UI/                      # Navbar, cursor, Ambient Engine, Spotify, etc.
@@ -181,12 +185,22 @@ api/
 
 The site works out of the box for viewing, but the **contact flow** and **spam protection** require some environment configuration.
 
-### Frontend (`.env`)
-Create a local `.env` file in the root directory:
+### Frontend (`.env.local` / `.env.production`)
+See [`.env.example`](.env.example) for the complete list of variables:
 ```env
+VITE_MEDIA_BASE_URL=https://pub-32db731d700741d99539948dbe0a3233.r2.dev
 VITE_CONTACT_ENDPOINT=/api/contact
 VITE_TURNSTILE_SITE_KEY=your_cloudflare_turnstile_site_key
 ```
+
+### Cloudflare R2 Media Sync (`scripts/sync_media_r2.py`)
+```env
+R2_ACCOUNT_ID=your_cloudflare_account_id
+R2_ACCESS_KEY_ID=your_r2_access_key_id
+R2_SECRET_ACCESS_KEY=your_r2_secret_access_key
+R2_BUCKET_NAME=alevoldon-media
+```
+Run `python scripts/sync_media_r2.py` to incrementally upload new media from `public/media/telegram/` to Cloudflare R2.
 
 ### Vercel Serverless Functions
 Set the following variables in your Vercel Environment settings:

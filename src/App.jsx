@@ -257,6 +257,8 @@ const App = () => {
         setBgConfig={setBgConfig}
         bgMode={bgMode}
         setBgMode={setBgMode}
+        avatarMode={avatarMode}
+        setAvatarMode={setAvatarMode}
         setShowSynth={setShowSynth} 
         themeMode={themeMode}
         setThemeMode={setThemeMode}

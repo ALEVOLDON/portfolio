@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useEffect, useState } from 'react';
+import React, { Suspense, lazy } from 'react';
 import Icon from '../UI/Icon';
 import AvatarStatic from '../Three/AvatarStatic';
 import { translations } from '../../data/translations';
@@ -6,38 +6,15 @@ import { translations } from '../../data/translations';
 const InteractiveAvatar = lazy(() => import('../Three/InteractiveAvatar'));
 const VideoAvatar = lazy(() => import('../Three/VideoAvatar'));
 
-const AVATAR_MODE_KEY = 'heroAvatarMode';
-
 const Hero = ({
     theme = 'cyber',
     profile,
     loading,
     scrollTo,
     language = 'en',
-    avatarMode: propAvatarMode,
-    setAvatarMode: propSetAvatarMode
+    avatarMode = 'video'
 }) => {
     const t = translations[language].hero;
-    const [localAvatarMode, setLocalAvatarMode] = useState(() => {
-        try {
-            return localStorage.getItem(AVATAR_MODE_KEY) || 'video';
-        } catch {
-            return 'video';
-        }
-    });
-
-    const avatarMode = propAvatarMode !== undefined ? propAvatarMode : localAvatarMode;
-    const setAvatarMode = propSetAvatarMode || setLocalAvatarMode;
-
-    useEffect(() => {
-        if (propAvatarMode === undefined) {
-            try {
-                localStorage.setItem(AVATAR_MODE_KEY, localAvatarMode);
-            } catch {
-                /* ignore */
-            }
-        }
-    }, [localAvatarMode, propAvatarMode]);
 
     return (
         <section id="home" className="min-h-screen md:h-screen flex items-center justify-center px-6 pt-20 relative overflow-hidden">
@@ -56,39 +33,7 @@ const Hero = ({
                                 )}
                             </Suspense>
 
-                            {/* A/B switch: keep both avatars, compare easily */}
-                            <div className="flex justify-center mb-6 -mt-2">
-                                <div
-                                    className="inline-flex p-0.5 rounded-full border border-white/10 bg-black/40 backdrop-blur-md font-display text-[10px] uppercase tracking-widest"
-                                    role="group"
-                                    aria-label="Avatar mode"
-                                >
-                                    <button
-                                        type="button"
-                                        onClick={() => setAvatarMode('3d')}
-                                        className={`px-3 py-1.5 rounded-full transition-all cursor-pointer ${
-                                            avatarMode === '3d'
-                                                ? 'bg-cyber-cyan/20 text-cyber-cyan border border-cyber-cyan/40'
-                                                : 'text-zinc-500 hover:text-zinc-300 border border-transparent'
-                                        }`}
-                                    >
-                                        3D GLB
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => setAvatarMode('video')}
-                                        className={`px-3 py-1.5 rounded-full transition-all cursor-pointer ${
-                                            avatarMode === 'video'
-                                                ? 'bg-cyber-cyan/20 text-cyber-cyan border border-cyber-cyan/40'
-                                                : 'text-zinc-500 hover:text-zinc-300 border border-transparent'
-                                        }`}
-                                    >
-                                        VIDEO
-                                    </button>
-                                </div>
-                            </div>
-
-                            <h1 className="font-hero mb-6 leading-[1.05]">
+                            <h1 className="font-hero mb-5 leading-[1.05]">
                                 <span className="hero-title-shimmer block text-4xl md:text-6xl font-semibold tracking-[-0.03em]">
                                     {t.title}
                                 </span>
@@ -96,27 +41,27 @@ const Hero = ({
                                     {t.subtitle}
                                 </span>
                             </h1>
-                            <p className="font-hero text-base md:text-lg text-zinc-400 mb-10 max-w-xl mx-auto leading-relaxed font-normal tracking-[-0.01em]">
+                            <p className="font-hero text-base md:text-lg text-zinc-400 mb-10 max-w-xl mx-auto leading-relaxed font-normal tracking-[-0.01em] text-balance">
                                 {t.description}
                             </p>
-                            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                                <button 
-                                    onClick={() => scrollTo('projects')} 
-                                    className="btn-glass btn-glass-primary px-6 py-3 flex items-center justify-center gap-2 font-display tracking-wider uppercase text-xs md:text-sm cursor-pointer"
+                            <div className="flex flex-col sm:flex-row items-center gap-3.5 justify-center">
+                                <button
+                                    onClick={() => scrollTo('projects')}
+                                    className="px-7 py-3.5 rounded-full flex items-center justify-center gap-2 font-display font-semibold tracking-wider uppercase text-xs md:text-sm cursor-pointer bg-gradient-to-r from-[rgba(var(--primary-color-rgb),0.28)] to-[rgba(var(--secondary-color-rgb),0.28)] border border-[rgba(var(--primary-color-rgb),0.6)] text-white shadow-[0_0_24px_rgba(var(--primary-color-rgb),0.25),inset_0_1px_0_rgba(255,255,255,0.25)] hover:shadow-[0_0_32px_rgba(var(--primary-color-rgb),0.45)] hover:border-[rgba(var(--primary-color-rgb),0.9)] hover:-translate-y-0.5 transition-all duration-300 backdrop-blur-md"
                                 >
                                     <Icon name="terminal" size={16} /> {t.viewProjects}
                                 </button>
-                                <button 
-                                    onClick={() => scrollTo('about')} 
-                                    className="btn-glass btn-glass-secondary px-6 py-3 flex items-center justify-center gap-2 font-display tracking-wider uppercase text-xs md:text-sm cursor-pointer"
-                                >
-                                    <Icon name="sliders" size={16} /> {t.workWithMe}
-                                </button>
-                                <button 
-                                    onClick={() => scrollTo('contact')} 
+                                <button
+                                    onClick={() => scrollTo('contact')}
                                     className="btn-glass btn-glass-primary px-6 py-3 flex items-center justify-center gap-2 font-display tracking-wider uppercase text-xs md:text-sm cursor-pointer"
                                 >
                                     <Icon name="mail" size={16} /> {t.connect}
+                                </button>
+                                <button
+                                    onClick={() => scrollTo('about')}
+                                    className="px-5 py-3 rounded-full flex items-center justify-center gap-2 font-display tracking-wider uppercase text-xs md:text-sm cursor-pointer border border-white/10 bg-white/[0.03] text-zinc-300 hover:text-white hover:border-white/25 hover:bg-white/[0.06] transition-all duration-300"
+                                >
+                                    <Icon name="sliders" size={15} /> {t.workWithMe}
                                 </button>
                             </div>
                         </div>

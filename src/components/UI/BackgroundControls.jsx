@@ -8,6 +8,8 @@ const BackgroundControls = ({
     setBgConfig,
     bgMode = 'video',
     setBgMode,
+    avatarMode = 'video',
+    setAvatarMode,
     setShowSynth,
     themeMode = 'manual',
     setThemeMode,
@@ -187,6 +189,31 @@ const BackgroundControls = ({
                                             onClick={() => setBgMode && setBgMode(m.id)}
                                             className={`py-2 px-2 rounded text-center border text-[10px] transition-all duration-300 flex flex-col items-center justify-center font-display font-medium gap-1 cursor-pointer ${
                                                 bgMode === m.id
+                                                    ? 'border-cyber-cyan bg-cyber-cyan/10 text-white shadow-[0_0_15px_rgba(var(--primary-color-rgb),0.15)]'
+                                                    : 'border-white/10 bg-transparent text-gray-400 hover:border-white/20 hover:text-white'
+                                            }`}
+                                            title={m.desc}
+                                        >
+                                            <span className="uppercase tracking-wider text-[9px] font-mono">{m.label}</span>
+                                        </button>
+                                    ))}
+                                </div>
+                            </div>
+
+                            {/* Avatar mode */}
+                            <div className="mb-4">
+                                <span className="block text-[9px] text-gray-400 uppercase tracking-[0.2em] mb-2 font-display">{t.avatarType || 'AVATAR MODE'}</span>
+                                <div className="grid grid-cols-2 gap-1.5">
+                                    {[
+                                        { id: '3d', label: '3D GLB', desc: t.avatar3dDesc || 'Interactive 3D obsidian glass head' },
+                                        { id: 'video', label: t.bgVideo, desc: t.avatarVideoDesc || 'Compressed looping video avatar' },
+                                    ].map((m) => (
+                                        <button
+                                            key={m.id}
+                                            type="button"
+                                            onClick={() => setAvatarMode && setAvatarMode(m.id)}
+                                            className={`py-2 px-2 rounded text-center border text-[10px] transition-all duration-300 flex flex-col items-center justify-center font-display font-medium gap-1 cursor-pointer ${
+                                                avatarMode === m.id
                                                     ? 'border-cyber-cyan bg-cyber-cyan/10 text-white shadow-[0_0_15px_rgba(var(--primary-color-rgb),0.15)]'
                                                     : 'border-white/10 bg-transparent text-gray-400 hover:border-white/20 hover:text-white'
                                             }`}

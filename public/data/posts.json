@@ -1,6 +1,258 @@
 {
   "posts": [
     {
+      "id": 3784,
+      "date": "2026-11-30T06:11:18.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/11/2026-11-30T06-11-18-9...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3784,
+      "tags": [
+        "audiotech",
+        "vst",
+        "synth",
+        "opensource",
+        "musicproduction",
+        "design",
+        "p0rt4l"
+      ],
+      "content": "🎹 SWTDR34MZ: Бесплатные VST-плагины и моды\n\n📌 TL;DR: Коллекция бесплатных синтезаторов и утилит для музыкального продакшна с удобным менеджером плагинов P0RT4L.\n\nПроект предлагает качественные VST3, AU и MPC плагины, вдохновленные классическими аппаратными синтезаторами вроде Sequential Prophet-6 и Moog Muse. Разработчик также выпустил P0RT4L — единый хаб для установки, обновления и удаления инструментов в один клик без прав администратора.\n\n• 🔹 8 бесплатных VST-плагинов и 5 MPC-инструментов\n• 🔹 Кроссплатформенность: Windows, Mac и Linux\n• 🔹 Утилита P0RT4L для автоматического управления софтом\n\n💡 Почему это важно: Музыканты получают профессиональный инструментарий с открытым доступом и удобной экосистемой без лишней рутины.\n\n🔗 Источник\n\n#AudioTech #VST #Synth #OpenSource #MusicProduction\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-30T06-11-18-912Z-791bc691.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-30T06-11-18-912Z-791bc691.jpg\n\n## Tags\n\n#telegram-import #live-sync #audiotech #vst #synth #opensource #musicproduction #design #p0rt4l",
+      "title_en": "🎹 SWTDR34MZ: Free VST plugins and mods",
+      "content_en": "🎹 SWTDR34MZ: Free VST Plugins and Mods\n\n📌 TL;DR: A collection of free synthesisers and utilities for music production with the user-friendly P0RT4L plugin manager.\n\nThe project offers high-quality VST3, AU, and MPC plugins inspired by classic hardware synthesisers such as the Sequential Prophet-6 and Moog Muse. The developer has also released P0RT4L — a single hub for installing, updating, and removing instruments with one click, without requiring administrator rights.\n\n• 🔹 8 free VST plugins and 5 MPC instruments\n• 🔹 Cross-platform compatibility: Windows, Mac, and Linux\n• 🔹 P0RT4L utility for automatic software management\n\n💡 Why it matters: Musicians get professional tools with open access and a user-friendly ecosystem, without unnecessary routine tasks.\n\n🔗 Source\n\n#AudioTech #VST #Synth #OpenSource #MusicProduction\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-30T06-11-18-912Z-791bc691.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-30T06-11-18-912Z-791bc691.jpg\n\n## Tags\n\n#telegram-import #live-sync #audiotech #vst #synth #opensource #musicproduction #design #p0rt4l"
+    },
+    {
+      "id": 3783,
+      "date": "2026-11-29T18:46:42.000Z",
+      "title": "🎧 Аудиоверсия поста",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3783,
+      "tags": [],
+      "content": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T18-46-41-996Z-75ec85ff.mp3)\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "Untitled post",
+      "content_en": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T18-46-41-996Z-75ec85ff.mp3)\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
+      "id": 3782,
+      "date": "2026-11-29T18:46:20.000Z",
+      "title": "🎛 Прокачал генеративный звук на alevoldon.com",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3782,
+      "tags": [
+        "sounddesign",
+        "webaudio",
+        "synth",
+        "creativecoding",
+        "devlog",
+        "design",
+        "security",
+        "alevoldon",
+        "mind",
+        "vault"
+      ],
+      "content": "0 КБ аудиофайлов, зато теперь звучит как настоящий аналоговый Eurorack 🔊\n\nНа сайте давно жил свой Web Audio движок с модульным синтезатором, но по факту фон был довольно плоским — две моно-синусоиды на одном аккорде и сухой цифровой дилей. Сегодня пересобрал звуковой движок с нуля, всё ещё без единого MP3/WAV-файла (чистый синтез в браузере):\n\n• 🔹 Жирный стерео-дрон вместо тонкого гула: теперь играют 3 осциллятора — глубокий sine sub-bass + слегка расстроенные (±6 cents) triangle и sawtooth, разведенные по стерео. Наконец-то крутилки VCF Cutoff / Resonance / LFO в модульном синтезаторе дают настоящий аналоговый свип.\n• 🔹 Процедурный Stereo Reverb (2.4s) + Tape Delay: импульс реверба генерируется прямо в памяти при старте, а в петле обратной связи дилея стоят LPF 1850 Hz и HPF 120 Hz — эхо мягко темнеет и растворяется в пространстве, как на ленточном дилее.\n• 🔹 Генеративный эмбиент в духе Brian Eno: фон больше не застревает на одной ноте. Каждые 11–17 секунд дрон плавно перетекает по 4-аккордовой прогрессии (свой лад под каждую из 4 тем: cyber, solar, emerald, void), а раз в 3–7 секунд в случайной точке стерео пролетают редкие ноты-блики.\n• 🔹 Пентатоника в графе Mind Vault: наведение мыши на узлы теперь играет 7-ступенную пентатонику с панорамой слева направо — можно буквально «сыграть» на графе своих заметок, и ни одной фальшивой ноты.\n• 🔹 Студийные мелочи: мягкая атака 3–6ms на всех UI-звуках (убрали цифровые щелчки), DynamicsCompressorNode на мастере (никакого клиппинга даже на злом резонансе) и плавная автопауза при сворачивании вкладки.\n\nЗаценить можно на https://alevoldon.com — включай режим Immersive (желательно в наушниках), открывай модульный синт и поводи мышью по графу Mind Vault 🎧\n\n#sounddesign #webaudio #synth #creativecoding #devlog\n\n## Links\n\n- https://alevoldon.com\n\n## Tags\n\n#telegram-import #live-sync #sounddesign #webaudio #synth #creativecoding #devlog #design #security #alevoldon #mind #vault",
+      "title_en": "0 KB of audio files, but now it sounds like a real analogue Eurorack 🔊",
+      "content_en": "0 KB of audio files, but now it sounds like a real analogue Eurorack 🔊\n\nThe website has long had its own Web Audio engine with a modular synthesiser, but in reality, the background was rather flat — two mono sine waves on one chord and a dry digital delay. Today, I rebuilt the audio engine from scratch, still without a single MP3/WAV file (pure synthesis in the browser):\n\n• 🔹 A rich stereo drone instead of a faint hum: now 3 oscillators are playing — a deep sine sub-bass + slightly detuned (±6 cents) triangle and sawtooth waveforms, panned in stereo. At last, the VCF Cutoff / Resonance / LFO knobs on the modular synthesizer deliver a true analogue sweep.\n\n• 🔹 Procedural Stereo Reverb (2.4s) + Tape Delay: The reverb impulse is generated directly in memory at startup, and the delay feedback loop contains an LPF at 1850 Hz and an HPF at 120 Hz — the echo gently darkens and dissolves into the space, just like with a tape delay. • 🔹 Generative ambient in the spirit of Brian Eno: the background no longer gets stuck on one note.\n\nEvery 11–17 seconds, the drone smoothly transitions through a 4-chord progression (with its own key for each of the 4 themes: cyber, solar, emerald, void), and every 3–7 seconds, rare note-glimmers flash at a random point in the stereo field. • 🔹 Pentatonic scale in the Mind Vault graph: hovering the mouse over the nodes now plays a 7-step pentatonic scale with panning from left to right — you can literally \"play\" your notes graph, and there won't be a single off-key note.\n\n• 🔹 Studio tweaks: soft attack of 3–6 ms on all UI sounds (no more digital clicks), DynamicsCompressorNode on the master (no clipping even with harsh resonance), and a smooth auto-pause when minimising the tab.\n\nYou can check it out at https://alevoldon.com — turn on Immersive mode (preferably with headphones), open the modular synth, and move your mouse over the Mind Vault graph 🎧\n\n#sounddesign #webaudio #synth #creativecoding #devlog\n## Links\n\n- https://alevoldon.com\n\n## Tags\n\n#telegram-import #live-sync #sounddesign #webaudio #synth #creativecoding #devlog #design #security #alevoldon #mind #vault"
+    },
+    {
+      "id": 3781,
+      "date": "2026-11-29T18:29:38.000Z",
+      "title": "🎧 Аудиоверсия поста",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3781,
+      "tags": [],
+      "content": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T18-29-38-382Z-53627379.mp3)\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "Untitled post",
+      "content_en": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T18-29-38-382Z-53627379.mp3)\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
+      "id": 3780,
+      "date": "2026-11-29T18:29:19.000Z",
+      "title": "🚀 Апгрейд alevoldon.com → v1.9.0: выкинули 1 МБ лишнего JS, подняли свой медиа-...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3780,
+      "tags": [
+        "devlog",
+        "portfolio",
+        "cloudflare",
+        "r2",
+        "webdev",
+        "ai",
+        "frontend",
+        "backend",
+        "design",
+        "3d",
+        "mobile",
+        "telegram",
+        "github",
+        "code",
+        "audit"
+      ],
+      "content": "Сегодня устроил полный техосмотр своего портфолио — от кода и бандла до инфраструктуры, на которой крутятся боты. Что получилось сделать за вечер:\n\n• 🔹 Убрали p5.js → −1.08 MB из бандла Оказалось, что тяжелая библиотека p5 (больше мегабайта + 15 транзитивных зависимостей и пара уязвимостей из npm audit) использовалась ровно в одном месте — для генеративных превьюшек проектов с 36 частицами. Переписали ту же самую математику (seeded PRNG + 3D-шум Перлина + палитры тем) напрямую на нативный HTML5 Canvas 2D. Визуально 1-в-1, сборка ускорилась с 13.8s до 4.3s, в npm audit — 0 уязвимостей.\n• 🔹 Вынесли все медиа Mind Vault в Cloudflare R2 (0 $/мес) В posts.json накопилось почти 700 ссылок на фото и видео из Telegram, но сама папка с медиа лежала в .gitignore, поэтому на проде медиа просто не грузились. — Подняли бакет в Cloudflare R2 (10 GB бесплатно, 0 $ за трафик, нормальный Range-стриминг для .mp4). — Залили весь архив: 441 файл (~243 MB) с июля по ноябрь. — Подключили VITE_MEDIA_BASE_URL в BrainGraph — сайт теперь берет картинки и видео напрямую с CDN.\n• 🔹 Полная автоматизация на приставке Мой бот obsidian-posts-sync крутится 24/7 на Android-приставке в Termux и сам пушит новые посты в репозиторий. Поставили туда pre-push Git-хук с инкрементальным Python-скриптом sync_media_r2.py — теперь при каждом автопуше бота новые фото и видео сами улетают в R2 раньше, чем Vercel успеет пересобрать сайт. Руками делать вообще ничего не нужно.\n• 🔹 Починили тихие баги, которые легко пропустить — В форме контактов сброс Cloudflare Turnstile в тот же тик затирал сообщение об успешной отправке и ошибки; починили + локализовали тексты и добавили валидацию Telegram-ника на бэкенде. — Починили кроссфейд видео-фона (раньше уходящее видео ставилось на паузу прямо во время затухания). — Убрали тройной запрос к GitHub API при первом действии пользователя, защитили localStorage, вычистили 2.2 MB неиспользуемых ассетов и довели ESLint до 0 errors / 0 warnings.\n\nРелиз уже в проде: https://github.com/ALEVOLDON/portfolio/releases/tag/v1.9.0\n\n#devlog #portfolio #cloudflare #r2 #webdev #ai\n\n## Links\n\n- https://github.com/ALEVOLDON/portfolio/releases/tag/v1.9.0\n\n## Tags\n\n#telegram-import #live-sync #devlog #portfolio #cloudflare #r2 #webdev #ai #frontend #backend #design #3d #mobile #telegram #github #code #audit",
+      "title_en": "Today, I carried out a full technical inspection of my portfolio — from the code and the bundle to the infrastructure on which the bots run. What I managed to do in the evening:",
+      "content_en": "Today, I conducted a thorough technical review of my portfolio — from the code and the bundle to the infrastructure that runs the bots. What I managed to do in the evening:\n\n• 🔹 We removed p5.js → −1.08 MB from the bundle. It turned out that the heavy p5 library (over one megabyte + 15 transitive dependencies and a couple of vulnerabilities from npm audit) was used in just one place — for generative previews of projects with 36 particles. We rewrote the same maths (seeded PRNG + Perlin 3D noise + theme palettes) directly in native HTML5 Canvas 2D.\n\nVisually, it's a perfect match. The build time has improved from 13.8s to 4.3s, and the npm audit shows 0 vulnerabilities. • 🔹 We moved all Mind Vault media to Cloudflare R2 ($0/month). Posts.json had accumulated almost 700 links to photos and videos from Telegram, but the media folder itself was in .gitignore, so the media simply didn't load in production. — We set up a bucket in Cloudflare R2 (10 GB free, $0 for traffic, normal Range streaming for .mp4).\n\n— Uploaded the entire archive: 441 files (~243 MB) from July to November. — We have integrated VITE_MEDIA_BASE_URL into BrainGraph — the site now pulls images and videos directly from the CDN. • 🔹 Full automation on the set-top box. My obsidian-posts-sync bot runs 24/7 on an Android set-top box in Termux and automatically pushes new posts to the repository.\n\nWe installed a pre-push Git hook there with the incremental Python script sync_media_r2.py. Now, with each auto-push of the bot, new photos and videos are automatically sent to R2 before Vercel has time to rebuild the site. You don't have to do anything manually at all.\n\n• 🔹 We fixed minor bugs that are easy to miss — In the contact form, resetting Cloudflare Turnstile in the same tick would overwrite the message about successful submission and errors; we fixed this + localised the texts and added validation of the Telegram username on the backend. — We fixed the crossfade of the video background (previously, the outgoing video was paused right during the fade-out).\n\n— We removed the triple request to the GitHub API on the user's first action, protected localStorage, cleaned up 2.2 MB of unused assets, and brought ESLint to 0 errors / 0 warnings.\n\nThe release is already in production: https://github.com/ALEVOLDON/portfolio/releases/tag/v1.9.0\n\n#devlog #portfolio #cloudflare #r2 #webdev #ai\n## Links\n\n- https://github.com/ALEVOLDON/portfolio/releases/tag/v1.9.0\n\n## Tags\n\n#telegram-import #live-sync #devlog #portfolio #cloudflare #r2 #webdev #ai #frontend #backend #design #3d #mobile #telegram #github #code #audit"
+    },
+    {
+      "id": 3778,
+      "date": "2026-11-29T16:22:28.000Z",
+      "title": "🎧 Seedj: Платформа для продюсеров",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3778,
+      "tags": [
+        "musictech",
+        "production",
+        "dj",
+        "ableton",
+        "learning",
+        "seedj"
+      ],
+      "content": "📌 TL;DR: Комплексная онлайн-экосистема для диджеев и музыкальных продюсеров с курсами от топовых артистов и доступом к софту.\n\nSeedj объединяет обучение, комьюнити и карьерные возможности для музыкантов любого уровня. Платформа предлагает структурированные треки обучения, мастер-классы в 4K и полезные ресурсы для ускорения профессионального роста в индустрии электронной музыки.\n\n• 🔹 Более 250 курсов и 70+ менторов из индустрии\n• 🔹 Встроенный доступ к последней версии Ableton Live\n• 🔹 Трекинг прогресса, сэмплы и закрытое комьюнити\n\n💡 Почему это важно: Начинающие музыканты получают не просто разрозненные уроки, а полноценный экосистемный инструмент с реальной практикой и карьерными шансами.\n\n🔗 Источник\n\n#MusicTech #Production #DJ #Ableton #Learning\n\n## Tags\n\n#telegram-import #live-sync #musictech #production #dj #ableton #learning #seedj",
+      "title_en": "📌 TL;DR: A comprehensive online ecosystem for DJs and music producers, featuring courses from top artists and access to software.",
+      "content_en": "📌 TL;DR: A comprehensive online ecosystem for DJs and music producers, featuring courses from top artists and access to software.\n\nSeedj brings together learning, community, and career opportunities for musicians of all levels. The platform offers structured learning tracks, 4K masterclasses, and useful resources to accelerate professional development in the electronic music industry.\n\n• 🔹 Over 250 courses and 70+ mentors from the industry\n• 🔹 Built-in access to the latest version of Ableton Live\n• 🔹 Progress tracking, samples, and a private community\n\n💡 Why this is important: Aspiring musicians don't just get isolated lessons but a fully-fledged ecosystem tool with real-world practice and career opportunities.\n\n🔗 Source\n\n#MusicTech #Production #DJ #Ableton #Learning\n## Tags\n\n#telegram-import #live-sync #musictech #production #dj #ableton #learning #seedj"
+    },
+    {
+      "id": 3777,
+      "date": "2026-11-29T15:50:53.000Z",
+      "title": "🚀 Математический прорыв благодаря ИИ",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3777,
+      "tags": [
+        "ai",
+        "math",
+        "science",
+        "singularity",
+        "technews"
+      ],
+      "content": "📌 TL;DR: График решенных математических проблем резко взлетел вверх в 2025–2026 годах, демонстрируя наступление технологической сингулярности.\n\nИскусственный интеллект начал массово решать сложные математические задачи, которые веками оставались открытыми. Резкий вертикальный скачок на графике наглядно показывает экспоненциальный рост возможностей современных моделей в фундаментальной науке.\n\n• 🔹 Экспоненциальный рост решенных задач с 2025 года\n• 🔹 Автоматизация сложных вычислений и доказательств\n• 🔹 Прорыв в фундаментальных математических гипотезах\n\n💡 Почему это важно: ИИ перестал быть просто генератором текста и становится полноценным научным агентом, ускоряющим прогресс.\n\n🔗 Источник\n\n#AI #Math #Science #Singularity #TechNews\n\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/11/2026-11-29T15-51-20-735Z-339c8bb9.mp4)\n\n## Tags\n\n#telegram-import #live-sync #ai #math #science #singularity #technews",
+      "title_en": "📌 TL;DR: The graph of solved mathematical problems skyrocketed in 2025–2026, signalling the onset of the technological singularity.",
+      "content_en": "📌 TL;DR: The graph of solved mathematical problems skyrocketed in 2025–2026, signalling the onset of the technological singularity.\n\nArtificial intelligence has begun to solve complex mathematical problems on a massive scale that had remained unsolved for centuries. The sharp vertical spike on the graph clearly illustrates the exponential growth in the capabilities of modern models in fundamental science.\n\n• 🔹 Exponential growth in the number of solved problems from 2025 onwards\n• 🔹 Automation of complex calculations and proofs\n• 🔹 Breakthrough in fundamental mathematical conjectures\n\n💡 Why this matters: AI is no longer just a text generator; it is becoming a fully fledged scientific agent that accelerates progress.\n\n🔗 Source\n\n#AI #Math #Science #Singularity #TechNews\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/11/2026-11-29T15-51-20-735Z-339c8bb9.mp4)\n\n## Tags\n\n#telegram-import #live-sync #ai #math #science #singularity #technews"
+    },
+    {
+      "id": 3776,
+      "date": "2026-11-29T13:46:50.000Z",
+      "title": "🤖 Dump Assistant Bot",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3776,
+      "tags": [
+        "ai",
+        "opensource",
+        "telegram",
+        "automation",
+        "devtools",
+        "tools",
+        "dump",
+        "gemini"
+      ],
+      "content": "📌 TL;DR: Open-source AI-помощник для Telegram-каналов и чатов с поддержкой Gemini, OpenAI и Ollama.\n\nDump Assistant Bot автоматизирует рутину комьюнити-менеджеров и генерацию контента. Инструмент умеет анализировать статьи и PDF-файлы, публиковать лонгриды через Telegraph и озвучивать посты с помощью Gemini TTS.\n\n• 🔹 Поддержка облачных и локальных LLM\n• 🔹 Автоматический анализ ссылок и файлов\n• 🔹 Встроенная защита и админ-панель\n\n💡 Почему это важно: Инструмент помогает поддерживать активность в чатах и автоматизировать публикацию контента без сложных интеграций.\n\n🔗 Источник\n\n#AI #OpenSource #Telegram #Automation #DevTools\n\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/11/2026-11-29T13-47-36-108Z-3a942a65.mp4)\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #telegram #automation #devtools #tools #dump #gemini",
+      "title_en": "🤖 Dump Assistant Bot",
+      "content_en": "📌 TL;DR: An open-source AI assistant for Telegram channels and chats with support for Gemini, OpenAI and Ollama.\n\nDump Assistant Bot automates the routine tasks of community managers and content generation. The tool can analyse articles and PDF files, publish longreads via Telegraph and voice posts using Gemini TTS.\n\n• 🔹 Support for cloud and local LLMs\n• 🔹 Automatic analysis of links and files\n• 🔹 Built-in security and admin panel\n\n💡 Why this is important: The tool helps maintain activity in chats and automate content publication without complex integrations.\n\n🔗 Source\n\n#AI #OpenSource #Telegram #Automation #DevTools\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/11/2026-11-29T13-47-36-108Z-3a942a65.mp4)\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #telegram #automation #devtools #tools #dump #gemini"
+    },
+    {
+      "id": 3775,
+      "date": "2026-11-29T12:30:36.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-30-37-7...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3775,
+      "tags": [
+        "ai",
+        "webdev",
+        "frontend",
+        "javascript",
+        "opensource"
+      ],
+      "content": "🚀 Создание качественного фронтенда с AI\n\n📌 TL;DR: Бесплатный курс от freeCodeCamp учит создавать крутые веб-приложения вместо генерации мусорного кода с помощью ИИ.\n\nЗабудьте про низкокачественный контент и шаблонный «AI slop». Новый практический курс показывает, как эффективно использовать нейросети для разработки качественных интерфейсов и деплоя их на Cloudflare Pages.\n\n• 🔹 Практика на реальном проекте финансового трекера\n• 🔹 Уроки по эффективному промптингу для фронтенда\n• 🔹 Полный цикл разработки от идеи до деплоя\n\n💡 Почему это важно: Курс помогает разработчикам перестать генерировать хаос и научиться выжимать реальную пользу из инструментов искусственного интеллекта.\n\n🔗 Источник\n\n#AI #WebDev #Frontend #JavaScript #OpenSource\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-30-37-726Z-4fde5912.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-30-37-726Z-4fde5912.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #webdev #frontend #javascript #opensource",
+      "title_en": "🚀 Creating a high-quality frontend with AI",
+      "content_en": "🚀 Creating a high-quality frontend with AI\n\n📌 TL;DR: A free course from freeCodeCamp teaches you how to build great web applications instead of generating junk code using AI.\n\nForget about low-quality content and generic \"AI slop\". This new practical course shows how to effectively use neural networks to develop high-quality interfaces and deploy them on Cloudflare Pages.\n\n• 🔹 Practical experience on a real financial tracker project\n• 🔹 Lessons on effective prompting for the frontend\n• 🔹 Full development cycle from idea to deployment\n\n💡 Why it matters: The course helps developers stop creating chaos and learn how to get real value out of AI tools.\n\n🔗 Source\n\n#AI #WebDev #Frontend #JavaScript #OpenSource\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-30-37-726Z-4fde5912.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-30-37-726Z-4fde5912.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #webdev #frontend #javascript #opensource"
+    },
+    {
+      "id": 3774,
+      "date": "2026-11-29T12:15:49.000Z",
+      "title": "🎧 Аудиоверсия поста",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3774,
+      "tags": [],
+      "content": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-15-50-075Z-8a3f0055.mp3)\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "Untitled post",
+      "content_en": "## Media\n\n- [audio](https://alevoldon.com/media/telegram/2026/11/2026-11-29T12-15-50-075Z-8a3f0055.mp3)\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
+      "id": 3773,
+      "date": "2026-11-29T12:15:32.000Z",
+      "title": "🎙 Большое обновление Dump Assistant Bot: аудиопосты и полный апгрейд",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3773,
+      "tags": [
+        "telegrambot",
+        "ai",
+        "gemini",
+        "opensource",
+        "devlog",
+        "frontend",
+        "telegram",
+        "github",
+        "code"
+      ],
+      "content": "Провели аудит нашего Telegram-ассистента, закрыли все баги и добавили экспериментальную фичу — теперь посты можно ещё и слушать!\n\n• 🔹 Аудиоверсия постов (Gemini TTS): бот сам переписывает пост в живой разговорный скрипт и озвучивает его в MP3 — аудио-плеер прикрепляется тихим сообщением прямо под постом.\n• 🔹 Публикация и Telegraph: длинные посты (>3800 симв.) корректно уходят в Instant View, анонсы и подписи безопасно экранируются и не обрываются.\n• 🔹 Комментарии и безопасность: починили Reply-ответы на уведомления из групп, перевели служебные сообщения на HTML, добавили атомарную запись состояния, timingSafeEqual, усиленную SSRF-защиту и 0 уязвимостей в npm audit.\n\n92 автотеста — всё зелёное, бот уже крутится на приставке. Послушайте аудиоверсию прямо ниже 👇\n\nhttps://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #AI #Gemini #OpenSource #DevLog\n\n## Links\n\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #ai #gemini #opensource #devlog #frontend #telegram #github #code",
+      "title_en": "We audited our Telegram assistant, fixed all the bugs and added an experimental feature — now you can also listen to posts!",
+      "content_en": "We audited our Telegram assistant, fixed all the bugs, and added an experimental feature — now you can also listen to posts!\n\n• 🔹 Audio version of posts (Gemini TTS): The bot itself rewrites the post into a natural-sounding conversational script and converts it into an MP3 file — the audio player is attached as a silent message directly under the post. • 🔹 Publication and Telegraph: Long posts (>3,800 characters) are correctly transferred to Instant View, while announcements and captions are safely escaped and are not cut off.\n\n• 🔹 Comments and security: We fixed Reply responses to notifications from groups, converted service messages to HTML, added atomic state recording, timingSafeEqual, enhanced SSRF protection, and 0 vulnerabilities in npm audit.\n\n92 automated tests — everything is green, and the bot is already running on the console. Listen to the audio version right below 👇\n\nhttps://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #AI #Gemini #OpenSource #DevLog\n## Links\n\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #ai #gemini #opensource #devlog #frontend #telegram #github #code"
+    },
+    {
+      "id": 3772,
+      "date": "2026-11-29T11:51:58.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-4...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3772,
+      "tags": [
+        "telegrambot",
+        "opensource",
+        "ai",
+        "nodejs",
+        "frontend",
+        "backend",
+        "telegram",
+        "github",
+        "code"
+      ],
+      "content": "🛠 Большое обновление Dump Assistant Bot\n\nПровели аудит нашего Telegram-ассистента и выкатили апдейт с исправлениями в ядре, публикации и безопасности:\n\n• 🔹 Публикация: длинные посты (>3800 симв.) теперь корректно уходят в Telegraph (Instant View), анонсы и подписи к обложкам безопасно экранируются и не выходят за лимит.\n• 🔹 Комментарии и DM: починили Reply-ответы на уведомления из групп и перевели служебные сообщения на HTML — ники с _ больше не ломают отправку.\n• 🔹 Безопасность: атомарная запись state.json, timingSafeEqual для Mini App, усиленная SSRF-защита (IPv6 и gzip), асинхронный деплой медиа и 0 уязвимостей в npm audit.\n\nЧто ещё под капотом\n\n- Ключ Gemini API перенесён в заголовок x-goog-api-key\n- Добавлены редиректы для og:image и таймауты Telegraph\n- 85/85 автотестов зелёныеhttps://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #OpenSource #AI #NodeJS\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #opensource #ai #nodejs #frontend #backend #telegram #github #code",
+      "title_en": "🛠 Major update to Dump Assistant Bot",
+      "content_en": "🛠 Major update to Dump Assistant Bot\n\nWe audited our Telegram Assistant and released an update with fixes to the core, publishing and security:\n\n• 🔹 Publishing: Long posts (>3,800 characters) now correctly go to Telegraph (Instant View), and teasers and cover captions are safely escaped and do not exceed the limit. • 🔹 Comments and DMs: We've fixed Reply responses to notifications from groups and converted service messages to HTML — usernames with _ no longer break sending.\n\n• 🔹 Security: atomic state.json write, timingSafeEqual for Mini App, enhanced SSRF protection (IPv6 and gzip), asynchronous media deployment, and 0 vulnerabilities in npm audit.\n\nWhat else is under the hood?\n\n- The Gemini API key has been moved to the x-goog-api-key header\n- Added redirects for og:image and Telegraph timeouts\n- 85/85 automated tests are greenhttps://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #OpenSource #AI #NodeJS\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #opensource #ai #nodejs #frontend #backend #telegram #github #code"
+    },
+    {
+      "id": 3771,
+      "date": "2026-11-29T11:48:31.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-4...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3771,
+      "tags": [
+        "telegrambot",
+        "opensource",
+        "ai",
+        "nodejs",
+        "devlog",
+        "frontend",
+        "backend",
+        "telegram",
+        "github",
+        "code",
+        "json",
+        "state"
+      ],
+      "content": "🛠 Большое обновление Dump Assistant Bot: безопасность, стабильность и новые фиксы\n\nПровели глубокий аудит нашего Telegram-ассистента и выкатили крупный апдейт с исправлениями в ядре, публикации и безопасности.\n\nЧто улучшили:\n\n• 🔹 Надёжная публикация: длинные посты (>3800 символов) теперь корректно уходят в режим статей Telegraph (Instant View), а анонсы и подписи к обложкам безопасно экранируются и укладываются в лимит Telegram.\n• 🔹 Связь с читателями: починили Reply-ответы на уведомления из комментариев и перевели служебные сообщения с legacy Markdown на HTML — ники с подчёркиваниями и спецсимволы больше не ломают отправку.\n• 🔹 Безопасность и стабильность: атомарная запись state.json, timingSafeEqual для подписи Mini App, усиленная SSRF-защита (IPv6 и лимит распаковки), асинхронный деплой медиа и 0 уязвимостей в npm audit.\n\n** Технические детали обновления\n- Перенесли ключ Gemini API из query-параметров в заголовок `x-goog-api-key`\n- Добавили поддержку 3xx-редиректов при загрузке `og:image` и таймауты на запросы к Telegraph\n- Ограничили рост истории тредов в `state.json` и улучшили `graceful shutdown`\n- Добавили регрессионные тесты (всего 85/85 зелёных) и обновили Docker/CI\nКод проекта открыт на GitHub: https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #OpenSource #AI #NodeJS #DevLog\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #opensource #ai #nodejs #devlog #frontend #backend #telegram #github #code #json #state",
+      "title_en": "🛠 Major update to Dump Assistant Bot: security, stability and new fixes",
+      "content_en": "🛠 Major update to Dump Assistant Bot: security, stability and new fixes\n\nWe conducted an in-depth audit of our Telegram Assistant and released a major update with fixes to the core, publishing and security.\n\nWhat we've improved:\n\n• 🔹 Reliable publishing: Long posts (>3,800 characters) now correctly switch to Telegraph Articles mode (Instant View), and teasers and cover captions are safely escaped and kept within Telegram's limit. • 🔹 Communication with readers: We have fixed Reply responses to notifications from comments and converted service messages from legacy Markdown to HTML — usernames with underscores and special characters no longer cause sending to fail.\n\n• 🔹 Security and stability: atomic writing of state.json, timingSafeEqual for Mini App signatures, enhanced SSRF protection (IPv6 and unpacking limit), asynchronous media deployment, and 0 vulnerabilities in npm audit.\n\n** Technical details of the update\n- Moved the Gemini API key from the query parameters to the `x-goog-api-key` header\n- Added support for 3xx redirects when loading `og:image` and timeouts for requests to Telegraph\n- Limited the growth of the thread history in `state.json` and improved `graceful shutdown`\n- Added regression tests (85/85 green in total) and updated Docker/CI\nThe project code is open on GitHub:\n\nhttps://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n#TelegramBot #OpenSource #AI #NodeJS #DevLog\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/11/2026-11-29T11-48-54-447Z-829c3636.jpg\n- https://github.com/ALEVOLDON/Dump-Assistant-Bot\n\n## Tags\n\n#telegram-import #live-sync #telegrambot #opensource #ai #nodejs #devlog #frontend #backend #telegram #github #code #json #state"
+    },
+    {
       "id": 3770,
       "date": "2026-11-29T05:32:58.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/11/2026-11-29T05-32-59-4...",
@@ -5462,248 +5714,6 @@
         "gateway"
       ],
       "content": "📌 TL;DR: Модель Jev интегрирована в экосистему Vercel AI Gateway, открывая новые возможности для разработчиков.\n\nПлатформа Vercel продолжает расширять список поддерживаемых инструментов для создания интеллектуальных приложений. Интеграция Jev позволяет разработчикам легко подключать эту модель в свои проекты через единую точку входа.\n\nЭто обновление упрощает маршрутизацию запросов и тестирование различных языковых моделей без необходимости менять инфраструктурный код под каждого отдельного провайдера.\n\n💡 Почему это важно: Единые шлюзы вроде Vercel AI Gateway экономят время на интеграцию и позволяют гибко управлять затратами и производительностью AI-приложений.\n\n🔗 Источник\n\n#AI #Vercel #LLM #DevTools #WebDev\n\n## Tags\n\n#telegram-import #live-sync #ai #vercel #llm #devtools #webdev #tools #gateway #для #модель"
-    },
-    {
-      "id": 3482,
-      "date": "2026-09-17T07:36:55.000Z",
-      "title": "🌐 Modern Web Guidance: экспертиза веб-платформы для ИИ-агентов",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3482,
-      "tags": [
-        "webdev",
-        "chromedevtools",
-        "aiagents",
-        "devtools",
-        "webplatform",
-        "design",
-        "tools",
-        "chrome",
-        "modern"
-      ],
-      "content": "📌 TL;DR: Проект Modern Web Guidance преодолел отметку в 10 000 установок, интегрируя глубокие знания веб-стандартов прямо в воркфлоу ИИ-агентов.\n\nКоманда Chrome for Developers отмечает важный рубеж: инструмент Modern Web Guidance набирает популярность среди разработчиков. Решение создано для того, чтобы передать экспертизу веб-платформы автономным ИИ-агентам и сделать разработку эффективнее.\n\nСвязка этих навыков с инструментами вроде Chrome DevTools позволяет ИИ не только проводить аудит производительности приложений, но и самостоятельно находить и исправлять ошибки в коде. Это открывает новый уровень автоматизации для фронтенд-инженеров.\n\n• 🔹 Интеграция веб-экспертизы в агентские воркфлоу\n• 🔹 Автоматический аудит производительности через Chrome DevTools\n• 🔹 Автоисправление ошибок в коде с помощью ИИ\n• 🔹 Активное сообщество разработчиков (более 10 000 установок)\n\n💡 Почему это важно: Инструмент стирает грань между написанием кода человеком и его отладкой ИИ-агентами, опираясь на актуальные стандарты современной веб-платформы.\n\n🔗 Источник\n\n#WebDev #ChromeDevTools #AIAgents #DevTools #WebPlatform\n\n## Tags\n\n#telegram-import #live-sync #webdev #chromedevtools #aiagents #devtools #webplatform #design #tools #chrome #modern #веб-платформы"
-    },
-    {
-      "id": 3481,
-      "date": "2026-09-16T23:38:39.000Z",
-      "title": "🤖 Эра домашних роботов: почему через 1.5 года каждый сможет запустить hardware-...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3481,
-      "tags": [
-        "ai",
-        "robotics",
-        "hardware",
-        "opensource",
-        "devtools",
-        "techtrends",
-        "design",
-        "3d",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Развитие ИИ-инструментов, доступность 3D-печати и открытый софт снижают порог входа в робототехнику до уровня обычного софтверного стартапа.\n\nИнвестор и предприниматель Грег Айзенберг поделился видением того, как генеративный ИИ и экосистема сервисов аренды меняют аппаратную индустрию. Теперь для создания робота или умного устройства не нужно строить завод или собирать команду инженеров — каждый этап можно делегировать или автоматизировать.\n\nСовременный стек технологий позволяет пройти путь от идеи до готового продукта за минимальные деньги. Искусственный интеллект управляет САПР-системами и пишет параметрический код, доступные 3D-принтеры и службы вроде JLCPCB закрывают вопрос прототипирования и электроники, а готовые открытые платформы предоставляют софт для обучения роботов.\n\n💡 Почему это важно: Создание физических продуктов перестает быть прерогативой гигантов. Разработчики могут собирать нишевые аппаратные решения так же легко, как SaaS-приложения, используя готовые симуляторы, ИИ-агентов и глобальные цепочки поставок.\n\n🔍 **Пошаговый гайд по созданию железа от идеи до продаж:**• 🔹 Дизайн: Используйте Astra для управления Blender и KiCad или просите Claude писать код на build123d для экспорта в STL.\n• 🔹 Прототип: Печатайте на Bambu A1 дома или заказывайте печать и фрезеровку на JLC3DP и PCBWay.\n• 🔹 Электроника: Проектируйте платы в KiCad, заказывайте сборку на JLCPCB, а в качестве «мозга» используйте ESP32 или Raspberry Pi.\n• 🔹 Софт и движение: Берите готовые платформы вроде Unitree Go2, открытого двуногого робота от Hugging Face или фреймворк LeRobot с симуляцией в MuJoCo и Isaac Lab.\n• 🔹 Производство: Ищите фабрики через Alibaba, предварительно проверяя реальные цены на 1688.\n• 🔹 Валидация: Ищите идеи на Reddit и Etsy по фразам вроде «I wish someone made» — если энтузиасты мастерят что-то вручную, рынок уже готов.\n\n🔗 Источник\n\n#AI #Robotics #Hardware #OpenSource #DevTools #TechTrends\n\n## Tags\n\n#telegram-import #live-sync #ai #robotics #hardware #opensource #devtools #techtrends #design #3d #tools #или #для #вроде"
-    },
-    {
-      "id": 3480,
-      "date": "2026-09-16T23:34:35.000Z",
-      "title": "🚀 Muse Code от Meta теперь доступен на Windows",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3480,
-      "tags": [
-        "meta",
-        "windows",
-        "devtools",
-        "opensource",
-        "powershell",
-        "tools",
-        "code"
-      ],
-      "content": "📌 TL;DR: Инструмент разработки Muse Code получил нативную поддержку Windows без необходимости использовать WSL.\n\nMeta выпустила нативную версию Muse Code для операционной системы Windows. Теперь разработчики могут запускать инструмент напрямую, минуя подсистему WSL, что значительно упрощает рабочий процесс на ПК.\n\nРелиз оптимизирован как для x64, так и для ARM64 архитектур. Инструмент изначально работает в безопасной песочнице, понимает синтаксис PowerShell и поддерживает установку без прав администратора.\n\n• 🔹 Нативная поддержка x64 и ARM64\n• 🔹 Работа без WSL\n• 🔹 Интеграция с PowerShell\n• 🔹 Безопасная песочница по умолчанию\n• 🔹 Установка без прав администратора\n\n💡 Почему это важно: Нативная интеграция с Windows и PowerShell убирает лишний барьер для разработчиков на ПК, экономя время на настройку окружения.\n\n🔗 Источник\n\n#Meta #Windows #DevTools #OpenSource #PowerShell\n\n## Tags\n\n#telegram-import #live-sync #meta #windows #devtools #opensource #powershell #tools #без #для #code"
-    },
-    {
-      "id": 3479,
-      "date": "2026-09-16T22:41:44.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-16T22-41-43-7...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3479,
-      "tags": [
-        "ai",
-        "aiagents",
-        "automation",
-        "deepseek",
-        "gemini",
-        "devtools",
-        "tools"
-      ],
-      "content": "📰 Команда автономных AI-разработчиков за 20 центов: итоги безумного вечера\n\nРешил устроить стресс-тест своей AI-студии разработки. Идея простая: даешь одну строчку на русском языке («Сделай нормальный редизайн лендинга в Bento Grid стиле, без AI-слопа и эмодзи вместо иконок»), а 5 специализированных агентов сами проектируют, верстают, гоняют тесты и коммитят в Git.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #AIAgents #Automation #DeepSeek #Gemini #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-16T22-41-43-791Z-3c367e9e.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-16T22-41-43-791Z-3c367e9e.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #aiagents #automation #deepseek #gemini #devtools #tools"
-    },
-    {
-      "id": 3478,
-      "date": "2026-09-16T17:30:06.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-16T17-30-07-4...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3478,
-      "tags": [
-        "ai",
-        "openrouter",
-        "deepseek",
-        "machinelearning",
-        "tech",
-        "devtools",
-        "learning",
-        "tools"
-      ],
-      "content": "📰 Тайная модель Union Alpha на OpenRouter: Тест, спеки и суровый вердикт\n\nНа днях на платформе OpenRouter тихо появилась новая экспериментальная модель `stealth/union-alpha`. Появление подобных stealth-моделей всегда вызывает ажиотаж в техническом сообществе, ведь под этим статусом ведущие лаборатории часто обкатывают свои флагманы перед официальным релизом. В этой статье мы разберем характеристики новинки, проведем живые тесты и выясним, стоит ли использовать её в реальных продакшн-пайплайнах.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #OpenRouter #DeepSeek #MachineLearning #Tech #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-16T17-30-07-433Z-ce228d5c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-16T17-30-07-433Z-ce228d5c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #openrouter #deepseek #machinelearning #tech #devtools #learning #tools #модель"
-    },
-    {
-      "id": 3477,
-      "date": "2026-09-16T16:17:35.000Z",
-      "title": "🚗 Новый теневой SEO-хак для продвижения на картах",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3477,
-      "tags": [
-        "seo",
-        "googlemaps",
-        "localseo",
-        "technews",
-        "algorithms",
-        "google"
-      ],
-      "content": "📌 TL;DR: Предприимчивые специалисты используют машины с сотнями работающих смартфонов для искусственной накрутки популярности локального бизнеса в Google.\n\nВ сети активно обсуждают необычный метод манипуляции поисковой выдачей и картами. Суть схемы заключается в физическом перемещении сотен мобильных устройств с запущенными поисковыми запросами и построением маршрутов к конкретной точке.\n\nЭтот метод опирается на реальный патент Google, который учитывает запросы направлений и геоданные пользователей как сигнал о популярности места. Подобные услуги уже появляются на рынке как радикальный способ поднять локальный рейтинг заведения.\n\n• 🔹 Использование сотен реальных устройств вместо ботов\n• 🔹 Эксплуатация алгоритмов ранжирования по геолокации\n• 🔹 Создание искусственного спроса на основе патентных особенностей\n• 🔹 Обход стандартных цифровых фильтров за счет реального железа\n\n💡 Почему это важно: Физические манипуляции с цифровыми алгоритмами демонстрируют уязвимости в системах геопространственного ранжирования, с которыми поисковым гигантам еще только предстоит бороться.\n\n🔗 Источник\n\n#SEO #GoogleMaps #LocalSEO #TechNews #Algorithms\n\n## Tags\n\n#telegram-import #live-sync #seo #googlemaps #localseo #technews #algorithms #google #для #как"
-    },
-    {
-      "id": 3476,
-      "date": "2026-09-16T16:14:38.000Z",
-      "title": "🥷 Union Alpha: новая мультимодальная модель для кода и агентов",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3476,
-      "tags": [
-        "ai",
-        "openrouter",
-        "machinelearning",
-        "llm",
-        "devtools",
-        "opensource",
-        "learning",
-        "tools",
-        "alpha",
-        "union"
-      ],
-      "content": "📌 TL;DR: На OpenRouter появилась в открытом доступе мощная stealth-модель Union Alpha с контекстом на 256K токенов и поддержкой tool calling.\n\nПлатформа OpenRouter добавила в каталог новую загадочную разработку от Union Alpha. Модель позиционируется как универсальное решение продвинутого уровня, оптимизированное для исследовательских задач, написания кода и автономных агентских воркфлоу.\n\nГлавная особенность релиза — модель доступна бесплатно на этапе сбора фидбека. При этом заявленные характеристики не уступают ведущим фронтирным решениям на рынке, что делает ее отличным кандидатом для тестирования в сложных пайплайнах.\n\n• 🔹 Контекстное окно: 256K токенов\n• 🔹 Мультимодальность: поддержка работы с разными типами данных\n• 🔹 Интеграции: встроенный tool calling для работы с внешними инструментами\n• 🔹 Стоимость: бесплатно для всех пользователей на этапе тестирования\n\n💡 Почему это важно: Разработчики получают бесплатный доступ к инструменту топового уровня с огромным контекстом, который идеально подходит для прототипирования сложных агентских систем.\n\n🔗 Источник\n\n#AI #OpenRouter #MachineLearning #LLM #DevTools #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #ai #openrouter #machinelearning #llm #devtools #opensource #learning #tools #для #alpha #union"
-    },
-    {
-      "id": 3475,
-      "date": "2026-09-16T04:59:44.000Z",
-      "title": "🎛 Легендарные синтезаторы Elektron теперь в вашей DAW",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3475,
-      "tags": [
-        "elektron",
-        "monomachine",
-        "machinedrum",
-        "synthesizer",
-        "musicproduction",
-        "vst",
-        "audioplugins",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Культовые аппаратные инструменты Monomachine и Machinedrum получили полноценные программные эмуляторы для работы на компьютере.\n\nКомпания Elektron ассоциируется с золотым стандартом электронного железа. Теперь классические грувбоксы Monomachine и Machinedrum, определившие звучание целой эпохи IDM и техно, официально перенесены в программный формат. Новые эмуляторы позволяют использовать оригинальные алгоритмы синтеза и секвенсирования прямо внутри вашей DAW без необходимости охотиться за редким и дорогим железом на вторичном рынке.\n\nПроект закрывает давнюю потребность продюсеров и саунд-дизайнеров, которые хотели получить фирменный характер звучания Elektron в привычном цифровом окружении. Разработчики обещают максимальное сохранение оригинального процесса работы и глубокую интеграцию с современными студийными стандартами.\n\n• 🔹 Точное воссоздание оригинальной схемотехники и алгоритмов синтеза\n• 🔹 Глубокие возможности маршрутизации и модуляции\n• 🔹 Интеграция с популярными DAW через стандартные плагины\n• 🔹 Сохранение классического интерфейса и логики управления Elektron\n\n💡 Почему это важно: Продюсеры получают доступ к культовому аналоговому и цифровому звуку легендарных приборов в удобном цифровом формате для современных сессий.\n\n🔗 Источник\n\n#Elektron #Monomachine #Machinedrum #Synthesizer #MusicProduction #VST #AudioPlugins\n\n## Tags\n\n#telegram-import #live-sync #elektron #monomachine #machinedrum #synthesizer #musicproduction #vst #audioplugins #tools #вашей #для #работы"
-    },
-    {
-      "id": 3474,
-      "date": "2026-09-16T04:59:13.000Z",
-      "title": "🧬 Мозг плодовой мушки поднял в воздух три дрона без единой строчки полетного ко...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3474,
-      "tags": [
-        "ai",
-        "robotics",
-        "neuroscience",
-        "opensource",
-        "technews"
-      ],
-      "content": "📌 TL;DR: Ученые оцифровали полную нервную систему мушки с 25 миллионами синапсов и запустили ее цифровую копию на дронах, которые полетели без обучения и нейросетей.\n\nИсследователи полностью картировали мозг одной плодовой мушки, зафиксировав каждый из 166 700 нейронов и все 25 миллионов связей между ними, после чего выложили эти данные в открытый доступ. Энтузиасты скопировали эту цифровую архитектуру и подключили три копии напрямую к беспилотникам.\n\nВ систему не закладывали алгоритмы стабилизации, полетные сценарии или правила обхода препятствий. Видеопоток с камеры дрона поступал на виртуальные глаза мушки, а активность нейронов преобразовывалась в сигналы тяги и управления. В результате один дрон стабильно завис в воздухе, второй успешно маневрировал мимо стула, а третий мягко приземлился и зафиксировал позицию.\n\n💡 Почему это важно: Эволюция потратила 350 миллионов лет на оптимизацию этой нейросети, которая умещается на кончике иглы. Проект показывает, как биологические архитектуры могут заменять громоздкие ИИ-модели и массивные дата-центры для управления робототехникой.\n\n🔗 Источник\n\n#AI #Robotics #Neuroscience #OpenSource #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #robotics #neuroscience #opensource #technews #мушки #без #дрона"
-    },
-    {
-      "id": 3473,
-      "date": "2026-09-16T04:56:43.000Z",
-      "title": "🎵 Генерация музыки уровня Suno локально на ПК",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3473,
-      "tags": [
-        "ai",
-        "audioai",
-        "opensource",
-        "yue2",
-        "wangp",
-        "machinelearning",
-        "technews",
-        "learning",
-        "suno"
-      ],
-      "content": "📌 TL;DR: Инструмент WanGP интегрировал модель YuE2, позволяющую создавать полноценные треки студийного качества всего на 4.5 ГБ видеопамяти.\n\nРазработчики получили доступ к локальной генерации треков, которая по своему качеству не уступает коммерческим решениям вроде Suno. Благодаря оптимизациям в WanGP, запустить процесс можно даже на относительно скромных видеокартах без необходимости арендовать мощные облачные серверы.\n\nНовая модель YuE2 значительно превосходит предыдущие открытые аналоги в деталях звучания, вокале и аранжировке. Теперь создавать музыкальные композиции под любые задачи можно прямо на своем железе, полностью контролируя процесс генерации и сохраняя конфиденциальность данных.\n\n• 🔹 Поддержка модели YuE2 в экосистеме WanGP\n• 🔹 Низкие системные требования: всего от 4.5 ГБ VRAM\n• 🔹 Качество генерации треков на уровне современных облачных аналогов\n• 🔹 Полная автономность и отсутствие ограничений по количеству запросов\n\n💡 Почему это важно: Локальные аудиогенераторы с низкими системными требованиями стирают грань между тяжелыми облачными студиями и домашними ПК, открывая новые возможности для контент-мейкеров и инди-разработчиков.\n\n🔗 Источник\n\n#AI #AudioAI #OpenSource #YuE2 #WanGP #MachineLearning #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #audioai #opensource #yue2 #wangp #machinelearning #technews #learning #генерации #suno #всего"
-    },
-    {
-      "id": 3472,
-      "date": "2026-09-16T04:54:35.000Z",
-      "title": "🚀 Эксперимент от бывших инженеров SpaceXAI: стартап за 3 дня",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3472,
-      "tags": [
-        "ai",
-        "startup",
-        "spacexai",
-        "grok",
-        "devlife",
-        "opensource",
-        "techtrends"
-      ],
-      "content": "📌 TL;DR: Трое экс-инженеров SpaceXAI запустили публичный марафон по созданию полноценного ИИ-продукта всего за три дня с помощью Grok Bot.\n\nКоманда в составе Мэтта Палмера, Лорен Тан и Рошана Саданани бросила себе вызов и превратила идею в рабочий проект в реальном времени. Первый день марафона был полностью посвящен глубоким исследованиям, проектированию архитектуры и фиксации продуктового плана.\n\nПроцесс разработки транслируется в прямом эфире с отдельными сессиями для инженеров, продакт-менеджеров и фаундеров. Такой подход позволяет сообществу наблюдать за реальной динамикой рождения стартапа без прикрас и маркетинговой шелухи.\n\n💡 Почему это важно: Эксперимент наглядно демонстрирует, как современные инструменты на базе ИИ сдвигают временные рамки MVP от месяцев до считанных дней.\n\n🔗 Источник\n\n#AI #Startup #SpaceXAI #Grok #DevLife #OpenSource #TechTrends\n\n## Tags\n\n#telegram-import #live-sync #ai #startup #spacexai #grok #devlife #opensource #techtrends #дня #инженеров #эксперимент"
-    },
-    {
-      "id": 3471,
-      "date": "2026-09-16T04:50:43.000Z",
-      "title": "🚀 Релиз AI-модели Jev от соавтора ChatGPT",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3471,
-      "tags": [
-        "ai",
-        "jev",
-        "chatgpt",
-        "machinelearning",
-        "technews",
-        "agi",
-        "learning"
-      ],
-      "content": "📌 TL;DR: Бывший создатель ChatGPT представил принципиально новую frontier-модель Jev, которая работает в сотни раз быстрее и дешевле аналогов.\n\nДиогу Алмейда, участвовавший в создании ChatGPT, провел последние два года в режиме секретности над новым подходом к обучению моделей под названием RLCD. Результатом стал запуск Jev — новой фронтирной AI-системы, спроектированной не для поддержания бесед, а для принятия точных решений.\n\nАрхитектура проекта кардинально меняет экономику использования нейросетей, предлагая рекордную скорость генерации и минимальную стоимость инференса. По словам автора, это кратчайший путь к реальной экономической революции на базе искусственного интеллекта.\n\n* 🔹 Скорость инференса выше в 20–200 раз по сравнению с традиционными аналогами\n* 🔹 Стоимость использования ниже в 40–400 раз, при этом генерация токенов ответа бесплатна\n* 🔹 Архитектура оптимизирована под композитный интеллект и принятие стратегических решений\n💡 Почему это важно: Переход к дешевым и быстрым моделям для принятия решений может сместить фокус индустрии с текстовых чат-ботов на автономных агентов и экономические системы.\n\n🔗 Источник\n\n#AI #Jev #ChatGPT #MachineLearning #TechNews #AGI\n\n## Tags\n\n#telegram-import #live-sync #ai #jev #chatgpt #machinelearning #technews #agi #learning #для #раз #решений"
-    },
-    {
-      "id": 3470,
-      "date": "2026-09-15T22:23:12.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-15T22-23-12-8...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3470,
-      "tags": [
-        "history",
-        "opensource",
-        "react",
-        "webdevelopment",
-        "digitalmuseum",
-        "tech",
-        "frontend"
-      ],
-      "content": "📰 Как за 48 часов оживить 12 000 лет истории: запускаем цифровой музей Донбасса и Подонцовья\n\nПоследние два дня прошли в режиме нон-стоп хакатона. Мы завершили и опубликовали в открытый доступ большой интерактивный проект — «Живая история: Бассейн Северского Донца».\n\nЭто не просто сайт со статьями, а иммерсивный цифровой музей, который переносит в прошлое региона от позднего палеолита (10 000 лет до н.э.) до современности. В этой статье мы расскажем, как создавался проект, какие технологии применялись и почему это важный шаг для популяризации науки.\n\n👉 Читать полностью в Instant View ⚡️\n\n#History #OpenSource #React #WebDevelopment #DigitalMuseum #Tech\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-15T22-23-12-897Z-902385a4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-15T22-23-12-897Z-902385a4.jpg\n\n## Tags\n\n#telegram-import #live-sync #history #opensource #react #webdevelopment #digitalmuseum #tech #frontend #как #лет #музей"
     },
     {
       "id": 3456,

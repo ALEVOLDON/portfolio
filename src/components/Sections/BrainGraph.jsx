@@ -224,7 +224,12 @@ const rewriteMarkdownMediaUrls = (markdown) => {
   );
 };
 
-const extractPostMedia = (post) => {
+const extractPostMedia = (post, language = 'en') => {
+  if (language === 'en' && post?.audio_en) {
+    const enAudioUrl = normalizeMediaUrl(post.audio_en);
+    if (enAudioUrl) return { type: 'audio', url: enAudioUrl };
+  }
+
   const content = String(post?.content || '');
   const mediaMatch = content.match(/##\s+Media\s+([\s\S]*?)(?=\n##\s+|\s*$)/i);
   if (mediaMatch) {
@@ -558,10 +563,10 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
 
   const selectedPostMedia = useMemo(() => {
     if (!selectedPost) return null;
-    const media = extractPostMedia(selectedPost);
+    const media = extractPostMedia(selectedPost, language);
     if (!media || media.url === failedMediaUrl) return null;
     return media;
-  }, [selectedPost, failedMediaUrl]);
+  }, [selectedPost, failedMediaUrl, language]);
 
   const selectedPostCleanTags = useMemo(() => {
     if (!selectedPost) return [];
@@ -1434,6 +1439,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                             <span>{language === 'ru' ? 'Аудиоверсия поста' : 'Audio Version'}</span>
                           </div>
                           <audio
+                            key={selectedPostMedia.url}
                             src={selectedPostMedia.url}
                             controls
                             preload="metadata"

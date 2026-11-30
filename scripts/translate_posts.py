@@ -32,11 +32,9 @@ def strip_inline_markdown(value):
     val = re.sub(r'\s+', ' ', val)
     return val.strip()
 
-def is_broken_post_title(title):
+def is_broken_source_title(title):
     val = str(title or '').strip()
     if not val:
-        return True
-    if has_cyrillic(val):
         return True
     if val.startswith('!['):
         return True
@@ -50,6 +48,14 @@ def is_broken_post_title(title):
         return True
     return False
 
+def is_broken_post_title(title):
+    val = str(title or '').strip()
+    if is_broken_source_title(val):
+        return True
+    if has_cyrillic(val):
+        return True
+    return False
+
 def extract_title_from_content(content):
     for line in str(content or '').splitlines():
         trimmed = line.strip()
@@ -59,7 +65,7 @@ def extract_title_from_content(content):
             break
         if re.match(r'^#{1,6}\s+', trimmed):
             return strip_inline_markdown(trimmed)
-        if re.match(r'^[-*]\s+\[?(photo|video|image|audio)\]?', trimmed, re.I):
+        if re.match(r'^[-*]\s+\[?(photo|video|image|audio|voice)\]?', trimmed, re.I):
             continue
         cleaned = strip_inline_markdown(trimmed)
         if len(cleaned) > 3:
@@ -68,7 +74,7 @@ def extract_title_from_content(content):
 
 def resolve_source_title(post):
     raw = str(post.get("title", "")).strip()
-    if not is_broken_post_title(raw):
+    if not is_broken_source_title(raw):
         return strip_inline_markdown(raw)
     from_content = extract_title_from_content(post.get("content", ""))
     if from_content:
@@ -146,6 +152,8 @@ def translate_content(translator, content):
         meta_body = ""
 
     paragraphs = [p.strip() for p in main_body.split('\n\n') if p.strip()]
+    if not paragraphs:
+        return meta_body.lstrip('\n') if meta_body else ""
     translated_paragraphs = []
 
     # Pack paragraphs into groups of ~400 chars to minimize API calls
@@ -217,15 +225,17 @@ def main():
         post_id = post.get("id", idx)
 
         # Skip if already translated properly (and not broken title or Russian text in body)
-        has_title_en = bool(post.get("title_en")) and not has_cyrillic(post.get("title_en"))
+        raw_title = resolve_source_title(post)
+        title_en_existing = str(post.get("title_en") or "").strip()
+        has_title_en = bool(title_en_existing) and not has_cyrillic(title_en_existing)
         has_content_en = bool(post.get("content_en")) and not has_cyrillic(get_main_body(post.get("content_en")))
-        is_bad_title = is_broken_post_title(post.get("title_en", ""))
+        is_placeholder_title = title_en_existing.lower() == "untitled post" and raw_title.lower() != "untitled post"
+        is_bad_title = is_broken_post_title(title_en_existing) or is_placeholder_title
 
         if not args.force and has_title_en and has_content_en and not is_bad_title:
             skipped_count += 1
             continue
 
-        raw_title = resolve_source_title(post)
         raw_content = post.get("content", "")
 
         print(f"[{idx + 1}/{limit}] Post #{post_id}: '{raw_title[:40]}...' ->", end=" ", flush=True)

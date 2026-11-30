@@ -29,7 +29,19 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent.parent
 LOCAL_MEDIA_DIR = ROOT_DIR / "public" / "media" / "telegram"
 KEY_PREFIX = "media/telegram"
-ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".webm", ".mov"}
+ALLOWED_EXTENSIONS = {
+    ".jpg", ".jpeg", ".png", ".webp", ".gif",
+    ".mp4", ".webm", ".mov",
+    ".mp3", ".ogg", ".oga", ".m4a", ".wav",
+}
+EXPLICIT_MIME_TYPES = {
+    ".mp3": "audio/mpeg",
+    ".ogg": "audio/ogg",
+    ".oga": "audio/ogg",
+    ".m4a": "audio/mp4",
+    ".wav": "audio/wav",
+    ".webp": "image/webp",
+}
 CACHE_CONTROL = "public, max-age=31536000, immutable"
 
 
@@ -120,7 +132,7 @@ def main() -> None:
             skipped += 1
             continue
 
-        content_type, _ = mimetypes.guess_type(str(file_path))
+        content_type = EXPLICIT_MIME_TYPES.get(file_path.suffix.lower()) or mimetypes.guess_type(str(file_path))[0]
         content_type = content_type or "application/octet-stream"
 
         if args.dry_run:

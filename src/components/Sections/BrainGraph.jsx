@@ -15,7 +15,8 @@ import {
   BookOpen,
   Filter,
   ArrowLeft,
-  ChevronRight
+  ChevronRight,
+  Headphones
 } from 'lucide-react';
 
 const normalizeHeadingText = (value) =>
@@ -228,11 +229,15 @@ const extractPostMedia = (post) => {
   const mediaMatch = content.match(/##\s+Media\s+([\s\S]*?)(?=\n##\s+|\s*$)/i);
   if (mediaMatch) {
     const block = mediaMatch[1];
-    const itemMatch = block.match(/[-*]\s+\[(photo|video|image)\]\((https?:\/\/[^)\s]+|\/media\/[^)\s]+)\)/i);
+    const itemMatch = block.match(/[-*]\s+\[(photo|video|image|audio|voice)\]\((https?:\/\/[^)\s]+|\/media\/[^)\s]+)\)/i);
     if (itemMatch) {
-      const type = itemMatch[1].toLowerCase() === 'video' ? 'video' : 'image';
+      const rawType = itemMatch[1].toLowerCase();
       const url = normalizeMediaUrl(itemMatch[2]);
-      if (url) return { type, url };
+      if (url) {
+        const isAudio = rawType === 'audio' || rawType === 'voice' || /\.(mp3|ogg|oga|m4a|wav)$/i.test(url);
+        const type = isAudio ? 'audio' : rawType === 'video' ? 'video' : 'image';
+        return { type, url };
+      }
     }
   }
 
@@ -241,7 +246,8 @@ const extractPostMedia = (post) => {
     const url = normalizeMediaUrl(inlineImg[1]);
     if (url && !url.endsWith('...')) {
       const isVideo = /\.(mp4|webm|mov)$/i.test(url);
-      return { type: isVideo ? 'video' : 'image', url };
+      const isAudio = /\.(mp3|ogg|oga|m4a|wav)$/i.test(url);
+      return { type: isAudio ? 'audio' : isVideo ? 'video' : 'image', url };
     }
   }
   return null;
@@ -1409,7 +1415,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                     </div>
                   </div>
 
-                  {/* Media Cover / Video Preview */}
+                  {/* Media Cover / Video / Audio Player */}
                   {selectedPostMedia && (
                     <div className="relative rounded-xl overflow-hidden border border-white/10 bg-cyber-black/60 shadow-[0_0_20px_rgba(var(--primary-color-rgb),0.12)] group">
                       {selectedPostMedia.type === 'video' ? (
@@ -1421,6 +1427,21 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                           onError={() => setFailedMediaUrl(selectedPostMedia.url)}
                           className="w-full max-h-56 object-cover bg-black"
                         />
+                      ) : selectedPostMedia.type === 'audio' ? (
+                        <div className="p-4 space-y-3 bg-gradient-to-br from-cyber-cyan/10 via-cyber-black/80 to-cyber-purple/10">
+                          <div className="flex items-center gap-2 text-xs font-semibold text-cyber-cyan uppercase tracking-wider">
+                            <Headphones className="w-4 h-4 shrink-0" />
+                            <span>{language === 'ru' ? 'Аудиоверсия поста' : 'Audio Version'}</span>
+                          </div>
+                          <audio
+                            src={selectedPostMedia.url}
+                            controls
+                            preload="metadata"
+                            onError={() => setFailedMediaUrl(selectedPostMedia.url)}
+                            style={{ colorScheme: 'dark' }}
+                            className="w-full h-10"
+                          />
+                        </div>
                       ) : (
                         <img
                           src={selectedPostMedia.url}
@@ -1505,6 +1526,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                   {filteredPosts.length > 0 ? (
                     filteredPosts.map(post => {
                       const cardTags = sanitizePostTags(post.tags, language);
+                      const isAudioPost = extractPostMedia(post)?.type === 'audio';
                       return (
                         <div 
                           key={post.id}
@@ -1513,12 +1535,18 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                         >
                           <div>
                             <div className="flex justify-between items-start gap-2 mb-1.5">
-                              <span className="text-[9px] text-gray-500">
+                              <span className="text-[9px] text-gray-500 flex items-center gap-1.5">
                                 {new Date(post.date).toLocaleDateString(dateLocale, {
                                   month: 'short',
                                   day: 'numeric',
                                   year: 'numeric'
                                 })}
+                                {isAudioPost && (
+                                  <span className="inline-flex items-center gap-0.5 text-cyber-cyan bg-cyber-cyan/10 border border-cyber-cyan/30 px-1.5 py-0.5 rounded-full text-[8px] font-semibold uppercase tracking-wider">
+                                    <Headphones className="w-2.5 h-2.5" />
+                                    AUDIO
+                                  </span>
+                                )}
                               </span>
                               <ChevronRight className="w-3.5 h-3.5 text-gray-600 group-hover:text-cyber-cyan transition-colors" />
                             </div>

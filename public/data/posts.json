@@ -1,6 +1,124 @@
 {
   "posts": [
     {
+      "id": 3800,
+      "date": "2026-12-03T09:38:57.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-56-4...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3800,
+      "tags": [
+        "cybersecurity",
+        "crypto",
+        "technews",
+        "quantum",
+        "security"
+      ],
+      "content": "🛡 Переход на постквантовую криптографию\n\n📌 TL;DR: АНБ США призывает срочно обновить криптографические протокол из-за угрозы квантовых вычислений.\n\nАгентство национальной безопасности опубликовало экстренное руководство для государственных и критических систем. Старые алгоритмы шифрования больше не гарантируют безопасность данных перед лицом грядущих квантовых компьютеров, способных взломать классическую защиту.\n\n• 🔹 Ускорение модернизации существующих защитных систем\n• 🔹 Отказ от устаревших уязвимых криптопротоколов\n• 🔹 Внедрение новых алгоритмов, устойчивых к квантовому анализу\n\n💡 Почему это важно: Игнорирование угрозы сегодня приведет к масштабной утечке конфиденциальных данных в будущем.\n\n🔗 Источник\n\n#CyberSecurity #Crypto #TechNews #Quantum #Security\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-56-428Z-323d2543.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-56-428Z-323d2543.jpg\n\n## Tags\n\n#telegram-import #live-sync #cybersecurity #crypto #technews #quantum #security",
+      "title_en": "🛡 Transition to post-quantum cryptography",
+      "content_en": "🛡 Transition to Post-Quantum Cryptography\n\n📌 TL;DR: The US NSA is calling for an urgent update of cryptographic protocols due to the threat posed by quantum computing.\n\nThe National Security Agency has published an emergency guide for government and critical systems. Older encryption algorithms no longer guarantee data security in the face of upcoming quantum computers capable of breaking through traditional defences.\n\n• 🔹 Accelerating the modernisation of existing security systems\n• 🔹 Abandonment of outdated, vulnerable cryptographic protocols\n• 🔹 Implementation of new algorithms resistant to quantum analysis\n\n💡 Why this is important: Ignoring the threat today will lead to a large-scale leak of sensitive data in the future.\n\n🔗 Source\n\n#CyberSecurity #Crypto #TechNews #Quantum #Security\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-56-428Z-323d2543.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-56-428Z-323d2543.jpg\n\n## Tags\n\n#telegram-import #live-sync #cybersecurity #crypto #technews #quantum #security"
+    },
+    {
+      "id": 3799,
+      "date": "2026-12-03T09:38:21.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-20-3...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3799,
+      "tags": [
+        "ai",
+        "googlecolab",
+        "gemini",
+        "devtools",
+        "python",
+        "tools",
+        "colab",
+        "google"
+      ],
+      "content": "🚀 Antigravity с Gemini в Google Colab\n\n📌 TL;DR: Утилита Antigravity CLI теперь встроена в Google Colab для работы с агентами прямо в блокнотах.\n\nGoogle интегрировал инструмент Antigravity CLI на базе Gemini в среду Colab. Теперь разработчики могут запускать ИИ-агентов прямо в ноутбуках для анализа данных, создания моделей или написания кода.\n\n• 🔹 Встроенный CLI для управления агентами\n• 🔹 Автоматический анализ кода и данных\n• 🔹 Быстрое создание прототипов и игр\n\n💡 Почему это важно: Интеграция упрощает запуск ИИ-агентов прямо в рабочих средах без сложной настройки.\n\n🔗 Источник\n\n#AI #GoogleColab #Gemini #DevTools #Python\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-20-344Z-f8a4cba5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-20-344Z-f8a4cba5.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #gemini #devtools #python #tools #colab #google",
+      "title_en": "🚀 Antigravity with Gemini in Google Colab",
+      "content_en": "🚀 Antigravity with Gemini in Google Colab\n\n📌 TL;DR: The Antigravity CLI utility is now built into Google Colab for working with agents directly in notebooks.\n\nGoogle has integrated the Gemini-based Antigravity CLI tool into the Colab environment. Developers can now run AI agents directly in notebooks to analyse data, build models, or write code.\n\n• 🔹 Built-in CLI for managing agents\n• 🔹 Automatic code and data analysis\n• 🔹 Rapid prototyping and game development\n\n💡 Why this is important: Integration makes it easier to launch AI agents directly in production environments without complex configuration.\n\n🔗 Source\n\n#AI #GoogleColab #Gemini #DevTools #Python\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-20-344Z-f8a4cba5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-03T09-38-20-344Z-f8a4cba5.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #gemini #devtools #python #tools #colab #google"
+    },
+    {
+      "id": 3798,
+      "date": "2026-12-02T20:40:12.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-40-11-9...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3798,
+      "tags": [
+        "ai",
+        "codingagent",
+        "opensource",
+        "devtools",
+        "technews",
+        "tools"
+      ],
+      "content": "🚀 Бесплатный AI-агент Freebuff\n\n📌 TL;DR: Разработчики представили Freebuff — полностью бесплатного AI-агента для написания кода с неограниченным использованием.\n\nПроект позиционируется как альтернатива дорогостоящим платным подпискам на рынке ассистентов разработки. Монетизация сервиса происходит за счет рекламы, что позволяет отказаться от абонентской платы и предоставить пользователям безлимитный доступ к инструментам.\n\n• 🔹 Полностью бесплатный доступ без подписок\n• 🔹 Неограниченное использование для разработчиков\n• 🔹 Монетизация за счет показа рекламы\n\n💡 Почему это важно: Сервис предлагает полноценного AI-помощника для программирования без финансовых барьеров и лимитов на запросы.\n\n🔗 Источник\n\n#AI #CodingAgent #OpenSource #DevTools #TechNews\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-40-11-995Z-f4566f7a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-40-11-995Z-f4566f7a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #codingagent #opensource #devtools #technews #tools",
+      "title_en": "🚀 Freebuff AI Agent",
+      "content_en": "🚀 Freebuff – a free AI agent\n\n📌 TL;DR: Developers have unveiled Freebuff — a completely free AI agent for writing code with unlimited use.\n\nThe project is positioned as an alternative to expensive paid subscriptions in the development assistant market. The service is monetised through advertising, which makes it possible to dispense with subscription fees and provide users with unlimited access to the tools.\n\n• 🔹 Completely free access with no subscriptions\n• 🔹 Unlimited use for developers\n• 🔹 Monetisation through the display of ads\n\n💡 Why it matters: The service offers a fully-fledged AI assistant for programming, with no financial barriers or limits on queries.\n\n🔗 Source\n\n#AI #CodingAgent #OpenSource #DevTools #TechNews\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-40-11-995Z-f4566f7a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-40-11-995Z-f4566f7a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #codingagent #opensource #devtools #technews #tools"
+    },
+    {
+      "id": 3797,
+      "date": "2026-12-02T20:36:33.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-36-33-6...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3797,
+      "tags": [
+        "ai",
+        "opensource",
+        "webdev",
+        "uiux",
+        "design",
+        "3d"
+      ],
+      "content": "🚀 Топ-10 дизайн-репозиториев для AI\n\n📌 TL;DR: Подборка из 10 open-source проектов с общим числом свыше 640k звезд, которая прокачивает эстетику и UI/UX у генеративного кода.\n\nИскусственный интеллект отлично пишет код, но интерфейсы часто получаются однотипными. Готовые дизайн-навыки, типографика и схемы легко внедряются в рабочие процессы разработчиков.\n\n• 🔹 Набор инструментов для избавления от шаблонного «AI-стиля» в верстке\n• 🔹 Профессиональные библиотеки компонентов,配色 и 3D-анимации\n• 🔹 Мощные MCP-решения для автоматического анализа и переноса интерфейсов\n\n💡 Почему это важно: Интеграция готовых дизайн-систем избавляет от необходимости вручную дорабатывать визуальную часть.\n\n🔗 Источник\n\n#AI #OpenSource #WebDev #UIUX #Design\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-36-33-632Z-63149349.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-36-33-632Z-63149349.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #webdev #uiux #design #3d",
+      "title_en": "🚀 Top 10 Design Repositories for AI",
+      "content_en": "🚀 Top 10 design repositories for AI\n\n📌 TL;DR: A selection of 10 open-source projects with a total of over 640k stars, which enhances the aesthetics and UI/UX of generative code.\n\nArtificial intelligence is great at writing code, but interfaces often turn out to be similar. Ready-made design skills, typography and layouts can be easily integrated into developers' workflows.\n\n• 🔹 A set of tools to get rid of the generic \"AI style\" in layout design\n• 🔹 Professional libraries of components, colour schemes and 3D animations\n• 🔹 Powerful MCP solutions for automatic analysis and migration of interfaces\n\n💡 Why it matters: Integrating ready-made design systems eliminates the need to manually refine the visual component.\n\n🔗 Source\n\n#AI #OpenSource #WebDev #UIUX #Design\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-36-33-632Z-63149349.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-36-33-632Z-63149349.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #webdev #uiux #design #3d"
+    },
+    {
+      "id": 3796,
+      "date": "2026-12-02T20:16:06.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-16-08-0...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3796,
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "devtools",
+        "technews",
+        "tools",
+        "savant",
+        "subq"
+      ],
+      "content": "🚀 SubQ Savant: прорывной LLM-релиз\n\n📌 TL;DR: Стартап Subquadratic представил SubQ Savant — языковую модель с контекстом в 4M токенов, которая в 20 раз дешевле аналогов.\n\nНовинка работает на базе архитектуры Subquadratic Sparse Attention, обеспечивая высокую скорость генерации (386 токенов в секунду) и точность без переплаты за длинный контекст. Это идеальный выбор для масштабного анализа данных и автономных агентских задач.\n\n• 🔹 Контекстное окно в 4M токенов для масштабных проектов\n• 🔹 Стоимость в 20 раз ниже, чем у конкурентов\n• 🔹 Скорость генерации 386 токенов в секунду\n\n💡 Почему это важно: Разработчики и enterprise-команды наконец-то могут задействовать огромные объемы данных в агентах без риска разориться на токенах.\n\n🔗 Источник\n\n#AI #LLM #OpenSource #DevTools #TechNews\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-16-08-060Z-b8ec588a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-16-08-060Z-b8ec588a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #llm #opensource #devtools #technews #tools #savant #subq",
+      "title_en": "🚀 SubQ Savant: a groundbreaking LLM release",
+      "content_en": "🚀 SubQ Savant: A groundbreaking LLM release\n\n📌 TL;DR: The startup Subquadratic has unveiled SubQ Savant — a language model with a context of 4M tokens, which is 20 times cheaper than its counterparts.\n\nThe new model is based on the Subquadratic Sparse Attention architecture, delivering high generation speed (386 tokens per second) and accuracy without overpaying for long context. It is the ideal choice for large-scale data analysis and autonomous agent tasks.\n\n• 🔹 A context window of 4M tokens for large-scale projects\n• 🔹 Cost is 20 times lower than that of competitors\n• 🔹 Generation speed of 386 tokens per second\n\n💡 Why this is important: Developers and enterprise teams can finally leverage vast amounts of data in agents without the risk of going broke on tokens.\n\n🔗 Source\n\n#AI #LLM #OpenSource #DevTools #TechNews\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-16-08-060Z-b8ec588a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T20-16-08-060Z-b8ec588a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #llm #opensource #devtools #technews #tools #savant #subq"
+    },
+    {
+      "id": 3795,
+      "date": "2026-12-02T18:38:53.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-02T18-38-53-3...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3795,
+      "tags": [
+        "ai",
+        "googleantigravity",
+        "devtools",
+        "productivity",
+        "automation",
+        "workflow",
+        "tools"
+      ],
+      "content": "📰 Как выжать максимум из Google Antigravity: гайд по системной работе\n\nВ современной разработке использование ИИ-ассистентов в формате простого «вопрос-ответ» давно исчерпало свой потенциал. Чтобы действительно ускорить создание продуктов и снизить количество ошибок, необходимо переходить к системной работе с контекстом, слэш-командами и автоматизацией.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #GoogleAntigravity #DevTools #Productivity #Automation #Workflow\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T18-38-53-348Z-77861473.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T18-38-53-348Z-77861473.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googleantigravity #devtools #productivity #automation #workflow #tools",
+      "title_en": "📰 How to Get the Most Out of Google Antigravity: A Guide to System Work",
+      "content_en": "📰 How to Get the Most Out of Google Antigravity: A Guide to Systemic Work\n\nIn modern development, the use of AI assistants in a simple \"question-answer\" format has long since exhausted its potential. To truly speed up product development and reduce the number of errors, it is necessary to move towards systematic work with context, slash commands and automation.\n\n👉 Read the full article in Instant View ⚡️\n\n#AI #GoogleAntigravity #DevTools #Productivity #Automation #Workflow\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-02T18-38-53-348Z-77861473.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-02T18-38-53-348Z-77861473.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googleantigravity #devtools #productivity #automation #workflow #tools"
+    },
+    {
       "id": 3794,
       "date": "2026-12-02T12:09:35.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-02T12-09-36-8...",
@@ -5630,116 +5748,6 @@
         "google"
       ],
       "content": "📰 Детектив с «умирающим» компрессором и бесплатный Google Gemini в холодильнике: релиз v3.9.2\n\nВечер перестает быть томным, когда вы заглядываете в телеметрию собственного холодильника и видите страшную картину: короткие пуски компрессора. В этой статье мы разберем реальный детективный кейс с ложным срабатыванием умной розетки, исправление сетевых глитчей и интеграцию бесплатного искусственного интеллекта Google Gemini для мониторинга домашней техники.\n\n👉 Читать полностью в Instant View ⚡️\n\n#DIY #IoT #УмныйДом #Python #TelegramBot #GeminiAI #ReverseEngineering #Samsung #SmartHome\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-21T20-30-42-588Z-8f9f1dec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-21T20-30-42-588Z-8f9f1dec.jpg\n\n## Tags\n\n#telegram-import #live-sync #diy #iot #умныйдом #python #telegrambot #geminiai #reverseengineering #samsung #smarthome #telegram #gemini #google"
-    },
-    {
-      "id": 3498,
-      "date": "2026-09-21T19:26:23.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-21T20-30-51-5...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3498,
-      "tags": [
-        "diy",
-        "iot",
-        "samsung",
-        "gemini",
-        "ai",
-        "telegrambot",
-        "python",
-        "retrofitting",
-        "design",
-        "telegram",
-        "rt34mb"
-      ],
-      "content": "📰 ИИ-ассистент для старого холодильника: как я прокачал мониторинг Samsung RT34MB до версии v3.9.0 Pro\n\nМало просто собрать телеметрию на старый бытовой прибор — хочется, чтобы с ним можно было нормально поговорить. На днях завершился апгрейд экосистемы мониторинга винтажного холодильника Samsung RT34MB до полноценной версии v3.9.0 Pro. Теперь это не просто «счётчик ватт», а двухконтурный ИИ-комплекс, работающий 24/7 на 3-ваттной ТВ-приставке под управлением Termux.\n\n👉 Читать полностью в Instant View ⚡️\n\n#DIY #умныйдом #IoT #Samsung #Gemini #AI #TelegramBot #Python #Retrofitting\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-21T20-30-51-512Z-ed6ceea9.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-21T20-30-51-512Z-ed6ceea9.jpg\n\n## Tags\n\n#telegram-import #live-sync #diy #умныйдом #iot #samsung #gemini #ai #telegrambot #python #retrofitting #design #telegram #rt34mb #версии #просто"
-    },
-    {
-      "id": 3497,
-      "date": "2026-09-21T13:16:57.000Z",
-      "title": "💻 Kimi Code Desktop: новый инструмент для параллельной разработки с ИИ",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3497,
-      "tags": [
-        "ai",
-        "devtools",
-        "programming",
-        "openai",
-        "automation",
-        "tools",
-        "kimi"
-      ],
-      "content": "📌 TL;DR: Разработчики Kimi выпустили полноценное десктопное приложение для macOS и Windows, созданное для управления множеством ИИ-агентов в рамках единого рабочего процесса.\n\nKimi Code Desktop создан для того, чтобы органично вписаться в существующие пайплайны разработки и ускорить выполнение рутинных задач. Платформа позволяет запускать несколько задач параллельно, координировать работу нескольких агентов в одном интерфейсе и контролировать выполнение долгосрочных процессов без потери контекста.\n\nПриложение ориентировано на разработчиков, которым требуется автоматизация сложных и многоступенчатых задач программирования с минимальным временем отклика и повышенной надежностью результатов.\n\n• 🔹 Управление несколькими ИИ-агентами в едином рабочем пространстве\n• 🔹 Параллельное выполнение задач для максимальной производительности\n• 🔹 Синхронизация с агентами при выполнении долгосрочных процессов\n• 🔹 Кроссплатформенность с поддержкой macOS и Windows\n\n💡 Почему это важно: Инструмент помогает эффективнее масштабировать разработку за счет делегирования рутинных и параллельных задач автономным агентам прямо с рабочего стола.\n\n🔗 Источник\n\n#AI #DevTools #Programming #OpenAI #Automation\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #programming #openai #automation #tools #для #задач #kimi"
-    },
-    {
-      "id": 3496,
-      "date": "2026-09-21T13:16:34.000Z",
-      "title": "https://x.com/KimiDevs/status/2102009959051632935?s=20",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3496,
-      "tags": [
-        "tools",
-        "x"
-      ],
-      "content": "## Links\n\n- https://x.com/KimiDevs/status/2102009959051632935?s=20\n\n## Tags\n\n#telegram-import #live-sync #tools #x"
-    },
-    {
-      "id": 3495,
-      "date": "2026-09-21T12:47:09.000Z",
-      "title": "🚀 Jev от TypeSafe AI теперь доступен без вейтлиста",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3495,
-      "tags": [
-        "ai",
-        "devtools",
-        "openaccess",
-        "technews",
-        "automation",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Инструмент Jev открыл публичный доступ для всех желающих без очередей и ограничений.\n\nTypeSafe AI объявила о снятии всех барьеров для своего сервиса Jev. Теперь любой разработчик или инженер может сразу начать работу с платформой без необходимости ожидания в листах ожидания.\n\nПлатформа ориентирована на упрощение рабочих процессов и внедрение передовых инструментов автоматизации. Прямой доступ позволяет быстро оценить все возможности системы на практике.\n\n💡 Почему это важно: Отсутствие вейтлиста ускоряет интеграцию новых AI-решений в текущие рабочие процессы разработки без лишней бюрократии.\n\n🔗 Источник\n\n#AI #DevTools #OpenAccess #TechNews #Automation\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #openaccess #technews #automation #tools #без #вейтлиста #всех"
-    },
-    {
-      "id": 3494,
-      "date": "2026-09-20T21:07:31.000Z",
-      "title": "🎨 Qwen-Image-2.1: новый сбалансированный генератор изображений с открытыми веса...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3494,
-      "tags": [
-        "ai",
-        "qwen",
-        "opensource",
-        "imagegeneration",
-        "deeplearning",
-        "devtools",
-        "learning",
-        "tools",
-        "qwen-image-2"
-      ],
-      "content": "📌 TL;DR: Команда Qwen представила Qwen-Image-2.1 — быструю 7B-модель для генерации и редактирования графики с поддержкой прозрачности и работы по референсам.\n\nAlibaba анонсировала релиз модели Qwen-Image-2.1, которая объединяет функции создания и точечной модификации визуального контента в едином легком решении. Архитектура на 7 миллиардов параметров демонстрирует высокую скорость работы и качество, превосходящее многие проприетарные аналоги.\n\nНовинка ориентирована на разработчиков, дизайнеров и создателей контента, которым важна гибкость пайплайнов, точный контроль над деталями и открытый исходный код весов для локального развертывания.\n\n* 🔹 Архитектура 7B: компактная модель с ускоренным инференсом и высокой скоростью обработки мультимодальных запросов.\n* 🔹 Нативная прозрачность: прямая генерация и редактирование RGBA-слоев без потери качества и наложения фонов.\n* 🔹 Работа по референсам: поддержка до 10 референсных изображений с сохранением идентичности объектов и портретов.\n* 🔹 Универсальность: создание панорам, инфографики, элементов виртуальной примерки и качественной типографики.\n💡 Почему это важно: Модель объединяет генерацию и сложное редактирование на одном уровне с закрытыми системами, предоставляя гибкий open-weights инструмент для продуктовых и творческих задач.\n\n🔗 Источник\n\n#AI #Qwen #OpenSource #ImageGeneration #DeepLearning #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #qwen #opensource #imagegeneration #deeplearning #devtools #learning #tools #qwen-image-2 #для #архитектура"
-    },
-    {
-      "id": 3493,
-      "date": "2026-09-20T02:40:39.000Z",
-      "title": "🚀 Запуск open-source LLM локально и в облаке",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3493,
-      "tags": [
-        "ai",
-        "opensource",
-        "llm",
-        "devtools",
-        "machinelearning",
-        "backend",
-        "learning",
-        "tools",
-        "open-source"
-      ],
-      "content": "📌 TL;DR: Вышел подробный учебный курс по развертыванию открытых языковых моделей без зависимости от проприетарных API.\n\nСовременные open-source модели достигают впечатляющих результатов, позволяя разработчикам полностью контролировать данные и инфраструктуру. Новый курс от Andrew Brown на платформе freeCodeCamp закрывает пробелы в практическом применении таких систем, объясняя весь путь от настройки окружения до масштабирования в продакшене.\n\nМатериал ориентирован на инженеров, желающих снизить затраты на облачные вызовы LLM и повысить конфиденциальность обрабатываемой информации. Автор разбирает реальные архитектурные кейсы и помогает определиться с выбором железа под конкретные задачи.\n\n* 🔹 Настройка и запуск моделей локально\n* 🔹 Варианты инференса и оптимизация производительности\n* 🔹 Анализ аппаратных требований и компромиссов\n* 🔹 Стратегии масштабирования в облачной инфраструктуре\n💡 Почему это важно: Локальный запуск open-source моделей дает разработчикам полную независимость от изменений тарифной политики API и гарантирует безопасность конфиденциальных данных.\n\n🔗 Источник\n\n#AI #OpenSource #LLM #DevTools #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #llm #devtools #machinelearning #backend #learning #tools #open-source #запуск #моделей"
     },
     {
       "id": 3456,

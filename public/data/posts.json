@@ -1,6 +1,70 @@
 {
   "posts": [
     {
+      "id": 3806,
+      "date": "2026-12-05T09:52:53.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-7...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3806,
+      "tags": [
+        "ai",
+        "cybersecurity",
+        "devtools",
+        "opensource",
+        "technews",
+        "design",
+        "security",
+        "tools",
+        "build",
+        "grok"
+      ],
+      "content": "🛡️ Миграция на постквантовую криптографию\n\n📌 TL;DR: Grok Build выпустил инструмент с ИИ-агентами для автоматического аудита кода и перевода систем на постквантовые стандарты безопасности.\n\nКоманда Grok Build представила специальный шаблон и ИИ-агентов, помогающих бизнесу быстро выполнить рекомендации АНБ по переходу на постквантовую криптографию. Система сканирует кодовую базу, находит уязвимости и сама открывает Pull Request с готовыми исправлениями.\n\n• 🔹 Оркестрация ИИ-агентов для аудита кода по шести ключевым направлениям АНБ\n• 🔹 Автоматическое создание PR для исправления устаревших криптографических схем\n• 🔹 Поддержка гибридного обмена ключами TLS 1.3 и замены RSA-2048\n\n💡 Почему это важно: Переход на новые стандарты шифрования больше не требует ручного поиска уязвимостей и месяц…\n\n🔗 Источник\n\n#AI #CyberSecurity #DevTools #OpenSource #TechNews\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-758Z-c977685c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-758Z-c977685c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #cybersecurity #devtools #opensource #technews #design #security #tools #build #grok",
+      "title_en": "🛡️ Migration to post-quantum cryptography",
+      "content_en": "🛡️ Migration to post-quantum cryptography\n\n📌 TL;DR: Grok Build has released a tool with AI agents for automatic code auditing and migrating systems to post-quantum security standards.\n\nThe Grok Build team has introduced a special template and AI agents to help businesses quickly implement the NSA's recommendations for transitioning to post-quantum cryptography. The system scans the codebase, identifies vulnerabilities, and automatically opens a Pull Request with ready-made fixes.\n\n• 🔹 Orchestration of AI agents for code auditing across six key NSA areas\n• 🔹 Automatic creation of PRs to fix outdated cryptographic schemes\n• 🔹 Support for TLS 1.3 hybrid key exchange and RSA-2048 replacement\n\n💡 Why this is important: Transitioning to new encryption standards no longer requires manual vulnerability scanning and a month…\n\n🔗 Source\n\n#AI #CyberSecurity #DevTools #OpenSource #TechNews\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-758Z-c977685c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-758Z-c977685c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #cybersecurity #devtools #opensource #technews #design #security #tools #build #grok"
+    },
+    {
+      "id": 3805,
+      "date": "2026-12-04T22:32:44.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-32-44-7...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3805,
+      "tags": [
+        "ai",
+        "design",
+        "uiux",
+        "technews",
+        "devtools",
+        "tools",
+        "juice-1"
+      ],
+      "content": "🚀 Представлен Juice-1 — первая модель дизайна с развитым вкусом\n\n📌 TL;DR: Juice-1 обучен рассуждать как профессиональный дизайнер и обходить классические LLM в генерации интерфейсов.\n\nКоманда разработчиков анонсировала принципиально новый подход к генерации визуального контента и интерфейсов. Модель оптимизирована для создания лендингов, мобильных экранов и дашбордов с глубоким пониманием эстетики и композиции.\n\n• 🔹 Обучение с упором на дизайн-мышление и эстетику\n• 🔹 Генерация интерфейсов и макетов по текстовому запросу\n• 🔹 Высокие показатели производительности на бенчмарках\n\n💡 Почему это важно: Модель решает проблему «безвкусного» генеративного контента, помогая создавать качественные продукты быстрее.\n\n🔗 Источник\n\n#AI #Design #UIUX #TechNews #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-32-44-736Z-98470fbe.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-32-44-736Z-98470fbe.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #design #uiux #technews #devtools #tools #juice-1",
+      "title_en": "🚀 Introducing Juice-1 — the first design model with a sophisticated taste",
+      "content_en": "🚀 Introducing Juice-1 — the first design model with a refined sense of style\n\n📌 TL;DR: Juice-1 has been trained to think like a professional designer and outperform traditional LLMs in interface generation.\n\nThe development team has announced a fundamentally new approach to generating visual content and interfaces. The model is optimised for creating landing pages, mobile screens and dashboards with a deep understanding of aesthetics and composition.\n\n• 🔹 Training with a focus on design thinking and aesthetics\n• 🔹 Generation of interfaces and layouts based on a text prompt\n• 🔹 High performance in benchmarks\n\n💡 Why it matters: The model addresses the issue of “tasteless” generative content, helping to create high-quality products faster.\n\n🔗 Source\n\n#AI #Design #UIUX #TechNews #DevTools\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-32-44-736Z-98470fbe.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-32-44-736Z-98470fbe.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #design #uiux #technews #devtools #tools #juice-1"
+    },
+    {
+      "id": 3804,
+      "date": "2026-12-04T22:29:55.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-29-56-7...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3804,
+      "tags": [
+        "ai",
+        "grok",
+        "opensource",
+        "devtools",
+        "llm",
+        "design",
+        "tools",
+        "ultra"
+      ],
+      "content": "🚀 Запуск программы Grok for Builders\n\n📌 TL;DR: Разработчики и авторы открытого софта получили доступ к ресурсам, токенам и прямой связи с командой Grok.\n\nПрограмма поддержки создана для разработчиков и мейнтейнеров open-source проектов, желающих интегрировать возможности Grok в свои решения. Участники программы получают бесплатные лимиты токенов, ранний доступ к новым моделям и премиальную подписку Ultra для тестирования.\n\n• 🔹 Ранний доступ к функциям и новым моделям\n• 🔹 Подписка Ultra для комфортной работы\n• 🔹 Прямая связь с разработчиками модели\n\n💡 Почему это важно: Программа помогает независимым разработчикам создавать качественные продукты на базе передовых AI-решений без лишних затрат.\n\n🔗 Источник\n\n#AI #Grok #OpenSource #DevTools #LLM\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-29-56-713Z-74c85116.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-29-56-713Z-74c85116.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #opensource #devtools #llm #design #tools #ultra",
+      "title_en": "🚀 Launch of the Grok for Builders programme",
+      "content_en": "🚀 Launch of the Grok for Builders programme\n\n📌 TL;DR: Developers and creators of open-source software have gained access to resources, tokens, and direct communication with the Grok team.\n\nThe support programme is designed for developers and maintainers of open-source projects who want to integrate Grok's capabilities into their solutions. Programme participants receive free token limits, early access to new models and a premium Ultra subscription for testing.\n\n• 🔹 Early access to features and new models\n• 🔹 Ultra subscription for a comfortable experience\n• 🔹 Direct communication with the model developers\n\n💡 Why it matters: The programme helps independent developers create high-quality products based on cutting-edge AI solutions without unnecessary costs.\n\n🔗 Source\n\n#AI #Grok #OpenSource #DevTools #LLM\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-29-56-713Z-74c85116.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-04T22-29-56-713Z-74c85116.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #opensource #devtools #llm #design #tools #ultra"
+    },
+    {
       "id": 3803,
       "date": "2026-12-03T19:58:13.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-03T19-58-14-2...",
@@ -5699,64 +5763,6 @@
         "backend"
       ],
       "content": "📰 Пора заставить ИИ экономить мои деньги\n\nВ эпоху расцвета автономных AI-агентов расходы на API могут незаметно пробить брешь в бюджете. Автоматический выбор моделей через роутеры — удобный инструмент, но далеко не всегда самый экономичный. Сегодня разберем, почему дефолтные настройки съедают лишние деньги и как заставить агента оптимизировать расходы.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #KiloCode #OpenRouter #Coding #AIAgents #LLM\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-22T22-16-52-916Z-4fec96d0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-22T22-16-52-916Z-4fec96d0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #kilocode #openrouter #coding #aiagents #llm #backend #деньги #заставить #расходы"
-    },
-    {
-      "id": 3504,
-      "date": "2026-09-22T14:49:29.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-49-29-6...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3504,
-      "tags": [
-        "ai",
-        "androidtv",
-        "termux",
-        "devops",
-        "selfhosted",
-        "nodejs",
-        "backend",
-        "design",
-        "mobile"
-      ],
-      "content": "📰 Как я запустил AI-бота канала на ТВ-приставке — и починил его с дивана\n\nВ эпоху облачных решений и дорогостоящих VPS многие забывают, что мощные вычислительные ресурсы могут буквально пылиться под телевизором. В этой статье мы рассмотрим нестандартный кейс превращения обычной Android TV приставки в автономный круглосуточный сервер для AI-ассистента.\n\nПриставка простаивала: 4 ГБ RAM, 32 ГБ хранилища и ноль полезной нагрузки. Установил Termux — и коробка превратилась в карманный Linux-сервер: Node.js 24, pm2, sshd. Теперь бот отвечает в комментариях 24/7, потребляя электричества меньше, чем роутер.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #AndroidTV #Termux #DevOps #SelfHosted #NodeJS\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-49-29-625Z-b5b4e80b.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-49-29-625Z-b5b4e80b.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #androidtv #termux #devops #selfhosted #nodejs #backend #design #mobile"
-    },
-    {
-      "id": 3503,
-      "date": "2026-09-22T14:32:07.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-32-08-1...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3503,
-      "tags": [
-        "ai",
-        "telegram",
-        "botdev",
-        "gemini",
-        "automation",
-        "instant",
-        "view"
-      ],
-      "content": "📰 Ассистент канала обновился до v0.8.0 — теперь он рисует обложки сам\n\n📌 TL;DR: Бот @dump_dump научился генерировать фирменные AI-обложки через Google Gemini, публиковать лонгриды с Instant View и сам расставлять хештеги.\n\nЗа последние версии ассистент канала вырос из «ответчика в комментариях» в полноценную редакционную машину. Апдейт v0.8.0 добавляет главное — визуальную систему.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #Telegram #BotDev #Gemini #Automation\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-32-08-148Z-f9b33123.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-22T14-32-08-148Z-f9b33123.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #telegram #botdev #gemini #automation #instant #view #ассистент"
-    },
-    {
-      "id": 3502,
-      "date": "2026-09-22T13:19:40.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-22T13-19-40-7...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3502,
-      "tags": [
-        "ai",
-        "llm",
-        "agents",
-        "opensource",
-        "laya",
-        "jev",
-        "aiagents",
-        "localai",
-        "open-source"
-      ],
-      "content": "📰 Эволюция агентов: встречайте Laya, новый open-source decision layer\n\nНе успели разработчики как следует протестировать компактную модель Jev для быстрых решений, как в open-source пространстве появилась её мощная альтернатива — Laya. Этот релиз знаменует собой формирование целого класса специализированных моделей для так называемой System 1 в AI-архитектурах.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #LLM #Agents #OpenSource #Laya #Jev #AIAgents #LocalAI\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-22T13-19-40-788Z-ec48352d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-22T13-19-40-788Z-ec48352d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #llm #agents #opensource #laya #jev #aiagents #localai #open-source #для #как"
     },
     {
       "id": 3456,

@@ -1,6 +1,149 @@
 {
   "posts": [
     {
+      "id": 3816,
+      "date": "2026-12-06T07:30:15.000Z",
+      "title": "⚡ X Money переходит на постквантовое шифрование",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3816,
+      "tags": [
+        "money"
+      ],
+      "content": "X запустил платёжный сервис X Money с защитой от расшифровки квантовыми компьютерами в будущем.\n\n• 🔹 Работает исключительно поверх TLS 1.3 в браузерах.\n• 🔹 Для обмена ключами внедрён гибридный алгоритм X25519MLKEM768.\n• 🔹 Сертификаты P-384 настроены по рекомендациям NSA.\n\nСтек защищает от угрозы «сохранить сейчас, расшифровать потом» (Store Now, Decrypt Later).\n\n🔗 Источник\n#Безопасность\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #безопасность #money",
+      "title_en": "⚡ X Money is transitioning to post-quantum encryption",
+      "content_en": "X has launched the X Money payment service with protection against decryption by quantum computers in the future.\n\n• 🔹 Operates exclusively over TLS 1.3 in browsers.\n• 🔹 The hybrid algorithm X25519MLKEM768 has been implemented for key exchange.\n• 🔹 P-384 certificates are configured according to NSA recommendations.\n\nThe stack protects against the \"Store Now, Decrypt Later\" threat.\n\n🔗 Source\n#Security\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #безопасность #money"
+    },
+    {
+      "id": 3815,
+      "date": "2026-12-06T07:20:59.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-06T07-20-58-6...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3815,
+      "tags": [
+        "pqc",
+        "cybersecurity",
+        "quantumcomputing",
+        "ai",
+        "security",
+        "quantum"
+      ],
+      "content": "Похоже, скоро появится новая IT-специализация — PQC Engineer (Post-Quantum Cryptography Engineer).\n\nКвантовые компьютеры постепенно меняют требования к цифровой безопасности. Банки, облака, VPN, мессенджеры и блокчейны готовятся к переходу на постквантовую криптографию.\n\nВместе с этим формируются новые профессии:\n\n— PQC Engineer — внедрение новых алгоритмов.\n— PQC Migration Specialist — перевод старых систем на новые стандарты.\n— Quantum Security Researcher — исследование квантовых угроз.\n— Cryptographic Architect — проектирование криптографической инфраструктуры.\n\nИ самое интересное: необязательно быть учёным-математиком. Будут востребованы инженеры, способные интегрировать новые стандарты в реальные продукты и инфраструктуру.\n\nКажется, мы скоро будем учить не только AI Engineering, но и Quantum Security Engineering.\n\nНовая технологическая эпоха — новые профессии.\n\n#PQC #CyberSecurity #QuantumComputing #AI\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-06T07-20-58-673Z-70306aea.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-06T07-20-58-673Z-70306aea.jpg\n\n## Tags\n\n#telegram-import #live-sync #pqc #cybersecurity #quantumcomputing #ai #security #quantum",
+      "title_en": "It seems that a new IT specialisation — PQC Engineer (Post-Quantum Cryptography Engineer) — will soon emerge.",
+      "content_en": "It seems that a new IT specialisation is about to emerge — the PQC Engineer (Post-Quantum Cryptography Engineer).\n\nQuantum computers are gradually changing the requirements for digital security. Banks, cloud services, VPNs, messaging apps, and blockchains are preparing to transition to post-quantum cryptography.\n\nAt the same time, new professions are emerging:\n\n— PQC Engineer — implementation of new algorithms.\n— PQC Migration Specialist — migrating old systems to new standards.\n— Quantum Security Researcher — research into quantum threats.\n— Cryptographic Architect — designing cryptographic infrastructure.\n\nAnd here's the most interesting part: you don't have to be a mathematician. There will be a demand for engineers capable of integrating new standards into real-world products and infrastructure.\n\nIt seems that soon we will be teaching not only AI Engineering but also Quantum Security Engineering.\n\nA new technological era brings new professions.\n\n#PQC #CyberSecurity #QuantumComputing #AI\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-06T07-20-58-673Z-70306aea.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-06T07-20-58-673Z-70306aea.jpg\n\n## Tags\n\n#telegram-import #live-sync #pqc #cybersecurity #quantumcomputing #ai #security #quantum"
+    },
+    {
+      "id": 3814,
+      "date": "2026-12-05T21:00:49.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-05T21-00-50-1...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3814,
+      "tags": [
+        "ai",
+        "security",
+        "openai"
+      ],
+      "content": "📰 Anthropic и OpenAI выпустили заявление о криптографии\n\nAnthropic и OpenAI опубликовали совместное обращение о влиянии новых возможностей рассуждающих моделей на криптографию. Лаборатории начали координировать оценку рисков для стойкости математических протоколов и шифрования.\n\nДля индустрии это явный маркер ускорения перехода на постквантовую криптографию. Если ИИ начинает эффективно вскрывать уязвимости в криптопримитивах, пересмотр классических ключей RSA и ECC станет обязательным гораздо быстрее.\n\n🔗 Источник\n#AI #Security\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T21-00-50-128Z-de85f59c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T21-00-50-128Z-de85f59c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #openai",
+      "title_en": "📰 Anthropic and OpenAI have issued a statement on cryptography",
+      "content_en": "📰 Anthropic and OpenAI have issued a statement on cryptography\n\nAnthropic and OpenAI have issued a joint statement on the impact of new capabilities of reasoning models on cryptography. The labs have begun coordinating the assessment of risks to the resilience of mathematical protocols and encryption.\n\nFor the industry, this is a clear indicator of an accelerated transition to post-quantum cryptography. If AI starts to effectively uncover vulnerabilities in cryptographic primitives, the revision of classic RSA and ECC keys will become necessary much sooner.\n\n🔗 Source\n#AI #Security\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T21-00-50-128Z-de85f59c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T21-00-50-128Z-de85f59c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #openai"
+    },
+    {
+      "id": 3812,
+      "date": "2026-12-05T17:41:39.000Z",
+      "title": "👋 Привет! Это DUMP — канал про ИИ, разработку и автоматизацию на практике.",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3812,
+      "tags": [
+        "ai",
+        "open-source"
+      ],
+      "content": "Я сам пилю ботов, пет-проекты и AI-пайплайны, тестирую новые модели и open-source инструменты — и выкладываю сюда только то, что реально полезно в работе.\n\nЧто здесь выходит:\n🔹 Разборы свежих AI-инструментов, моделей и CLI-утилит\n🔹 Open-source находки с конкретикой и ссылками на GitHub\n🔹 Мой опыт автоматизации, self-hosted сетапы и пет-проекты\n🔹 Короткие практические гайды (иногда с аудиоверсией)\n\nКомментарии открыты — залетайте, делитесь опытом и задавайте вопросы.\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #ai #open-source",
+      "title_en": "👋 Hi! This is DUMP — a channel about AI, development and automation in practice.",
+      "content_en": "I personally develop bots, pet projects and AI pipelines, test new models and open-source tools — and I only post here what is genuinely useful for work.\n\nWhat you'll find here:\n🔹 Reviews of the latest AI tools, models and CLI utilities\n🔹 Open-source finds with specifics and links to GitHub\n🔹 My experience with automation, self-hosted setups and pet projects\n🔹 Short practical guides (sometimes with an audio version)\n\nComments are open — drop by, share your experiences, and ask questions.\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #ai #open-source"
+    },
+    {
+      "id": 3810,
+      "date": "2026-12-05T17:28:50.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-28-50-9...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3810,
+      "tags": [
+        "ai",
+        "security",
+        "openai"
+      ],
+      "content": "📰 Слух: OpenAI якобы нашла решение P=BQP\n\nМартин Шкрели заявил, что в OpenAI придумали, как выполнять квантовые вычисления на обычном железе. OpenAI и Anthropic якобы уже предупредили спецслужбы США: под угрозой современное шифрование RSA и ECC.\n\nАлгоритм пока называют непрактичным, но Bitcoin уже просел на 8.5%, а NSA форсирует постквантовую защиту. Если инсайд правдив, разработчикам придется экстренно переводить инфраструктуру на новые стандарты шифрования.\n\n🔗 Источник\n#AI #Security\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-28-50-994Z-d3b56781.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-28-50-994Z-d3b56781.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #openai",
+      "title_en": "📰 Rumour: OpenAI has reportedly found a solution to P=BQP",
+      "content_en": "📰 Rumour: OpenAI has reportedly found a solution to P=BQP\n\nMartin Shkreli claimed that OpenAI has figured out how to perform quantum computing on conventional hardware. OpenAI and Anthropic have reportedly already warned US intelligence agencies: modern RSA and ECC encryption are under threat.\n\nThe algorithm is still considered impractical, but Bitcoin has already dropped by 8.5%, and the NSA is pushing for post-quantum protection. If the insider information is true, developers will have to urgently migrate the infrastructure to new encryption standards.\n\n🔗 Source\n#AI #Security\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-28-50-994Z-d3b56781.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-28-50-994Z-d3b56781.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #openai"
+    },
+    {
+      "id": 3809,
+      "date": "2026-12-05T17:15:12.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-15-14-4...",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3809,
+      "tags": [
+        "ai",
+        "devtools",
+        "nodejs",
+        "selfhosted",
+        "automation",
+        "gemini",
+        "telegram",
+        "tools"
+      ],
+      "content": "📰 Домашний прод на ТВ-приставке: как я пересобрал AI-пайплайн Telegram-канала\n\nАвтоматизация ведения Telegram-канала часто скатывается в две крайности: либо контент превращается в бездушный поток сгенерированного «ИИ-канцелярита» с бесконечными «TL;DR» и банальностями, либо бот начинает спамить ссылками пачками посреди ночи. Столкнувшись с обеими проблемами на собственном канале, я решил полностью переписать архитектуру публикации.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #DevTools #NodeJS #SelfHosted #Automation #Gemini\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-15-14-426Z-01b05ca7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-15-14-426Z-01b05ca7.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #nodejs #selfhosted #automation #gemini #telegram #tools",
+      "title_en": "📰 Home-based production on a set-top box: How I rebuilt the AI pipeline for a Telegram channel",
+      "content_en": "📰 Home-based production on a set-top box: How I rebuilt the AI pipeline for a Telegram channel\n\nAutomating the management of a Telegram channel often descends into two extremes: either the content turns into a soulless stream of AI-generated \"bureaucratese\" with endless \"TL;DRs\" and clichés, or the bot starts spamming links in batches in the middle of the night. Having encountered both problems on my own channel, I decided to completely rewrite the publication architecture.\n\n👉 Read the full text in Instant View ⚡️\n\n#AI #DevTools #NodeJS #SelfHosted #Automation #Gemini\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-15-14-426Z-01b05ca7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-05T17-15-14-426Z-01b05ca7.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #nodejs #selfhosted #automation #gemini #telegram #tools"
+    },
+    {
+      "id": 3808,
+      "date": "2026-12-05T17:13:44.000Z",
+      "title": "⚙️ Прокачал своего Telegram-бота на домашней приставке H96 Max",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3808,
+      "tags": [
+        "ai",
+        "devtools",
+        "backend",
+        "design",
+        "telegram",
+        "tools",
+        "gemini-3",
+        "queue"
+      ],
+      "content": "Веду этот канал через собственного self-hosted бота на Node.js (крутится в Termux на обычной ТВ-приставке под pm2). Поймал себя на том, что старый промпт превращал посты в шаблонные нейро-карточки с «TL;DR» и общими фразами, а ссылки улетали в канал пачками посреди ночи.\nСегодня пересобрал пайплайн с нуля:\n🔹 Переехал на актуальные модели Gemini: для генерации постов и статей выделил gemini-3.8-flash, для обложек — gemini-3.1-flash-image, для TTS-озвучки — gemini-3.8-flash-tts. Лёгкая flash-lite осталась только на быстрые ответы в комментариях. 🔹 Убрал «ИИ-канцелярит»: переписал системный промпт — запретил клише и обязательные TL;DR / Почему это важно, заставил вытаскивать из ссылок и видео конкретные названия инструментов, цифры и фичи. 🔹 Сделал предпросмотр перед публикацией: теперь бот сначала присылает черновик в ЛС с кнопками Опубликовать / В очередь / Переписать / Свой коммент — можно в пару тапов дописать живое мнение от себя. 🔹 Добавил очередь по слотам: вместо ночных залпов бот сам расставляет отложенные посты по слотам (10:30, 15:00, 19:30 МСК) с хранением в queue.json и управлением через /queue. 🔹 Экспорт статей под Habr / VC.ru: после публикации лонгрида в Telegraph бот по кнопке отдаёт чистый .md-файл, готовый для кросспостинга.\nВсё покрыл тестами (102/102 прошли прямо на приставке) и уже выкатил в прод. Посмотрим, как изменится качество ленты в ближайшую неделю.\nЕсли интересно — могу разобрать архитектуру бота подробнее или выложить отдельные куски пайплайна. Пишите в комментарии 👇\n#AI #DevTools 📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #backend #design #telegram #tools #gemini-3 #queue",
+      "title_en": "⚙️ Upgraded my Telegram bot on the H96 Max home set-top box",
+      "content_en": "I run this channel through my own self-hosted bot on Node.js (it runs in Termux on a regular TV set-top box under pm2). I caught myself noticing that the old prompt was turning posts into generic AI-generated cards with \"TL;DR\" and clichés, and links were flooding the channel in batches in the middle of the night.\n\nToday, I rebuilt the pipeline from scratch:\n🔹 Switched to the latest Gemini models: I allocated gemini-3.8-flash for generating posts and articles, gemini-3.1-flash-image for covers, and gemini-3.8-flash-tts for TTS voiceovers. The lightweight flash-lite is now only used for quick replies in comments.\n\n🔹 I got rid of \"AI bureaucratese\": I rewrote the system prompt — I banned clichés and mandatory TL;DRs / Why this is important, and I made it extract specific tool names, figures and features from links and videos. 🔹 I've added a preview before publication: now the bot first sends a draft in a private message with the buttons Publish / Add to queue / Rewrite / Add your own comment — you can add your own personal opinion in just a couple of taps.\n\n🔹 Added a queue by slots: instead of night-time bursts, the bot itself assigns scheduled posts to slots (10:30, 15:00, 19:30 MSK), storing them in queue.json and managing them via /queue. 🔹 Exporting articles for Habr / VC.ru: after publishing a long-form article on Telegraph, the bot, at the click of a button, provides a clean .md file ready for crossposting. I covered everything with tests (102/102 passed right on the console) and have already rolled it out to production.\n\nLet's see how the quality of the feed changes over the next week. If you're interested, I can delve into the bot's architecture in more detail or share specific parts of the pipeline. Leave a comment 👇\n#AI #DevTools 📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #ai #devtools #backend #design #telegram #tools #gemini-3 #queue"
+    },
+    {
+      "id": 3807,
+      "date": "2026-12-05T11:43:39.000Z",
+      "title": "🚀 Выход Grok Build: Новый конкурент Cursor",
+      "channel": "DUMP // AI & DEV",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3807,
+      "tags": [
+        "ai",
+        "devtools",
+        "grok",
+        "cursor",
+        "coding",
+        "design",
+        "tools",
+        "build"
+      ],
+      "content": "📌 TL;DR: Релиз Grok Build обещает изменить подход к разработке ПО с помощью ИИ, составив серьезную конкуренцию популярному редактору Cursor.\n\nИнструмент предлагает разработчикам продвинутые возможности автоматизации кодинга на базе передовых языковых моделей. Платформа глубоко интегрируется в рабочий процесс, ускоряя написание и рефакторинг кода.\n\n• 🔹 Глубокая интеграция ИИ в процесс разработки\n• 🔹 Ускоренное создание и отладка приложений\n• 🔹 Удобный интерфейс для работы с кодовой базой\n\n💡 Почему это важно: Инструмент задает новый стандарт для AI-assisted разработки, заставляя лидеров рынка обновлять свои функции.\n\n🔗 Источник\n\n#AI #DevTools #Grok #Cursor #Coding\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #grok #cursor #coding #design #tools #build",
+      "title_en": "🚀 Grok Build Launch: A New Competitor to Cursor",
+      "content_en": "📌 TL;DR: The release of Grok Build promises to change the approach to software development using AI, posing serious competition to the popular Cursor editor.\n\nThe tool offers developers advanced code automation capabilities based on cutting-edge language models. The platform integrates deeply into the workflow, speeding up code writing and refactoring.\n\n• 🔹 Deep integration of AI into the development process\n• 🔹 Accelerated application development and debugging\n• 🔹 User-friendly interface for working with the codebase\n\n💡 Why it matters: The tool sets a new standard for AI-assisted development, forcing market leaders to update their features.\n\n🔗 Source\n\n#AI #DevTools #Grok #Cursor #Coding\n## Tags\n\n#telegram-import #live-sync #ai #devtools #grok #cursor #coding #design #tools #build"
+    },
+    {
       "id": 3806,
       "date": "2026-12-05T09:52:53.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-05T09-52-52-7...",
@@ -5613,156 +5756,6 @@
         "flash"
       ],
       "content": "📌 TL;DR: NVIDIA добавила в свою экосистему четыре мощные языковые модели из Китая, к которым теперь можно получить доступ абсолютно бесплатно через единый API.\n\nNVIDIA продолжает расширять возможности своей платформы для разработчиков, предоставляя бесплатный доступ к передовым решениям без необходимости оформлять подписки или привязывать банковские карты. Это отличная возможность протестировать актуальные зарубежные архитектуры в едином рабочем контуре.\n\nИнтеграция выполнена с использованием OpenAI-совместимого интерфейса, что позволяет переключаться между моделями буквально одной строчкой кода. Такой подход значительно упрощает бенчмаркинг и эксперименты с мультимодельными пайплайнами.\n\n• 🔹 DeepSeek V4.1 Flash\n• 🔹 GLM 5.3\n• 🔹 GLM 5.3 Flash\n• 🔹 Kimi K3\n\n💡 Почему это важно: Разработчики получают удобный инструмент для тестирования альтернативных LLM через привычный API-интерфейс NVIDIA без дополнительных финансовых затрат.\n\n🔗 Источник\n\n#AI #NVIDIA #LLM #DeepSeek #APIDev #OpenSource #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #nvidia #llm #deepseek #apidev #opensource #technews #backend #tools #доступ #flash #без"
-    },
-    {
-      "id": 3512,
-      "date": "2026-09-26T09:07:58.000Z",
-      "title": "🚀 OpenRouter представляет typesafe/jev-router",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3512,
-      "tags": [
-        "ai",
-        "openrouter",
-        "llm",
-        "devtools",
-        "opensource",
-        "machinelearning",
-        "learning",
-        "tools"
-      ],
-      "content": "📌 TL;DR: OpenRouter анонсировал умный роутер модель с кэшированием, который автоматически подбирает оптимальную модель и глубину рассуждений под каждый запрос.\n\nПлатформа OpenRouter представила новый проект typesafe/jev-router, разработанный совместно с @typesafeai. Этот инструмент решает вечную проблему разработчиков: как получить максимальное качество ответа, не переплачивая за каждую генерацию и не жертвуя скоростью ответа.\n\nСистема анализирует входящий запрос в реальном времени и динамически определяет, какая именно модель лучше всего справится с задачей. При этом учитывается не только сама языковая модель, но и необходимый уровень reasoning-усилий (мощности для размышлений), а также контекст кэширования для ускорения работы.\n\n* 🔹 Динамический выбор модели под конкретный промпт\n* 🔹 Интеллектуальная настройка глубины рассуждений\n* 🔹 Встроенная поддержка кэширования для снижения задержек\n* 🔹 Балансировка параметров качества, скорости и стоимости\n💡 Почему это важно: Инструмент избавляет от необходимости вручную настраивать цепочки фоллбеков и подбирать модели под разные подзадачи, экономя бюджет и время разработчиков.\n\n🔗 Источник\n\n#AI #OpenRouter #LLM #DevTools #OpenSource #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #ai #openrouter #llm #devtools #opensource #machinelearning #learning #tools #модель #для #под"
-    },
-    {
-      "id": 3511,
-      "date": "2026-09-25T23:15:12.000Z",
-      "title": "🚀 Большое интервью Илона Маска: ИИ, роботы и будущее человечества",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3511,
-      "tags": [
-        "ai",
-        "tesla",
-        "spacex",
-        "optimus",
-        "neuralink",
-        "technews",
-        "security"
-      ],
-      "content": "📌 TL;DR: Илон Маск дал масштабное интервью китайским медиа, затронув темы развития ИИ, автономного транспорта, гуманоидных роботов Optimus и экспансии в космос.\n\nВ новом интервью Илон Маск поделился актуальным видением технологического ландшафта и амбициозными прогнозами на ближайшее десятилетие. Обсуждение охватило ключевые направления проектов предпринимателя: от рекордной скорости развития искусственного интеллекта до масштабного производства роботов.\n\nОсобое внимание в беседе было уделено возможностям моделей Grok, интеграции реальных данных Tesla и SpaceX для тренировки физического ИИ, а также перспективам преодоления инфраструктурных и вычислительных барьеров. Маск также затронул темы нейроинтерфейсов Neuralink и трансформации образования в наступающую эпоху тотальной автоматизации.\n\n* 🔹 Скорость прорывов в сфере генеративного ИИ и развитие линейки Grok\n* 🔹 Планы по внедрению беспилотных такси Cybercab и масштабированию завода в Шанхае\n* 🔹 Производство человекоподобных роботов Optimus с прогнозом до 10–100 миллиардов единиц через 10 лет\n* 🔹 Использование реальных массивов данных Tesla и SpaceX для физических моделей ИИ\n* 🔹 Перспективы космической кооперации, колонизации Марса и развития проекта Neuralink\n💡 Почему это важно: Маск обозначает вектор развития индустрии на стыке робототехники и искусственного интеллекта, где реальные физические данные и огромные вычислительные мощности станут главными драйверами экономики будущего.\n\n🔗 Источник\n\n#AI #Tesla #SpaceX #Optimus #Neuralink #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #tesla #spacex #optimus #neuralink #technews #security #маск #развития #интервью"
-    },
-    {
-      "id": 3510,
-      "date": "2026-09-25T12:38:32.000Z",
-      "title": "⚡ CoinGecko и Jev AI запускают аналитику крипторынка в реальном времени",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3510,
-      "tags": [
-        "ai",
-        "crypto",
-        "trading",
-        "api",
-        "web3",
-        "automation",
-        "backend",
-        "money",
-        "smart"
-      ],
-      "content": "📌 TL;DR: CoinGecko объединился с Jev AI, чтобы предоставить трейдерам живые метрики пампов и дампов на основе потоковых данных.\n\nПлатформа передала свои WebSocket-потоки торговых данных искусственному интеллекту от @typesafeai. Теперь система способна ежесекундно пересчитывать давление покупателей и продавцов на рынке.\n\nИнструмент совмещает потоковый анализ сделок с отслеживанием активности так называемых «умных денег» (smart money flow). Это позволяет автоматизировать поиск рыночных сигналов без задержек, свойственных традиционным дашбордам.\n\n• 🔹 Анализ давления пампов и дампов каждую секунду\n• 🔹 Интеграция с потоковыми WebSocket-данными CoinGecko\n• 🔹 Мониторинг движения smart money в реальном времени\n\n💡 Почему это важно: Трейдеры и разработчики получают готовую инфраструктуру для создания автономных торговых агентов с доступом к качественной рыночной аналитике.\n\n🔗 Источник\n\n#AI #Crypto #Trading #API #Web3 #Automation\n\n## Tags\n\n#telegram-import #live-sync #ai #crypto #trading #api #web3 #automation #backend #money #smart #анализ"
-    },
-    {
-      "id": 3509,
-      "date": "2026-09-25T12:37:11.000Z",
-      "title": "🧠 Полный контур мозга плодовой мушки: как AI помог картировать 139 тысяч нейрон...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3509,
-      "tags": [
-        "ai",
-        "neuroscience",
-        "google",
-        "opensource",
-        "technews"
-      ],
-      "content": "📌 TL;DR: Ученые впервые полностью картировали мозг взрослого насекомого, затратив 33 года человеческого труда и задействовав нейросети.\n\nИсследователи из Janelia и Google совершили прорыв в нейробиологии, создав детальную карту мозга самки плодовой мушки (дрозофилы). На создание проекта ушли годы работы, в ходе которой одна мушка была разрежена на 7050 слоев толще вируса и сфотографирована 21 миллион раз. Искусственный интеллект взял на себя рутинную работу по трассировке клеток, а ученые, студенты и геймеры вручную проверяли соединения.\n\nПолученная цифровая модель поражает масштабом: в ней учтены все нейроны, синапсы и типы клеток, упакованные в крошечный объем. Сразу после релиза энтузиасты применили нейросетевую модель на практике — виртуальный мозг мушки заставили играть в Doom, управлять дроном и даже генерировать посты в LinkedIn. Тем не менее, пока это лишь структурная схема без синаптических весов и электрофизиологических данных, но сам прецедент открывает эру масштабного реверс-инжиниринга мозга.\n\n* 🔹 139,255 нейронов детально зафиксированы в единой структуре\n* 🔹 54.5 миллиона синапсов объединяют нейронную сеть\n* 🔹 8,453 уникальных типа клеток выделено учеными\n* 🔹 150 метров виртуальных связей поместились в микроскопический объем\n💡 Почему это важно: Это первый в истории случай успешного картирования полноценного мозга взрослого организма. Хотя до создания цифровой копии человеческого мозга еще далеко, открытый датасет дает бесценную базу для развития нейроморфных вычислений и ИИ.\n\n🔗 Источник\n\n#AI #Neuroscience #Google #OpenSource #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #neuroscience #google #opensource #technews #мозга #клеток #мушки"
-    },
-    {
-      "id": 3508,
-      "date": "2026-09-24T21:07:22.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-24T21-07-22-1...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3508,
-      "tags": [
-        "ai",
-        "gemini",
-        "gemma",
-        "multiagent",
-        "python",
-        "devtools",
-        "tools"
-      ],
-      "content": "📰 Как мы запустили гибридный тандем: Gemini Conductor + локальная Gemma 4 на ПК\n\nСегодня мы на практике реализовали новый подход к разработке от Google: гибридную multi-agent архитектуру, где мощная облачная модель выступает дирижёром-архитектором (Gemini Conductor), а быстрый локальный Gemma 4 исполняет и генерирует код прямо на видеокарте через LM Studio.\n\nВ этой статье мы подробно разберем весь путь проекта — от идеи до готовой интерактивной игры в терминале, настроим инструменты и выявим главные архитектурные инсайты.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #Gemini #Gemma #MultiAgent #Python #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-24T21-07-22-169Z-b48bbbbb.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-24T21-07-22-169Z-b48bbbbb.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini #gemma #multiagent #python #devtools #tools"
-    },
-    {
-      "id": 3507,
-      "date": "2026-09-24T19:27:13.000Z",
-      "title": "🚀 Gemma 4 в экосистеме Antigravity SDK",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3507,
-      "tags": [
-        "ai",
-        "gemma",
-        "google",
-        "opensource",
-        "devtools",
-        "localllm",
-        "litert",
-        "backend",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Модель Gemma 4 теперь работает локально на устройстве через Antigravity SDK, открывая возможности для создания приватных мультиагентных систем без затрат на API.\n\nGoogle объявил о поддержке запуска модели Gemma 4 прямо на локальных устройствах с помощью Antigravity SDK. Под капотом технологии работает движок LiteRT, что обеспечивает высокую производительность и полную конфиденциальность данных.\n\nТеперь разработчики могут проектировать полностью локальные или гибридные рабочие процессы. Это позволяет объединять облачные модели с рабочей силой из агентов на базе Gemma 4 для автоматического аудита, исправления и тестирования кода.\n\n• 🔹 Локальный запуск моделей Gemma 4 без отправки данных в облако\n• 🔹 Создание мультиагентных workflows с комбинацией облачных и локальных LLM\n• 🔹 Полная конфиденциальность корпоративного или личного кода\n• 🔹 Нулевые затраты на API-запросы при разработке и тестировании\n• 🔹 Поддержка работы на базе движка LiteRT\n\n💡 Почему это важно: Разработчики получают инструмент для автоматизации рутинных задач по код-ревью и тестированию локально, полностью контролируя приватность исходного кода и экономя бюджет на API.\n\n🔗 Источник\n\n#AI #Gemma #Google #OpenSource #DevTools #LocalLLM #LiteRT\n\n## Tags\n\n#telegram-import #live-sync #ai #gemma #google #opensource #devtools #localllm #litert #backend #tools #для #кода #базе"
-    },
-    {
-      "id": 3506,
-      "date": "2026-09-23T21:37:22.000Z",
-      "title": "📱 Qwen Intelligence: новое поколение мобильных AI-агентов",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3506,
-      "tags": [
-        "ai",
-        "qwen",
-        "mobileagents",
-        "opensource",
-        "llm",
-        "automation",
-        "backend",
-        "design",
-        "mobile",
-        "agent"
-      ],
-      "content": "📌 TL;DR: Команда Qwen представила экосистему персональных AI-агентов для смартфонов с передовыми возможностями планирования, автономного управления и генерации контента.\n\nКоманда Qwen анонсировала запуск платформы Qwen Intelligence, цель которой — сделать персональный искусственный интеллект доступным на каждом смартфоне. Релиз включает сразу три передовых агента, каждый из которых заточен под специфические сценарии использования.\n\nРазработчики также открыли исходный код и выкатили комплекс бенчмарков для оценки производительности мобильных ИИ-систем в реальных условиях. Это позволит исследователям и разработчикам тестировать новые подходы к автоматизации на мобильных устройствах.\n\n* 🔹 **Mobile Planner Agent:** Специализируется на планировании, декомпозиции и оркестрации сложных многошаговых задач (лидер в MobilePA-Bench).\n* 🔹 **Mobile-Use Agent:** Автономно выполняет действия в приложениях через API с поддержкой GUI-фалбека (до 97.2% успеха в AndroidDaily).\n* 🔹 **Mobile Creative Agent:** Превращает текстовое описание в готовый контент, генерируя изображения примерно в два раза быстрее аналогов.\n💡 Почему это важно: Переход от простых чат-ботов к специализированным мобильным агентам открывает дорогу к полной автоматизации рутинных сценариев на смартфонах.\n\n🔗 Источник\n\n#AI #Qwen #MobileAgents #OpenSource #LLM #Automation\n\n## Tags\n\n#telegram-import #live-sync #ai #qwen #mobileagents #opensource #llm #automation #backend #design #mobile #agent #мобильных #ai-агентов"
-    },
-    {
-      "id": 3505,
-      "date": "2026-09-22T22:16:53.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-22T22-16-52-9...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3505,
-      "tags": [
-        "ai",
-        "kilocode",
-        "openrouter",
-        "coding",
-        "aiagents",
-        "llm",
-        "backend"
-      ],
-      "content": "📰 Пора заставить ИИ экономить мои деньги\n\nВ эпоху расцвета автономных AI-агентов расходы на API могут незаметно пробить брешь в бюджете. Автоматический выбор моделей через роутеры — удобный инструмент, но далеко не всегда самый экономичный. Сегодня разберем, почему дефолтные настройки съедают лишние деньги и как заставить агента оптимизировать расходы.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #KiloCode #OpenRouter #Coding #AIAgents #LLM\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-22T22-16-52-916Z-4fec96d0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-22T22-16-52-916Z-4fec96d0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #kilocode #openrouter #coding #aiagents #llm #backend #деньги #заставить #расходы"
     },
     {
       "id": 3456,

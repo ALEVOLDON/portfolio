@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": 3818,
+      "date": "2026-12-07T05:40:04.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-2...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3818,
+      "tags": [
+        "ai",
+        "ml",
+        "learning"
+      ],
+      "content": "📰 Курс MIT 18.06: 62 года у доски и 20+ млн просмотров\n\nГилберт Стрэнг 62 года читал линейную алгебру в MIT и провёл там 66 из своих 88 лет — на доске за его спиной как раз этот подсчёт. В 2001 году он выложил лекции в открытый доступ, и по ним выучились миллионы ML-инженеров.\n\nВместо сухих теорем Стрэнг начинал с перемножения матриц и наглядных примеров, подводя к SVD и собственным векторам. Все видео, задачи и решения курса до сих пор бесплатны на MIT OpenCourseWare.\n\n🔗 Источник\n#AI #ML\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-253Z-bb3e5bad.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-253Z-bb3e5bad.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #ml #learning",
+      "title_en": "📰 MIT Course 18.06: 62 Years at the Blackboard and 20+ Million Views",
+      "content_en": "📰 MIT Course 18.06: 62 Years at the Blackboard and 20+ Million Views\n\nGilbert Strang taught linear algebra at MIT for 62 years and spent 66 of his 88 years there — the blackboard behind him shows this very count. In 2001, he made his lectures publicly available, and millions of ML engineers learned from them.\n\nInstead of dry theorems, Strang started with matrix multiplication and illustrative examples, leading to SVD and eigenvectors. All the videos, problems and solutions from the course are still available for free on MIT OpenCourseWare.\n\n🔗 Source\n#AI #ML\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-253Z-bb3e5bad.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-253Z-bb3e5bad.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #ml #learning"
+    },
+    {
+      "id": 3817,
+      "date": "2026-12-06T16:27:09.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-06T16-27-11-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3817,
+      "tags": [
+        "ethereum",
+        "security",
+        "bn254"
+      ],
+      "content": "📰 Ethereum Foundation: кривая BN254 больше не безопасна\n\nФонд выпустил предупреждение: эллиптическую кривую BN254 теперь следует считать уязвимой для классических (не квантовых) атак. Она применяется в SNARK-системах и zero-knowledge протоколах для проверки пруфов.\n\nПользователям Tornado Cash советуют вывести средства в ближайшие недели, а проектам на BN254 — пересмотреть верификацию. Обычным аккаунтам Ethereum L1 ничего не угрожает: ETH и токены от этой кривой не зависят.\n\n🔗 Источник\n#Ethereum #Security\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-06T16-27-11-896Z-f6720aa6.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-06T16-27-11-896Z-f6720aa6.jpg\n\n## Tags\n\n#telegram-import #live-sync #ethereum #security #bn254",
+      "title_en": "📰 Ethereum Foundation: The BN254 curve is no longer secure",
+      "content_en": "📰 Ethereum Foundation: The BN254 curve is no longer secure\n\nThe Foundation has issued a warning: the BN254 elliptic curve should now be considered vulnerable to classical (non-quantum) attacks. It is used in SNARK systems and zero-knowledge protocols for verifying proofs.\n\nTornado Cash users are advised to withdraw their funds in the coming weeks, and BN254 projects are advised to review their verification processes. Standard Ethereum L1 accounts are not at risk: ETH and tokens are not dependent on this curve.\n\n🔗 Source\n#Ethereum #Security\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-06T16-27-11-896Z-f6720aa6.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-06T16-27-11-896Z-f6720aa6.jpg\n\n## Tags\n\n#telegram-import #live-sync #ethereum #security #bn254"
+    },
+    {
       "id": 3816,
       "date": "2026-12-06T07:30:15.000Z",
       "title": "⚡ X Money переходит на постквантовое шифрование",
@@ -5717,45 +5749,6 @@
         "ai"
       ],
       "content": "📰 Не «какая у меня профессия?», а «как я думаю?»\n\nВ современном мире мы привыкли выбирать профессию, стек технологий или конкретную специализацию на годы вперед. Но что, если этот подход устарел? Недавно проведенный эксперимент над собственным стилем мышления показал, что истинная ценность кроется не в наборе накопленных знаний, а в фундаментальных когнитивных паттернах.\n\n👉 Читать полностью в Instant View ⚡️\n\n#мышление #AI #саморазвитие #программирование #инженерия\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-28T00-22-10-166Z-e18b1eec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-28T00-22-10-166Z-e18b1eec.jpg\n\n## Tags\n\n#telegram-import #live-sync #мышление #ai #саморазвитие #программирование #инженерия #что"
-    },
-    {
-      "id": 3514,
-      "date": "2026-09-27T07:51:37.000Z",
-      "title": "🚀 jevgrep: агент для сбора контекста в командной строке",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3514,
-      "tags": [
-        "ai",
-        "devtools",
-        "opensource",
-        "cli",
-        "codingagents",
-        "tools",
-        "jevgrep"
-      ],
-      "content": "📌 TL;DR: Новый CLI-инструмент на базе искусственного интеллекта сокращает расходы на кодинг-агентов на 40% за счет эффективного сбора контекста.\n\nРазработчики все чаще используют автономных агентов для написания кода, но передача избыточного контекста в LLM быстро бьет по бюджету. Инструмент jevgrep решает эту проблему, выступая в роли легковесного исследовательского агента прямо в терминале.\n\nУтилита создана при поддержке typesafeai и показывает верифицированное снижение затрат на 40% на бенчмарке SWE-bench. Она помогает агентам собирать только релевантные фрагменты кодовой базы перед началом работы, исключая отправку лишних токенов.\n\n• 🔹 Снижение расходов на LLM на 40%\n• 🔹 Интеграция со SWE-bench\n• 🔹 Специальный навык для обучения кодинг-агентов использованию jg\n\n💡 Почему это важно: Оптимизация контекста — главный тренд в разработке с применением AI. Инструменты вроде jevgrep делают автономных агентов экономически жизнеспособными для ежедневных задач.\n\n🔗 Источник\n\n#AI #DevTools #OpenSource #CLI #CodingAgents\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #opensource #cli #codingagents #tools #для #контекста #jevgrep"
-    },
-    {
-      "id": 3513,
-      "date": "2026-09-26T09:12:53.000Z",
-      "title": "🚀 NVIDIA открывает бесплатный доступ к топовым китайским LLM",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3513,
-      "tags": [
-        "ai",
-        "nvidia",
-        "llm",
-        "deepseek",
-        "apidev",
-        "opensource",
-        "technews",
-        "backend",
-        "tools",
-        "flash"
-      ],
-      "content": "📌 TL;DR: NVIDIA добавила в свою экосистему четыре мощные языковые модели из Китая, к которым теперь можно получить доступ абсолютно бесплатно через единый API.\n\nNVIDIA продолжает расширять возможности своей платформы для разработчиков, предоставляя бесплатный доступ к передовым решениям без необходимости оформлять подписки или привязывать банковские карты. Это отличная возможность протестировать актуальные зарубежные архитектуры в едином рабочем контуре.\n\nИнтеграция выполнена с использованием OpenAI-совместимого интерфейса, что позволяет переключаться между моделями буквально одной строчкой кода. Такой подход значительно упрощает бенчмаркинг и эксперименты с мультимодельными пайплайнами.\n\n• 🔹 DeepSeek V4.1 Flash\n• 🔹 GLM 5.3\n• 🔹 GLM 5.3 Flash\n• 🔹 Kimi K3\n\n💡 Почему это важно: Разработчики получают удобный инструмент для тестирования альтернативных LLM через привычный API-интерфейс NVIDIA без дополнительных финансовых затрат.\n\n🔗 Источник\n\n#AI #NVIDIA #LLM #DeepSeek #APIDev #OpenSource #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #nvidia #llm #deepseek #apidev #opensource #technews #backend #tools #доступ #flash #без"
     },
     {
       "id": 3456,

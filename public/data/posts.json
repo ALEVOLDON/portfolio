@@ -1,6 +1,189 @@
 {
   "posts": [
     {
+      "id": 3829,
+      "date": "2026-12-08T20:57:28.000Z",
+      "title": "📰 Живой 8-канальный Dub Techno контроллер для Reason 14 Free: веб-пульт и управ...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3829,
+      "tags": [
+        "dubtechno",
+        "reason14",
+        "python",
+        "midi",
+        "opensource",
+        "mcp",
+        "reason"
+      ],
+      "content": "Бесплатная версия Reason 14 Free отлично подходит для старта, но превратить её в полноценную лайв-машину в духе Basic Channel и DeepChord «из коробки» не так просто. Для живого даб-техно джема критически важен тактильный и мгновенный доступ к сценам, посылам на ленточный дилей и фильтрам.\n\n👉 Читать полностью в Instant View ⚡️\n\n#DubTechno #Reason14 #Python #MIDI #OpenSource #MCP\n\n📢 @dump_dump\n\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-08T20-59-32-050Z-b469e38f.mp4)\n\n## Tags\n\n#telegram-import #live-sync #dubtechno #reason14 #python #midi #opensource #mcp #reason",
+      "title_en": "📰 Live 8-channel Dub Techno controller for Reason 14 Free: web console and control...",
+      "content_en": "The free version of Reason 14 Free is great for getting started, but turning it into a fully-fledged live machine in the spirit of Basic Channel and DeepChord \"out of the box\" is not that easy. For a live dub techno jam, tactile and instant access to scenes, tape delay sends, and filters is crucial.\n\n👉 Read the full article in Instant View ⚡️\n\n#DubTechno #Reason14 #Python #MIDI #OpenSource #MCP\n\n📢 @dump_dump\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-08T20-59-32-050Z-b469e38f.mp4)\n\n## Tags\n\n#telegram-import #live-sync #dubtechno #reason14 #python #midi #opensource #mcp #reason"
+    },
+    {
+      "id": 3828,
+      "date": "2026-12-08T20:54:16.000Z",
+      "title": "⚡️ Reason 14 Dub Techno Controller: MIDI и MCP",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3828,
+      "tags": [
+        "opensource",
+        "mcp",
+        "backend",
+        "ai",
+        "reason",
+        "midi"
+      ],
+      "content": "Открытый (MIT) 8-канальный MIDI-секвенсор, веб-пульт и 6 патчей для Reason 14 Free. Гонит MIDI в реальном времени через loopMIDI (ReasonBridge) на настроенный SSL-микшер.\n\n• 🔹 Веб-консоль на 127.0.0.1:8765 и HTTP JSON API без лишних зависимостей.\n• 🔹 8 каналов: Kong 909, саб-бас Monotone, 3 синта Europa, The Echo и RV7000 MkII.\n• 🔹 Сцены, авто-режим на 128 тактов, dub throw и двусторонний reason-MCP.\n\nУдобно, если хочется поуправлять Reason из браузера или через LLM.\n\n🔗 Источник\n#OpenSource #MCP\n\n📢 @dump_dump\n\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-08T20-54-56-000Z-a0a5029a.mp4)\n\n## Tags\n\n#telegram-import #live-sync #opensource #mcp #backend #ai #reason #midi",
+      "title_en": "⚡️ Reason 14 Dub Techno Controller: MIDI and MCP",
+      "content_en": "Open-source (MIT) 8-channel MIDI sequencer, web console, and 6 patches for Reason 14 Free. Sends MIDI in real time via loopMIDI (ReasonBridge) to a configured SSL mixer.\n\n• 🔹 Web console at 127.0.0.1:8765 and HTTP JSON API without unnecessary dependencies.\n• 🔹 8 channels: Kong 909, Monotone sub-bass, 3 Europa synths, The Echo, and RV7000 MkII.\n• 🔹 Scenes, auto mode for 128 beats, dub throw, and two-way Reason-MCP.\n\nIt's convenient if you want to control Reason from a browser or via an LLM.\n\n🔗 Source\n#OpenSource #MCP\n\n📢 @dump_dump\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-08T20-54-56-000Z-a0a5029a.mp4)\n\n## Tags\n\n#telegram-import #live-sync #opensource #mcp #backend #ai #reason #midi"
+    },
+    {
+      "id": 3827,
+      "date": "2026-12-08T19:47:40.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-58-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3827,
+      "tags": [
+        "ai",
+        "gemini"
+      ],
+      "content": "⚡ Комиксы по заметкам в Gemini Notebook\n\nВ Gemini Notebook (notebook.google.com) появился генератор комиксов на базе Nano Banana 3. Он превращает заметки или промпт в многопанельную историю.\n\n• 🔹 Правки — готовые комиксы и панели можно дорабатывать.\n• 🔹 Гибкость — меняются стиль (манга, скетч, классика), язык, формат и длина.\n• 🔹 Текст — на демо чисто рендерятся даже математические формулы.\n• 🔹 Доступ — пока только для Pro и Ultra, Free обещают позже.\n\nГодно для визуализации конспектов и гайдов, если есть подписка.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-58-911Z-dfe12cac.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-58-911Z-dfe12cac.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini",
+      "title_en": "⚡ Comics based on notes in Gemini Notebook",
+      "content_en": "⚡ Comics based on notes in Gemini Notebook\n\nGemini Notebook (notebook.google.com) now features a comic generator powered by Nano Banana 3. It turns notes or prompts into a multi-panel story.\n\n• 🔹 Edits — Finished comics and panels can be refined.\n• 🔹 Flexibility — style (manga, sketch, classic), language, format and length can be changed.\n• 🔹 Text — Even mathematical formulas are rendered cleanly in the demo.\n• 🔹 Access — currently only for Pro and Ultra; Free is promised later.\n\nSuitable for visualising notes and guides, if you have a subscription.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-58-911Z-dfe12cac.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-58-911Z-dfe12cac.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini"
+    },
+    {
+      "id": 3826,
+      "date": "2026-12-08T19:47:37.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-48-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3826,
+      "tags": [
+        "ai"
+      ],
+      "content": "⚡ Nano Banana 3: послойное редактирование от Google DeepMind\n\nВышла модель генерации и правки картинок для точечного контроля сцены без перерисовки всего кадра:\n\n• 🔹 Разбирает фото на отдельные слои с прозрачным фоном.\n• 🔹 Двигает текст по мятой текстуре с сохранением складок.\n• 🔹 Меняет шрифт (Phudu Black, Instrument Serif) и цвет по HEX-коду.\n• 🔹 Меняет материал объекта (хром, плюш), обновляя даже отражение в зеркале.\n\nОтличный вариант для рабочих правок, когда не хочется перегенерировать макет заново.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-48-826Z-bb3c09ec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-48-826Z-bb3c09ec.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai",
+      "title_en": "⚡ Nano Banana 3: Layer-by-Layer Editing from Google DeepMind",
+      "content_en": "⚡ Nano Banana 3: Layer-by-Layer Editing from Google DeepMind\n\nA model for generating and editing images has been released, allowing for precise control over a scene without having to redraw the entire frame:\n\n• 🔹 Separates a photo into individual layers with a transparent background.\n• 🔹 Moves text over a creased texture while preserving the folds.\n• 🔹 Changes the font (Phudu Black, Instrument Serif) and colour according to the HEX code.\n• 🔹 Changes the material of an object (chrome, plush), updating even its reflection in a mirror.\n\nAn excellent option for working edits when you don't want to regenerate the layout from scratch.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-48-826Z-bb3c09ec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-48-826Z-bb3c09ec.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai"
+    },
+    {
+      "id": 3825,
+      "date": "2026-12-08T19:47:27.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-38-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3825,
+      "tags": [
+        "ai"
+      ],
+      "content": "⚡ Индикатор контекста и квот в Google Antigravity\n\nВ Antigravity появилась шкала заполнения контекста прямо рядом с кнопкой отправки. Включается в Settings → Appearance → Advanced Settings («Context and quota indicator»).\n\n• 🔹 Показывает общий расход (на демо 20% — 102.4K из 512K токенов).\n• 🔹 По клику даёт разбивку: инструкции и тулы, чат и свободный остаток.\n• 🔹 Внизу видны 5-часовой и недельный лимиты модели (в ролике — Gemini 4 Neon).\n\nУдобно отследить момент, когда инструкции и тулы съели окно и пора сбросить сессию.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-38-927Z-799634e3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-38-927Z-799634e3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai",
+      "title_en": "⚡ Context and quota indicator in Google Antigravity",
+      "content_en": "⚡ Context and quota indicator in Google Antigravity\n\nAntigravity now has a context completion bar right next to the send button. It can be enabled in Settings → Appearance → Advanced Settings (\"Context and quota indicator\").\n\n• 🔹 Shows the total usage (in the demo, 20% — 102.4K out of 512K tokens).\n• 🔹 When clicked, it provides a breakdown: instructions and tools, chat and available balance.\n• 🔹 At the bottom, you can see the model's 5-hour and weekly limits (in the video, it's Gemini 4 Neon).\n\nIt's easy to keep track of when the instructions and tools have used up the window and it's time to reset the session.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-38-927Z-799634e3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-38-927Z-799634e3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai"
+    },
+    {
+      "id": 3824,
+      "date": "2026-12-08T19:47:20.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-30-3...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3824,
+      "tags": [
+        "ai",
+        "opensource",
+        "backend",
+        "video",
+        "monid"
+      ],
+      "content": "⚡ Free Social API от Monid: соцсети для AI-агентов за $0\n\nOpen-source инструмент даёт агенту читать TikTok, YouTube и Reddit без подписок. Чтобы подключить, достаточно передать агенту инструкцию monid.ai/SKILL.md.\n\n• 🔹 Скоринг авторов через Jev: отсекает накрутки и сравнивает охваты с медианой канала.\n• 🔹 Мониторинг упоминаний конкурентов и поиск трендовых хуков.\n• 🔹 Бесплатный доступ ($0 вместо $99/мес за похожие API).\n\nХорошая заготовка под авторесёрч, пока площадки не прикрыли лазейку.\n\n🔗 Источник\n#AI #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-30-347Z-5d0ad8f3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-30-347Z-5d0ad8f3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #backend #video #monid",
+      "title_en": "⚡ Free Social API from Monid: social networks for AI agents for $0",
+      "content_en": "⚡ Free Social API from Monid: social networks for AI agents for $0\n\nThe open-source tool allows the agent to read TikTok, YouTube and Reddit without subscriptions. To connect, simply provide the agent with the instructions at monid.ai/SKILL.md.\n\n• 🔹 Scoring authors via Jev: eliminates fake engagement and compares reach with the channel's median.\n• 🔹 Monitoring mentions of competitors and searching for trending hooks.\n• 🔹 Free access ($0 instead of $99/month for similar APIs).\n\nA good starting point for author research, before the platforms close the loophole.\n\n🔗 Source\n#AI #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-30-347Z-5d0ad8f3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-30-347Z-5d0ad8f3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #backend #video #monid"
+    },
+    {
+      "id": 3823,
+      "date": "2026-12-08T19:47:14.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-19-7...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3823,
+      "tags": [
+        "ai",
+        "agents",
+        "learning",
+        "google",
+        "kaggle"
+      ],
+      "content": "📰 Бесплатный 5-дневный курс по evals для ИИ-агентов от Kaggle и Google\n\nKaggle и Google открыли бесплатную регистрацию на интенсив 5-Day AI Evaluation Intensive Course (25–29 января 2027). Участников научат строить воспроизводимые тесты для оценки агентов — от первых проверок в коде до мониторинга в продакшене.\n\nВ программе: whitepapers, практические code labs, разборы бенчмарков и ежедневные стримы. Полезная база для тех, кто устал тестировать агентные пайплайны «на глаз».\n\n🔗 Источник\n#AI #Agents\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-19-768Z-4b5a04d2.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-19-768Z-4b5a04d2.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #agents #learning #google #kaggle",
+      "title_en": "📰 Free 5-day course on evals for AI agents from Kaggle and Google",
+      "content_en": "📰 Free 5-day course on evals for AI agents from Kaggle and Google\n\nKaggle and Google have opened free registration for the 5-Day AI Evaluation Intensive Course (25–29 January 2027). Participants will be taught how to build reproducible tests to evaluate agents — from initial checks in the code to monitoring in production.\n\nThe programme includes whitepapers, practical code labs, benchmark analyses, and daily streams. A useful resource for those who are tired of testing agent pipelines \"by eye\".\n\n🔗 Source\n#AI #Agents\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-19-768Z-4b5a04d2.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-19-768Z-4b5a04d2.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #agents #learning #google #kaggle"
+    },
+    {
+      "id": 3822,
+      "date": "2026-12-08T19:47:08.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-08-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3822,
+      "tags": [
+        "opensource",
+        "musictech",
+        "reason",
+        "reason-dub-controller",
+        "techno"
+      ],
+      "content": "⚡ reason-dub-controller для лайвов в Reason 14\n\nНа GitHub появился открытый проект ALEVOLDON/reason-dub-controller — сетап для живой игры в жанре Dub Techno на базе бесплатной Reason 14 Free. Автор объединил управление и звук в одном репозитории.\n\n• 🔹 8-канальный MIDI-контроллер для лайвов\n• 🔹 Собственная веб-консоль\n• 🔹 Готовый банк звуков под Dub Techno\n• 🔹 Заточка под бесплатную Reason 14 Free\n\nРепозиторий совсем свежий (0 звёзд), но пригодится тем, кто собирает свой лайв-сетап без вложений в софт.\n\n🔗 Источник\n#OpenSource #MusicTech\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-08-980Z-2363df52.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-08-980Z-2363df52.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #musictech #reason #reason-dub-controller #techno",
+      "title_en": "⚡ Reason Dub Controller for live performances in Reason 14",
+      "content_en": "⚡ reason-dub-controller for live performances in Reason 14\n\nAn open-source project called ALEVOLDON/reason-dub-controller has appeared on GitHub — a setup for live performances in the Dub Techno genre based on the free version of Reason 14 Free. The author has combined control and sound in a single repository.\n\n• 🔹 8-channel MIDI controller for live performances\n• 🔹 Proprietary web console\n• 🔹 A ready-made sound bank for Dub Techno\n• 🔹 Optimised for the free Reason 14 Free\n\nThe repository is brand new (0 stars), but it will be useful for those who are putting together their live setup without investing in software.\n\n🔗 Source\n#OpenSource #MusicTech\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-08-980Z-2363df52.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-47-08-980Z-2363df52.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #musictech #reason #reason-dub-controller #techno"
+    },
+    {
+      "id": 3821,
+      "date": "2026-12-07T21:46:46.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-30-53-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3821,
+      "tags": [
+        "ai",
+        "github",
+        "code"
+      ],
+      "content": "Сегодня немного поэкспериментировал с AI + MCP + Reason 14.\n\nПодружил ИИ с музыкальной DAW: управление синтезаторами, микшером, эффектами и MIDI через MCP. Параллельно собрал собственный 8-канальный Dub Techno Controller с веб-консолью, автоматической аранжировкой на 128 тактов и своими звуковыми патчами.\n\nПолучается интересная штука: вместо того чтобы просто генерировать музыку, ИИ получает возможность работать непосредственно внутри музыкальной студии.\n\nКажется, мы постепенно переходим от AI, который создаёт контент, к AI, который управляет полноценными инструментами.\n\nСледующий эксперимент — AI-агент, который самостоятельно напишет и сведёт трек.\n\nМой issue с результатами тестирования и предложениями:\nhttps://github.com/igBerroteran/reason-MCP/issues/1\n\nА вы уже пробовали подключать ИИ к музыкальным инструментам?\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-30-53-881Z-7865c8e8.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-30-53-881Z-7865c8e8.jpg\n- https://github.com/igBerroteran/reason-MCP/issues/1\n\n## Tags\n\n#telegram-import #live-sync #ai #github #code",
+      "title_en": "Today, I did a bit of experimenting with AI + MCP + Reason 14.",
+      "content_en": "Today, I did a bit of experimenting with AI + MCP + Reason 14.\n\nI made AI work with a music DAW: controlling synthesisers, the mixer, effects, and MIDI via MCP. At the same time, I built my own 8-channel Dub Techno Controller with a web console, automatic arrangement for 128 bars, and my own sound patches.\n\nIt's an interesting development: instead of just generating music, AI is given the opportunity to work directly within a music studio.\n\nIt seems we are gradually moving from AI that creates content to AI that operates fully-fledged instruments.\n\nThe next experiment is an AI agent that will independently write and mix a track.\n\nMy issue with test results and suggestions:\nhttps://github.com/igBerroteran/reason-MCP/issues/1\n\nHave you already tried connecting AI to musical instruments?\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-30-53-881Z-7865c8e8.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-08T19-30-53-881Z-7865c8e8.jpg\n- https://github.com/igBerroteran/reason-MCP/issues/1\n\n## Tags\n\n#telegram-import #live-sync #ai #github #code"
+    },
+    {
+      "id": 3820,
+      "date": "2026-12-07T16:00:29.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-07T16-00-31-6...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3820,
+      "tags": [
+        "3d"
+      ],
+      "content": "⚡ StandSynth — редактор стоек для синтов и педалей\n\nВеб-конструктор (Beta 5.202) помогает собрать подставку под конкретный сетап: выбрать угол наклона и объединить несколько устройств на одной раме.\n\n• 🔹 База на 1 543 девайса: Digitakt II, MPC One+, Volca Sample2, iPad Pro 13 и педали\n• 🔹 Ручной ввод габаритов, если модели нет в списке\n• 🔹 Выбор текстур и загрузка графики в векторе\n• 🔹 Бесплатная выгрузка файлов для 3D-печати или заказ доставки\n\nУдобно, если есть 3D-принтер и не хочется чертить крепёж с нуля.\n\n🔗 Источник\n#3Dпечать #Железо\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-07T16-00-31-656Z-7c588c0c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-07T16-00-31-656Z-7c588c0c.jpg\n\n## Tags\n\n#telegram-import #live-sync #3dпечать #железо #3d",
+      "title_en": "⚡ StandSynth — an editor for synth and pedal stands",
+      "content_en": "⚡ StandSynth — a stand editor for synths and pedals\n\nThe web-based configurator (Beta 5.202) helps you assemble a stand for a specific setup: choose the tilt angle and combine several devices on a single frame.\n\n• 🔹 Database of 1,543 devices: Digitakt II, MPC One+, Volca Sample2, iPad Pro 13, and pedals\n• 🔹 Manual entry of dimensions if the model is not listed\n• 🔹 Selection of textures and uploading graphics in vector format\n• 🔹 Free download of files for 3D printing or order delivery\n\nIt's convenient if you have a 3D printer and don't want to design a mount from scratch.\n\n🔗 Source\n#3DPrinting #Hardware\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-07T16-00-31-656Z-7c588c0c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-07T16-00-31-656Z-7c588c0c.jpg\n\n## Tags\n\n#telegram-import #live-sync #3dпечать #железо #3d"
+    },
+    {
+      "id": 3819,
+      "date": "2026-12-07T15:49:21.000Z",
+      "title": "⚡ Korg SQ-1 MK2: апгрейд секвенсора без экрана",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3819,
+      "tags": [
+        "hardware",
+        "synth",
+        "tools",
+        "korg"
+      ],
+      "content": "Korg обновила компактный секвенсор на 1×16 или 2×8 шагов. Экрана и памяти паттернов всё ещё нет, но в MK2 закрыли главные пробелы оригинала.\n\n• 🔹 USB-B заменили на USB-C, а littleBits — на TRS MIDI In (есть режим MIDI-to-CV).\n• 🔹 Добавили Transpose по полутонам и октавам.\n• 🔹 Появились 4 пользовательских строя (или аккорда).\n• 🔹 Нюансы: Slide только по CV, а Transpose не привязан к выбранному ладу.\n\nОтличная коробка для лайв-джемов на модульниках и синтах без копания в меню.\n\n🔗 Источник\n#hardware #synth\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #hardware #synth #tools #korg",
+      "title_en": "⚡ Korg SQ-1 MK2: An Upgrade to the Sequencer Without a Screen",
+      "content_en": "Korg has updated the compact sequencer to 1×16 or 2×8 steps. There is still no display or pattern memory, but the MK2 has addressed the main shortcomings of the original.\n\n• 🔹 USB-B has been replaced with USB-C, and littleBits has been replaced with TRS MIDI In (there is a MIDI-to-CV mode).\n• 🔹 Transpose by semitones and octaves has been added.\n• 🔹 Four user tunings (or chords) have been added.\n• 🔹 Nuances: Slide is only available via CV, and Transpose is not tied to the selected key.\n\nA great box for live jams on modulars and synths without having to dig through menus.\n\n🔗 Source\n#hardware #synth\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #hardware #synth #tools #korg"
+    },
+    {
       "id": 3818,
       "date": "2026-12-07T05:40:04.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-07T05-40-04-2...",
@@ -5546,209 +5729,6 @@
         "gpt-6"
       ],
       "content": "📌 TL;DR: Экспериментальный ИИ-прототип на базе GPT-6.1 Sol превращает обычные видео с дронов в систему мониторинга стада в реальном времени.\n\nКоманда Higgsfield AI представила любопытный пример применения мультимодальных моделей для автоматизации сельского хозяйства. Разработанный прототип способен анализировать съемку с беспилотников, вести подсчет животных и отслеживать их перемещения без участия человека.\n\nСистема не просто считает поголовье, но и умеет мгновенно фиксировать внештатные ситуации. Если какая-то особь покидает границы безопасной зоны или отстает от стада, фермер получает автоматическое уведомление.\n\n* 🔹 Анализ видеопотока с дронов в реальном времени\n* 🔹 Автоматический подсчет и трекинг голов скота\n* 🔹 Система умных алертов при уходе животных из зоны контроля\n* 🔹 Интеграция с языковой моделью GPT-6.1 Sol для логики принятия решений\n💡 Почему это важно: Проект показывает, как передовые LLM и агентичие системы находят применение в традиционных отраслях, снижая операционные расходы и минимизируя человеческий фактор.\n\n🔗 Источник\n\n#AI #AgTech #GPT6 #MachineLearning #Automation #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #ai #agtech #gpt6 #machinelearning #automation #opensource #learning #для #gpt-6 #времени"
-    },
-    {
-      "id": 3525,
-      "date": "2026-09-30T06:48:02.000Z",
-      "title": "🚀 Ollama добавляет поддержку локальных моделей принятия решений",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3525,
-      "tags": [
-        "ollama",
-        "localai",
-        "devtools",
-        "automation",
-        "opensource",
-        "backend",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Теперь в Ollama можно запускать локальные модели для быстрых и автономных решений прямо на своем устройстве.\n\nКоманда Ollama объявила о поддержке моделей принятия решений, работающих полностью локально. Такие инструменты, как Nimble, теперь доступны для запуска одной командой прямо в терминале.\n\nЭто открывает новые возможности для автоматизации рутинных задач без отправки конфиденциальных данных на сторонние серверы. Модели такого типа эффективно справляются с классификацией тикетов, маршрутизацией запросов между разными нейросетями и первичной модерацией контента в режиме реального времени.\n\n• 🔹 Локальный запуск моделей принятия решений без облачных API\n• 🔹 Интеграция через новый локальный API /v1/systemone\n• 🔹 Быстрая обработка задач вроде сортировки тикетов и модерации\n• 🔹 Простая установка привычной командой ollama pull nimble\n\n💡 Почему это важно: Локальная автоматизация процессов маршрутизации и триажа данных позволяет разработчикам создавать полностью автономные и безопасные конвейеры без зависимости от внешних провайдеров.\n\n🔗 Источник\n\n#Ollama #LocalAI #DevTools #Automation #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #ollama #localai #devtools #automation #opensource #backend #tools #решений #без #для"
-    },
-    {
-      "id": 3524,
-      "date": "2026-09-29T22:28:17.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-29T22-28-17-6...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3524,
-      "tags": [
-        "ai",
-        "nvidia",
-        "tech",
-        "python",
-        "opensource",
-        "devtools",
-        "design",
-        "tools"
-      ],
-      "content": "📰 AI-Team Studio 0.11: Матрица NVIDIA Nemotron и модульный GUI\n\nСегодня выдался очень плотный и продуктивный день. Мы не просто обновили кодовую базу, а окончательно связали разрозненные эксперименты в единую, взрослую экосистему. Версия 0.11.0 полностью готова к работе.\n\nМы добавили два новых мощных пресета под локальное железо и облачные мощности:\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #NVIDIA #Tech #Python #OpenSource #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-29T22-28-17-665Z-ddc7dc65.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-29T22-28-17-665Z-ddc7dc65.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #nvidia #tech #python #opensource #devtools #design #tools #полностью"
-    },
-    {
-      "id": 3523,
-      "date": "2026-09-29T21:34:00.000Z",
-      "title": "🚀 Масштабный анонс обновлений от OpenAI",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3523,
-      "tags": [
-        "openai",
-        "gpt6",
-        "aiagents",
-        "devtools",
-        "technews",
-        "backend",
-        "ai",
-        "tools"
-      ],
-      "content": "📌 TL;DR: OpenAI выкатила крупнейший пакет обновлений, включая новые модели GPT-6.1 Sol, фоновые AI-агенты Dots, облачный Codex и полноценные интеграции для командной работы.\n\nOpenAI представила целый спектр инструментов, существенно расширяющих экосистему для разработчиков и обычных пользователей. Анонс охватывает как глубокие инфраструктурные изменения вроде облачного выполнения кода, так и новые пользовательские интерфейсы для совместной работы.\n\nОсобое внимание привлекают автономные AI-агенты и новые возможности интеграции с корпоративными платформами, что делает продукты компании еще ближе к реальным рабочим процессам и автоматизации рутины.\n\n• 🔹 GPT-6.1 Sol — новая итерация флагманской модели с повышенной скоростью работы.\n• 🔹 Dots — همیشه-on (постоянно работающие) фоновые AI-агенты.\n• 🔹 Cloud-powered Codex — облачная версия среды для разработки и работы с кодом.\n• 🔹 Decisions API + Computer Use — расширенные инструменты для взаимодействия со средой.\n• 🔹 ChatGPT Spaces, Pages, Slides и Tasks — экосистема для коллаборации.\n• 🔹 Интеграции со Slack и Microsoft Teams.\n• 🔹 Новый тариф Pro стоимостью $500 и собственный маркетплейс.\n\n💡 Почему это важно: Экосистема OpenAI окончательно смещается от простого чат-бота к полноценной операционной среде для автономных агентов и командной работы, закрывая потребности как инженеров, так и бизнеса.\n\n🔗 Источник\n\n#OpenAI #GPT6 #AIAgents #DevTools #TechNews\n\n## Tags\n\n#telegram-import #live-sync #openai #gpt6 #aiagents #devtools #technews #backend #ai #tools #для #работы #ai-агенты"
-    },
-    {
-      "id": 3522,
-      "date": "2026-09-29T21:33:20.000Z",
-      "title": "🌐 Claude Sonnet 5.5 в Google Cloud",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3522,
-      "tags": [
-        "googlecloud",
-        "claude",
-        "anthropic",
-        "ai",
-        "cloudcomputing",
-        "devtools",
-        "machinelearning",
-        "learning",
-        "tools",
-        "google",
-        "cloud"
-      ],
-      "content": "📌 TL;DR: Новейшая языковая модель Claude Sonnet 5.5 теперь официально доступна для разработчиков и компаний через инфраструктуру Google Cloud.\n\nИнтеграция открывает доступ к передовым возможностям генерации кода, анализа текста и сложных рассуждений напрямую через облачные сервисы Google. Это позволяет разработчикам и Enterprise-клиентам объединить мощность передового ИИ со стабильностью и масштабируемостью облака.\n\nНовая версия предлагает повышенную скорость работы, улучшенное понимание контекста и возросшую точность при решении инженерных и бизнес-задач. Модель уже доступна для тестирования и интеграции в рабочие процессы.\n\n• 🔹 Нативная интеграция в инфраструктуру Google Cloud\n• 🔹 Повышенная производительность и точность ответов\n• 🔹 Расширенный контекст для работы с большими объемами данных\n• 🔹 Готовность к enterprise-нагрузкам и продакшн-окружению\n\n💡 Почему это важно: Интеграция топовых моделей от Anthropic в экосистему Google Cloud дает разработчикам гибкость выбора инфраструктуры и упрощает внедрение продвинутого ИИ в существующие корпоративные продукты.\n\n🔗 Источник\n\n#GoogleCloud #Claude #Anthropic #AI #CloudComputing #DevTools #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #googlecloud #claude #anthropic #ai #cloudcomputing #devtools #machinelearning #learning #tools #google #cloud #для"
-    },
-    {
-      "id": 3521,
-      "date": "2026-09-29T06:39:57.000Z",
-      "title": "🚀 Безопасный запуск AI-агентов с NVIDIA OpenShell на Ubuntu",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3521,
-      "tags": [
-        "ai",
-        "ubuntu",
-        "nvidia",
-        "opensource",
-        "devtools",
-        "security",
-        "tools",
-        "snap"
-      ],
-      "content": "📌 TL;DR: Canonical упаковала инструмент изоляции NVIDIA OpenShell в формат snap, позволяя запускать локальных AI-агентов в изолированной среде одной командой.\n\nРазработка и тестирование автономных AI-воркфлоу на рабочем столе часто связаны с рисками безопасности. Новое решение от Canonical и NVIDIA решает эту проблему, предоставляя разработчикам изолированное окружение непосредственно на локальной машине.\n\nПакет распространяется как snap-приложение, что обеспечивает автоматические обновления, изоляцию рабочих нагрузок и управляемый рантайм. Теперь тестировать сложные сценарии с автономными агентами можно быстро и без лишней настройки инфраструктуры.\n\n* 🔹 Мгновенная изоляция рабочих нагрузок (workload confinement)\n* 🔹 Автоматические обновления через экосистему snap\n* 🔹 Управляемый рантайм для тестирования автономных процессов\n* 🔹 Простая установка одной командой прямо на рабочем столе\n💡 Почему это важно: Инструмент позволяет разработчикам безопасно экспериментировать с локальными AI-агентами без риска для основной системы, упрощая запуск и управление сложными автономными процессами.\n\n🔗 Источник\n\n#AI #Ubuntu #NVIDIA #OpenSource #DevTools #Security\n\n## Tags\n\n#telegram-import #live-sync #ai #ubuntu #nvidia #opensource #devtools #security #tools #ai-агентов #snap #автоматические"
-    },
-    {
-      "id": 3520,
-      "date": "2026-09-29T06:38:54.000Z",
-      "title": "🚀 Единая подписка на экосистему SpaceXAI и X",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3520,
-      "tags": [
-        "ai",
-        "spacexai",
-        "grok",
-        "cursor",
-        "technews",
-        "devtools",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Компания готовится запустить комплексный тариф, объединяющий доступ к Grok, Cursor и возможностям платформы X в рамках одного окна.\n\nSpaceXAI объединяет свои ключевые цифровые продукты в единое тарифное предложение. Пользователям больше не придется оформлять раздельные подписки на инструменты генеративного искусственного интеллекта и премиальные функции социальной сети.\n\nВ новый план планируется включить чат-бота Grok, продвинутого AI-ассистента для написания кода Cursor, специализированного Grok Bot, а также стандартные преимущества верифицированного аккаунта на платформе X. Разработчики обещают расширять список доступных сервисов по мере развития экосистемы.\n\n• 🔹 Единый аккаунт для всех сервисов экосистемы\n• 🔹 Доступ к AI-моделям Grok и кодинг-ассистенту Cursor\n• 🔹 Интеграция с инструментами автоматизации платформы X\n• 🔹 Регулярное пополнение списка доступных возможностей\n\n💡 Почему это важно: Подобная консолидация снижает порог входа для разработчиков и инженеров, которым теперь проще управлять рабочими подписками и использовать синергию AI-инструментов в ежедневных задачах.\n\n🔗 Источник\n\n#AI #SpaceXAI #Grok #Cursor #TechNews #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #spacexai #grok #cursor #technews #devtools #tools #для #доступ #доступных"
-    },
-    {
-      "id": 3519,
-      "date": "2026-09-29T06:37:46.000Z",
-      "title": "🚀 Что готовит OpenAI к завтрашнему DevDay",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3519,
-      "tags": [
-        "openai",
-        "devday",
-        "ai",
-        "technews",
-        "gpt",
-        "hardware",
-        "devtools",
-        "tools",
-        "chatgpt"
-      ],
-      "content": "📌 TL;DR: Инсайдеры обещают анонс более 20 новых продуктов и обновлений, включая загадочного агента «O» и возможное появление дорогого тарифа.\n\nЗавтра пройдет долгожданная конференция OpenAI DevDay, которая обещает стать одним из самых масштабных технологических событий года. По слухам, компания готовится представить больше двух десятков продуктов, меняющих привычный подход к работе с ИИ.\n\nСреди главных ожиданий — интеграция ChatGPT и рабочего пространства в единую экосистему, а также дебют совершенно нового аппаратного устройства от OpenAI. Подобные обновления могут серьезно усилить позиции компании как на рынке софта, так и в сегменте железа.\n\n• 🔹 Агент «O»\n• 🔹 Возможный релиз моделей серии GPT-6\n• 🔹 Новый тарифный план стоимостью $500\n• 🔹 Первое аппаратное устройство компании\n• 🔹 Объединение ChatGPT и рабочего пространства\n\n💡 Почему это важно: Масштаб анонсов указывает на переход OpenAI от чисто языковых моделей к созданию полноценной мультипродуктовой экосистемы для разработчиков и бизнеса.\n\n🔗 Источник\n\n#OpenAI #DevDay #AI #TechNews #GPT #Hardware #DevTools\n\n## Tags\n\n#telegram-import #live-sync #openai #devday #ai #technews #gpt #hardware #devtools #tools #chatgpt #компании #моделей"
-    },
-    {
-      "id": 3518,
-      "date": "2026-09-29T06:35:35.000Z",
-      "title": "🐧 Linux на микроконтроллере: новый ESP32 наступает на пятки Raspberry Pi",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3518,
-      "tags": [
-        "esp32",
-        "linux",
-        "iot",
-        "hardware",
-        "embedded",
-        "opensource",
-        "design"
-      ],
-      "content": "📌 TL;DR: Последняя версия чипа ESP32 получила поддержку полноценного Linux, стирая грань между микроконтроллерами и одноплатными компьютерами.\n\nЭкосистема IoT делает серьезный шаг вперед. Новейшие модификации популярного семейства чипов ESP32 теперь способны запускать ядро Linux. Это открывает принципиально новые возможности для разработчиков встраиваемых систем и любителей DIY-проектов, которым раньше приходилось использовать более прожорливые по энергии мини-ПК.\n\nТеперь проекты, требующие сетевого взаимодействия, обработки данных и полноценной ОС на крошечной плате, стали еще доступнее. Производительность новых чипов вплотную приближается к базовым моделям Raspberry Pi, но при этом сохраняет энергоэффективность и компактность микроконтроллеров.\n\n💡 Почему это важно: Разработчики получают дешевую и экономичную аппаратную платформу для запуска легковесных Linux-систем без необходимости переплачивать за полноценные одноплатники.\n\n🔗 Источник\n\n#ESP32 #Linux #IoT #Hardware #Embedded #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #esp32 #linux #iot #hardware #embedded #opensource #design #для #теперь #чипов"
-    },
-    {
-      "id": 3517,
-      "date": "2026-09-29T06:33:53.000Z",
-      "title": "🚀 Gemma 4 Developer Agent Competition",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3517,
-      "tags": [
-        "ai",
-        "gemma",
-        "google",
-        "kaggle",
-        "devtools",
-        "opensource",
-        "machinelearning",
-        "backend",
-        "learning",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Google и Kaggle запустили конкурс с призовым фондом более $110 000 на создание автономных офлайн-агентов для кодинга на базе Gemma 4.\n\nБольшинство современных инструментов для разработки полагаются на тяжеловесные облачные API-модели. Новое соревнование бросает вызов разработчикам сократить разрыв между облачными гигантами и локальными решениями, создав агентов, способных эффективно работать в автономном режиме на потребительском «железе».\n\nУчастие открыто для всех инженеров, готовых поэкспериментировать с локальными моделями и доказать, что эффективная автоматизация разработки возможна без постоянного подключения к облаку. Организаторы подготовили стартовый набор инструментов для быстрого старта.\n\n* 🔹 Призовой фонд: более $110 000\n* 🔹 Дедлайн подачи заявок: 2 ноября 2026 года\n* 🔹 Платформа: Kaggle\n💡 Почему это важно: Смещение фокуса на локальные автономные агенты может кардинально изменить подход к приватности и доступности AI-инструментов в разработке, снизив зависимость от дорогих облачных API.\n\n🔗 Источник\n\n#AI #Gemma #Google #Kaggle #DevTools #OpenSource #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #ai #gemma #google #kaggle #devtools #opensource #machinelearning #backend #learning #tools #для #более #инструментов"
-    },
-    {
-      "id": 3516,
-      "date": "2026-09-28T16:46:03.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-28T16-46-03-2...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3516,
-      "tags": [
-        "behringer",
-        "synthesizers",
-        "musictech",
-        "hardware",
-        "electronicmusic",
-        "bcr32"
-      ],
-      "content": "🎛️ Представлен Behringer BCR32\n\n📌 TL;DR: Легендарный контроллер возвращается в новом мощном формате секвенсора.\n\nКомпания Behringer анонсировала BCR32 — продвинутое устройство, объединяющее функции классического контроллера и мощного аппаратного секвенсора. Новинка призвана стать центром управления электронной студией и живыми выступлениями, предлагая расширенные возможности маршрутизации и кастомизации для музыкантов и саунд-продюсеров.\n\nУстройство расширяет философию оригинальных контроллеров серии BCF/BCR, добавляя современный функционал для работы с аппаратными синтезаторами и DAW без необходимости постоянного использования компьютера.\n\n💡 Почему это важно: BCR32 предлагает гибкое аппаратное управление для гибридных студий, снижая зависимость от мыши и клавиатуры при создании музыки.\n\n🔗 Источник\n\n#Behringer #Synthesizers #MusicTech #Hardware #ElectronicMusic\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-28T16-46-03-224Z-61241c8d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-28T16-46-03-224Z-61241c8d.jpg\n\n## Tags\n\n#telegram-import #live-sync #behringer #synthesizers #musictech #hardware #electronicmusic #bcr32 #для #секвенсора"
-    },
-    {
-      "id": 3515,
-      "date": "2026-09-28T00:22:09.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-28T00-22-10-1...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3515,
-      "tags": [
-        "ai"
-      ],
-      "content": "📰 Не «какая у меня профессия?», а «как я думаю?»\n\nВ современном мире мы привыкли выбирать профессию, стек технологий или конкретную специализацию на годы вперед. Но что, если этот подход устарел? Недавно проведенный эксперимент над собственным стилем мышления показал, что истинная ценность кроется не в наборе накопленных знаний, а в фундаментальных когнитивных паттернах.\n\n👉 Читать полностью в Instant View ⚡️\n\n#мышление #AI #саморазвитие #программирование #инженерия\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-28T00-22-10-166Z-e18b1eec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-28T00-22-10-166Z-e18b1eec.jpg\n\n## Tags\n\n#telegram-import #live-sync #мышление #ai #саморазвитие #программирование #инженерия #что"
     },
     {
       "id": 3456,

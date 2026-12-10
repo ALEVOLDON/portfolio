@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": 3833,
+      "date": "2026-12-09T13:37:47.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3833,
+      "tags": [
+        "ai",
+        "devtools",
+        "design",
+        "tools",
+        "google",
+        "loop",
+        "stitch"
+      ],
+      "content": "⚡ Stitch Loop — AI-агент Google для фикса прода\n\nGoogle открыла запись в бету Stitch Loop. Агент 24/7 следит за продом, находит баги и сам открывает пул-реквесты с фиксами.\n\n• 🔹 Ловит уязвимости (Gemini 4 Carbon и CodeMender), правит accessibility и тормоза (в демо — p95 с 4.2 до 1.1 с).\n• 🔹 Кастомные циклы: превращает тикеты Intercom в код и тесты.\n• 🔹 WebUI, Slack, CLI и 200+ интеграций: GitHub, Sentry, PostHog, Cursor, Claude Code.\n\nПосле мержа перепроверяет метрики, чтобы отсеивать бесполезные правки.\n\n🔗 Источник\n#AI #DevTools\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-877Z-07bc1bbf.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-877Z-07bc1bbf.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #design #tools #google #loop #stitch",
+      "title_en": "⚡ Stitch Loop — Google's AI agent for product fixes",
+      "content_en": "⚡ Stitch Loop — Google's AI agent for fixing production issues\n\nGoogle has opened registration for the Stitch Loop beta. The agent monitors the production environment 24/7, identifies bugs and automatically opens pull requests with fixes.\n\n• 🔹 Detects vulnerabilities (Gemini 4 Carbon and CodeMender), improves accessibility and reduces lag (in the demo, p95 goes from 4.2 to 1.1 s).\n• 🔹 Custom cycles: turns Intercom tickets into code and tests.\n• 🔹 WebUI, Slack, CLI and 200+ integrations: GitHub, Sentry, PostHog, Cursor, Claude Code.\n\nAfter merging, it rechecks the metrics to filter out useless edits.\n\n🔗 Source\n#AI #DevTools\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-877Z-07bc1bbf.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-877Z-07bc1bbf.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #devtools #design #tools #google #loop #stitch"
+    },
+    {
+      "id": 3832,
+      "date": "2026-12-09T13:37:29.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-43-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3832,
+      "tags": [
+        "ai",
+        "claude",
+        "tess",
+        "tno-2"
+      ],
+      "content": "📰 С помощью Claude нашли кандидата в карликовые планеты (700 км)\n\nАспирант Нолан Коблишке, изучающий галактики, нашёл через Claude в открытых данных телескопов новый объект за Нептуном — TESS TNO-2. Крупных тел там известно всего несколько десятков.\n\nНа кадрах от 3 декабря 2014 года видно смещение в пределах 5 угловых секунд. Диаметр TESS TNO-2 около 700 км — больше Гигеи (434 км), но меньше Плутона (2377 км). Показательный пример, как LLM вытаскивают открытия из старых архивов.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-43-967Z-3e1f2f0e.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-43-967Z-3e1f2f0e.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #claude #tess #tno-2",
+      "title_en": "📰 With the help of Claude, a candidate for dwarf planets (700 km) was found",
+      "content_en": "📰 With Claude's help, a candidate for dwarf planet status (700 km) has been found\n\nPhD student Nolan Kobliscke, who studies galaxies, used Claude to find a new object beyond Neptune — TESS TNO-2 — in the open data from telescopes. Only a few dozen large bodies are known to exist there.\n\nThe images from 3 December 2014 show a displacement within 5 arcseconds. TESS TNO-2 has a diameter of about 700 km — larger than Hygiea (434 km) but smaller than Pluto (2,377 km). This is a telling example of how LLMs unearth discoveries from old archives.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-43-967Z-3e1f2f0e.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-43-967Z-3e1f2f0e.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #claude #tess #tno-2"
+    },
+    {
+      "id": 3831,
+      "date": "2026-12-09T13:37:24.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-23-7...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3831,
+      "tags": [
+        "ai",
+        "chatgpt",
+        "dotmail"
+      ],
+      "content": "⚡ Dotmail: свой email для dot в ChatGPT\n\nВ ChatGPT запустили dotmail — теперь у вашего dot есть своя почта. Ему можно отправить задачу, переслать письмо или поставить его в копию треда, чтобы он выполнил работу и ответил со своего ящика.\n\n• 🔹 Настройка через профиль dot в вебе или десктопе, либо по запросу\n• 🔹 Уже доступно пользователям Pro и Business\n• 🔹 Превью открыто для Enterprise, позже появится на Plus\n\nУдобно, чтобы встроить агента в рабочие цепочки без копипаста писем в чат.\n\n🔗 Источник\n#AI #ChatGPT\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-23-760Z-6f90cfdd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-23-760Z-6f90cfdd.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #chatgpt #dotmail",
+      "title_en": "⚡ Dotmail: Your own email for dot in ChatGPT",
+      "content_en": "⚡ Dotmail: your own email for dot in ChatGPT\n\nChatGPT has launched dotmail — now your dot has its own email address. You can send it a task, forward an email or CC it in a thread so that it can do the work and reply from its own inbox.\n\n• 🔹 Configuration via the dot profile on the web or desktop, or on request\n• 🔹 Already available to Pro and Business users\n• 🔹 The preview is available for Enterprise and will later be available for Plus\n\nIt's convenient to integrate the agent into workflows without having to copy and paste emails into the chat.\n\n🔗 Source\n#AI #ChatGPT\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-23-760Z-6f90cfdd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-23-760Z-6f90cfdd.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #chatgpt #dotmail"
+    },
+    {
+      "id": 3830,
+      "date": "2026-12-09T13:30:24.000Z",
+      "title": "📰 Reason 14 Dub Techno Controller v1.1.0: живой MIDI-секвенсор, GSAP-анимации и...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3830,
+      "tags": [
+        "dubtechno",
+        "reason14",
+        "midi",
+        "opensource",
+        "gsap",
+        "nanobanana",
+        "reason",
+        "techno"
+      ],
+      "content": "Вышел релиз v1.1.0 открытого 8-канального живого MIDI-секвенсора и веб-пульта Reason 14 Dub Techno Controller, созданного специально для Reason 14 Free. Проект получил масштабное обновление презентационной площадки: сайт полностью пересобран с новым студийным артом, сложной хореографией анимаций и полноценной адаптацией под мобильные устройства.\n\n👉 Читать полностью в Instant View ⚡️\n\n#dubtechno #reason14 #midi #opensource #gsap #nanobanana\n\n📢 @dump_dump\n\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-30-53-820Z-d4dbd329.mp4)\n\n## Tags\n\n#telegram-import #live-sync #dubtechno #reason14 #midi #opensource #gsap #nanobanana #reason #techno",
+      "title_en": "📰 Reason 14 Dub Techno Controller v1.1.0: Live MIDI Sequencer, GSAP Animations, and...",
+      "content_en": "Version 1.1.0 of the open-source 8-channel live MIDI sequencer and web-based Reason 14 Dub Techno Controller, specially designed for Reason 14 Free, has been released. The project has undergone a major update to its presentation platform: the website has been completely rebuilt with new studio art, intricate animation choreography, and full optimisation for mobile devices.\n\n👉 Read the full article in Instant View ⚡️\n\n#dubtechno #reason14 #midi #opensource #gsap #nanobanana\n\n📢 @dump_dump\n## Media\n\n- [video](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-30-53-820Z-d4dbd329.mp4)\n\n## Tags\n\n#telegram-import #live-sync #dubtechno #reason14 #midi #opensource #gsap #nanobanana #reason #techno"
+    },
+    {
       "id": 3829,
       "date": "2026-12-08T20:57:28.000Z",
       "title": "📰 Живой 8-канальный Dub Techno контроллер для Reason 14 Free: веб-пульт и управ...",
@@ -5656,79 +5730,6 @@
         "argon"
       ],
       "content": "📌 TL;DR: Google представила Gemini 4 Argon — новую передовую frontier-модель, созданную для сложных рабочих процессов в сфере программирования, корпоративных знаний и кибербезопасности.\n\nGoogle DeepMind продолжает расширять границу возможностей искусственного интеллекта. Новая модель Gemini 4 Argon спроектирована специально для решения ресурсоемких и комплексных задач, с которыми сталкиваются современные разработчики и корпоративные системы.\n\nНа первом этапе модель доступна ограниченному кругу доверенных тестировщиков в рамках специальной программы Fairwind Program. Широкий релиз ожидается позже по мере завершения проверок на безопасность и стабильность.\n\n* 🔹 Фокус на разработку: улучшенная генерация и анализ кода\n* 🔹 Интеграция в корпоративные процессы: эффективная обработка больших объемов внутренних знаний\n* 🔹 Кибербезопасность: расширенные возможности для защиты инфраструктуры и анализа угроз\n💡 Почему это важно: Появление новых frontier-моделей задает стандарт для всей индустрии, смещая фокус с простых текстовых задач на глубокую автоматизацию сложной инженерной и аналитической работы.\n\n🔗 Источник\n\n#Google #Gemini #AI #MachineLearning #CyberSecurity #DevTools\n\n## Tags\n\n#telegram-import #live-sync #google #gemini #ai #machinelearning #cybersecurity #devtools #learning #security #tools #для #argon #задач"
-    },
-    {
-      "id": 3529,
-      "date": "2026-09-30T20:23:50.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-30T20-23-49-1...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3529,
-      "tags": [
-        "ai",
-        "multiagent",
-        "development",
-        "python",
-        "llm",
-        "devtools",
-        "tools"
-      ],
-      "content": "📰 Ловушка мультиагентности: почему 5 AI-агентов хуже одного разработчика\n\nВ 2024–2026 годах индустрия массово наступила на грабли автономных мультиагентных систем. Идея собрать «компанию из 5 AI: Архитектор, Дизайнер, Кодер, Тестировщик и Рецензент» шикарно выглядит на слайдах, но на практике в ней заложен фундаментальный дефект: умножение бюрократии и потеря заземления.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #MultiAgent #Development #Python #LLM #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-30T20-23-49-103Z-7799e34b.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-30T20-23-49-103Z-7799e34b.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #multiagent #development #python #llm #devtools #tools"
-    },
-    {
-      "id": 3528,
-      "date": "2026-09-30T19:12:37.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-30T19-12-36-2...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3528,
-      "tags": [
-        "ai",
-        "devlog",
-        "llm",
-        "automation",
-        "python",
-        "softwarearchitecture"
-      ],
-      "content": "📰 DevLog: Как мы 2 дня заставляли AI-агентов писать код без багов\n\nКажется, что в 2026 году запустить команду автономных агентов (Архитектор, Кодер, Тестер, Ревьюер, Sentry) — дело техники. Дал промпт, поставил лимит в $1, нажал Start и пошёл пить кофе.\n\nНа практике мы сегодня провели полноценный рабочий день (и второй день суммарно), раскапывая самые нетривиальные грабли мультиагентных систем на реальном проекте (`auto_code_reviewer` — сервис авторевью кода). Ниже — честный разбор скрытых архитектурных ловушек и того, как мы в итоге перестроили ядро студии.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #DevLog #LLM #Automation #Python #SoftwareArchitecture\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-30T19-12-36-284Z-2354dc01.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-30T19-12-36-284Z-2354dc01.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #devlog #llm #automation #python #softwarearchitecture #день #как"
-    },
-    {
-      "id": 3527,
-      "date": "2026-09-30T09:34:11.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/09/2026-09-30T09-34-10-8...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3527,
-      "tags": [
-        "ai",
-        "llm",
-        "hardware",
-        "deepseek",
-        "tech",
-        "machinelearning",
-        "backend",
-        "learning"
-      ],
-      "content": "📰 Как получить скорость генерации 50–80 токенов/сек дома на своём ПК\n\nВ эпоху развития локального ИИ многие разработчики и энтузиасты задаются вопросом: как заставить языковые модели работать быстро прямо на домашнем ПК? В этой статье мы разберем главные технические ограничения локального железа, узнаем, почему скорость генерации зависит вовсе не от гигагерц процессора, и посчитаем, что выгоднее — покупать мощную видеокарту или использовать облачные API.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #LLM #Hardware #DeepSeek #Tech #MachineLearning\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/09/2026-09-30T09-34-10-861Z-a0d01b49.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/09/2026-09-30T09-34-10-861Z-a0d01b49.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #llm #hardware #deepseek #tech #machinelearning #backend #learning #генерации #как #локального"
-    },
-    {
-      "id": 3526,
-      "date": "2026-09-30T06:53:57.000Z",
-      "title": "🚀 ИИ-ассистент для животноводства от Higgsfield AI",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3526,
-      "tags": [
-        "ai",
-        "agtech",
-        "gpt6",
-        "machinelearning",
-        "automation",
-        "opensource",
-        "learning",
-        "gpt-6"
-      ],
-      "content": "📌 TL;DR: Экспериментальный ИИ-прототип на базе GPT-6.1 Sol превращает обычные видео с дронов в систему мониторинга стада в реальном времени.\n\nКоманда Higgsfield AI представила любопытный пример применения мультимодальных моделей для автоматизации сельского хозяйства. Разработанный прототип способен анализировать съемку с беспилотников, вести подсчет животных и отслеживать их перемещения без участия человека.\n\nСистема не просто считает поголовье, но и умеет мгновенно фиксировать внештатные ситуации. Если какая-то особь покидает границы безопасной зоны или отстает от стада, фермер получает автоматическое уведомление.\n\n* 🔹 Анализ видеопотока с дронов в реальном времени\n* 🔹 Автоматический подсчет и трекинг голов скота\n* 🔹 Система умных алертов при уходе животных из зоны контроля\n* 🔹 Интеграция с языковой моделью GPT-6.1 Sol для логики принятия решений\n💡 Почему это важно: Проект показывает, как передовые LLM и агентичие системы находят применение в традиционных отраслях, снижая операционные расходы и минимизируя человеческий фактор.\n\n🔗 Источник\n\n#AI #AgTech #GPT6 #MachineLearning #Automation #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #ai #agtech #gpt6 #machinelearning #automation #opensource #learning #для #gpt-6 #времени"
     },
     {
       "id": 3456,

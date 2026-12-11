@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": 3836,
+      "date": "2026-12-10T20:18:57.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-1...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3836,
+      "tags": [
+        "ai",
+        "tools",
+        "high"
+      ],
+      "content": "⚡ Поиск работы в ChatGPT и Claude от Firecrawl\n\nFirecrawl сделали плагин для поиска вакансий прямо из чата с LLM. Загружаете резюме в pdf (до 10 Мб), а инструмент оценивает совпадения и ищет контакты.\n\n• 🔹 7,5+ млн вакансий с оценкой шансов (Medium, High, Very high).\n• 🔹 Фильтр по локации, навыкам и вилкам зарплат.\n• 🔹 Поиск нанимающих менеджеров среди 250+ млн профилей.\n\nПолезно, чтобы не тонуть в агрегаторах, а сразу собрать список подходящих компаний и выйти на тимлидов.\n\n🔗 Источник\n#AI #Tools\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-191Z-ca4a9aa4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-191Z-ca4a9aa4.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #tools #high",
+      "title_en": "⚡ Job search in ChatGPT and Claude by Firecrawl",
+      "content_en": "⚡ Job search in ChatGPT and Claude by Firecrawl\n\nFirecrawl has created a plugin for searching for job vacancies directly from a chat with an LLM. You upload your CV in PDF format (up to 10 MB), and the tool assesses matches and searches for contacts.\n\n• 🔹 7.5+ million job vacancies with an assessment of chances (Medium, High, Very High).\n• 🔹 Filter by location, skills and salary ranges.\n• 🔹 Search for hiring managers among 250+ million profiles.\n\nIt's useful to avoid getting bogged down in aggregators and instead immediately compile a list of suitable companies and reach out to team leaders.\n\n🔗 Source\n#AI #Tools\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-191Z-ca4a9aa4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-191Z-ca4a9aa4.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #tools #high"
+    },
+    {
+      "id": 3835,
+      "date": "2026-12-10T12:12:21.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-12-20-5...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3835,
+      "tags": [
+        "opensource",
+        "frontend",
+        "tools"
+      ],
+      "content": "⚡ Strudel — лайвкодинг музыки прямо в браузере\n\nОткрытый порт языка алгоритмических паттернов TidalCycles на JavaScript. Раньше для звука из кода приходилось ставить Haskell, SuperCollider и плагин SuperDirt, а теперь всё работает прямо во вкладке.\n\n• 🔹 Встроенный REPL с сэмплами, синтезаторами и аудиоэффектами.\n• 🔹 Поддержка MIDI, OSC, CSound и визуалов через Hydra.\n• 🔹 Компактный Mini-Notation и интерактивный старт без знания JavaScript.\n\nУдобный способ пощупать алгорейв без настройки локального окружения.\n\n🔗 Источник\n#OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-12-20-506Z-3f6736b3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-12-20-506Z-3f6736b3.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #frontend #tools",
+      "title_en": "⚡ Strudel — live coding of music right in the browser",
+      "content_en": "⚡ Strudel — live coding of music directly in the browser\n\nAn open-source port of the TidalCycles algorithmic pattern language to JavaScript. Previously, to generate sound from code, you had to install Haskell, SuperCollider, and the SuperDirt plugin, but now everything works directly in a browser tab.\n\n• 🔹 Built-in REPL with samples, synthesisers, and audio effects.\n• 🔹 Support for MIDI, OSC, CSound and visuals via Hydra.\n• 🔹 Compact Mini-Notation and an interactive start without any knowledge of JavaScript.\n\nA convenient way to get a feel for algorave without setting up a local environment.\n\n🔗 Source\n#OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-12-20-506Z-3f6736b3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-12-20-506Z-3f6736b3.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #frontend #tools"
+    },
+    {
+      "id": 3834,
+      "date": "2026-12-10T12:11:55.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-11-55-3...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3834,
+      "tags": [
+        "robotics",
+        "opensource",
+        "design"
+      ],
+      "content": "🛠 Стек робототехники: 20 OSS-репозиториев\n\nПошаговый маршрут (365K звёзд в сумме) от мигания светодиодом на Arduino до автономного робота:\n\n• 🔹 KiCad — проектирование своей печатной платы\n• 🔹 SimpleFOC — точное управление BLDC-моторами\n• 🔹 ROS 2 и Nav2 — карта помещения и объезд препятствий\n• 🔹 MuJoCo и Rerun — симуляция физики и запись телеметрии\n• 🔹 LeRobot — обучение робота по десятку демонстраций\n\n🔗 Источник\n#Robotics #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-11-55-337Z-e571c6b8.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-11-55-337Z-e571c6b8.jpg\n\n## Tags\n\n#telegram-import #live-sync #robotics #opensource #design",
+      "title_en": "🛠 Robotics stack: 20 OSS repositories",
+      "content_en": "🛠 Robotics stack: 20 OSS repositories\n\nA step-by-step guide (365K stars in total) from making an LED blink on an Arduino to building an autonomous robot:\n\n• 🔹 KiCad — Design your own printed circuit board\n• 🔹 SimpleFOC — precise control of BLDC motors\n• 🔹 ROS 2 and Nav2 — room mapping and obstacle avoidance\n• 🔹 MuJoCo and Rerun — physics simulation and telemetry recording\n• 🔹 LeRobot — training a robot with a dozen demonstrations\n\n🔗 Source\n#Robotics #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-11-55-337Z-e571c6b8.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-10T12-11-55-337Z-e571c6b8.jpg\n\n## Tags\n\n#telegram-import #live-sync #robotics #opensource #design"
+    },
+    {
       "id": 3833,
       "date": "2026-12-09T13:37:47.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-09T13-37-53-8...",
@@ -5672,64 +5720,6 @@
       "telegram_message_id": 3532,
       "tags": [],
       "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-02T10-42-44-562Z-547610b9.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-02T10-42-44-562Z-547610b9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3533,
-      "date": "2026-10-02T10:42:43.000Z",
-      "title": "🚀 Релиз DeepSeek Harness",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3533,
-      "tags": [
-        "deepseek",
-        "ai",
-        "desktop",
-        "devtools",
-        "opensource",
-        "design",
-        "tools",
-        "harness"
-      ],
-      "content": "📌 TL;DR: DeepSeek выпустила официальные десктопные приложения и npm-пакет для удобного управления своими инструментами.\n\nКоманда DeepSeek представила DeepSeek Harness — официальный клиент для работы с экосистемой сервиса. Теперь разработчикам и пользователям не нужно ограничиваться только веб-интерфейсом или сторонними клиентами, получая нативный доступ к инструментам прямо со своего компьютера.\n\nПроект ориентирован на максимально быструю интеграцию и комфортное использование возможностей платформы на любых популярных операционных системах. Установка доступна как обычным пользователям через готовые сборки, так и разработчикам через привычные пакетные менеджеры.\n\n• 🔹 Нативные десктопные версии для macOS и Windows\n• 🔹 Пакет для пользователей Linux через npm (@deepseek-ai/dsh)\n• 🔹 Официальная поддержка и регулярные обновления от команды разработки\n\n💡 Почему это важно: Наличие официальных кроссплатформенных приложений упрощает повседневное взаимодействие с моделями и сервисами DeepSeek, делая работу с ними быстрее и стабильнее.\n\n🔗 Источник\n\n#DeepSeek #AI #Desktop #DevTools #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #deepseek #ai #desktop #devtools #opensource #design #tools #для #через #harness"
-    },
-    {
-      "id": 3531,
-      "date": "2026-10-01T07:33:45.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-01T07-33-45-3...",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3531,
-      "tags": [
-        "ai",
-        "aiagents",
-        "dots",
-        "grok",
-        "cursor",
-        "coding",
-        "artificialintelligence"
-      ],
-      "content": "Эра чат-ботов постепенно уходит в прошлое. На сцену выходят автономные цифровые сотрудники.\nOpenAI представила Dots, а xAI развивает Grok Bot — оба продукта двигаются к одной идее: ты ставишь задачу, а агент продолжает работать самостоятельно, используя браузер, компьютер, файлы и инструменты.\nНо архитектура у них заметно отличается.\n🟢 OpenAI Dots\n• Работает на GPT-6 Astra\n• Получает собственный облачный компьютер\n• Может работать над задачей часами и продолжать после закрытия чата\n• Более 4000 подключаемых приложений\n• Интеграция с ChatGPT, Slack и Teams\n• Агент возвращается к человеку, когда требуется решение или подтверждение\n⚪ Grok Bot\n• Сейчас работает на семействе Grok, включая Grok 4.7\n• Каждый Bot получает собственный persistent cloud computer\n• Есть браузер, файловая система и терминал\n• Можно создавать несколько специализированных Bots\n• Они могут работать параллельно над разными задачами\n• Интегрирован с экосистемой Cursor\n• Доступен через Cursor и SuperGrok\nИ вот здесь начинается самое интересное.\nDots больше похож на персонального автономного сотрудника.\nGrok Bot — на небольшую команду AI-сотрудников.\nДля разработки это особенно интересно:\nPlanner → Auditor → Developer → Tester → Reviewer\nКаждый агент получает свою роль и работает над своей частью проекта.\nПо сути, мы постепенно переходим от:\n«Напиши мне код»\nк\n«Вот проект. Разберись, что нужно сделать, и доведи задачу до результата».\nЯ сейчас как раз экспериментирую с похожей архитектурой в своей AI-Team Studio.\nЧто вам кажется практичнее: один мощный автономный агент или команда специализированных AI-сотрудников?\nИ главное — кто уже реально попробовал Dots или Grok Bot? Что они способны сделать без постоянного контроля?\n#AI #AIAgents #Dots #Grok #Cursor #Coding #ArtificialIntelligence\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-01T07-33-45-319Z-06a23dc2.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-01T07-33-45-319Z-06a23dc2.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #aiagents #dots #grok #cursor #coding #artificialintelligence #агент #или #над"
-    },
-    {
-      "id": 3530,
-      "date": "2026-09-30T21:51:35.000Z",
-      "title": "🚀 Google DeepMind анонсировала Gemini 4 Argon",
-      "channel": "Telegram Channel",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3530,
-      "tags": [
-        "google",
-        "gemini",
-        "ai",
-        "machinelearning",
-        "cybersecurity",
-        "devtools",
-        "learning",
-        "security",
-        "tools",
-        "argon"
-      ],
-      "content": "📌 TL;DR: Google представила Gemini 4 Argon — новую передовую frontier-модель, созданную для сложных рабочих процессов в сфере программирования, корпоративных знаний и кибербезопасности.\n\nGoogle DeepMind продолжает расширять границу возможностей искусственного интеллекта. Новая модель Gemini 4 Argon спроектирована специально для решения ресурсоемких и комплексных задач, с которыми сталкиваются современные разработчики и корпоративные системы.\n\nНа первом этапе модель доступна ограниченному кругу доверенных тестировщиков в рамках специальной программы Fairwind Program. Широкий релиз ожидается позже по мере завершения проверок на безопасность и стабильность.\n\n* 🔹 Фокус на разработку: улучшенная генерация и анализ кода\n* 🔹 Интеграция в корпоративные процессы: эффективная обработка больших объемов внутренних знаний\n* 🔹 Кибербезопасность: расширенные возможности для защиты инфраструктуры и анализа угроз\n💡 Почему это важно: Появление новых frontier-моделей задает стандарт для всей индустрии, смещая фокус с простых текстовых задач на глубокую автоматизацию сложной инженерной и аналитической работы.\n\n🔗 Источник\n\n#Google #Gemini #AI #MachineLearning #CyberSecurity #DevTools\n\n## Tags\n\n#telegram-import #live-sync #google #gemini #ai #machinelearning #cybersecurity #devtools #learning #security #tools #для #argon #задач"
     },
     {
       "id": 3456,

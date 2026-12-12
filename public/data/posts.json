@@ -1,6 +1,84 @@
 {
   "posts": [
     {
+      "id": 3841,
+      "date": "2026-12-12T00:35:38.000Z",
+      "title": "...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3841,
+      "tags": [],
+      "content": "📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "...",
+      "content_en": "📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
+      "id": 3840,
+      "date": "2026-12-12T00:34:44.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-12T00-34-44-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3840,
+      "tags": [
+        "hardware",
+        "opensource",
+        "fm-1",
+        "m-vave"
+      ],
+      "content": "⚡ Хаб прошивок и утилит для M-VAVE FM-1\n\nРепозиторий aroum/fm1-custom-fw набрал 459 звёзд и 41 форк на GitHub. Это открытый центр ресурсов для тех, кто хочет дорабатывать железо M-VAVE FM-1 и не ограничиваться стоковой прошивкой.\n\n• 🔹 Каталог сторонних и кастомных прошивок\n• 🔹 Документация для изучения платформы\n• 🔹 Инструменты для протокола MIDI SysEx\n• 🔹 Утилита firmware flasher для перепрошивки\n\nОтличная стартовая точка для разработчиков и энтузиастов железа, чтобы не собирать тулзы по разным веткам форумов.\n\n🔗 Источник\n#Hardware #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-12T00-34-44-914Z-f7a2123a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-12T00-34-44-914Z-f7a2123a.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #opensource #fm-1 #m-vave",
+      "title_en": "⚡ Firmware and Utility Hub for M-VAVE FM-1",
+      "content_en": "⚡ Firmware and Utilities Hub for M-VAVE FM-1\n\nThe aroum/fm1-custom-fw repository has garnered 459 stars and 41 forks on GitHub. This is an open resource hub for those who want to customise the M-VAVE FM-1 hardware and not be limited to the stock firmware.\n\n• 🔹 Catalogue of third-party and custom firmware\n• 🔹 Documentation for learning about the platform\n• 🔹 Tools for the MIDI SysEx protocol\n• 🔹 Firmware flasher utility for reflashing\n\nAn excellent starting point for developers and hardware enthusiasts, so they don't have to gather tools from various forum threads.\n\n🔗 Source\n#Hardware #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-12T00-34-44-914Z-f7a2123a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-12T00-34-44-914Z-f7a2123a.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #opensource #fm-1 #m-vave"
+    },
+    {
+      "id": 3839,
+      "date": "2026-12-11T16:10:02.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-11T16-21-22-0...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3839,
+      "tags": [
+        "threejs",
+        "webaudio",
+        "creativecoding",
+        "maxmsp",
+        "glsl",
+        "audiovisual",
+        "backend",
+        "audio",
+        "three"
+      ],
+      "content": "📰 AV // LAB: интерактивное аудио-визуальное портфолио на Three.js и Web Audio\n\nОбычные портфолио с аудио-визуальными проектами чаще всего выглядят как лента предзаписанных видеороликов. В проекте AV // LAB этот подход переосмыслен: вместо статичных рендеров автор перенёс свои патчи из среды Cycling '74 Max 9, Jitter и RNBO непосредственно в браузер с помощью Three.js и Web Audio API.\n\n👉 Читать полностью в Instant View ⚡️\n\n#ThreeJS #WebAudio #CreativeCoding #MaxMSP #GLSL #AudioVisual\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-11T16-21-22-022Z-44ceb3dd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-11T16-21-22-022Z-44ceb3dd.jpg\n\n## Tags\n\n#telegram-import #live-sync #threejs #webaudio #creativecoding #maxmsp #glsl #audiovisual #backend #audio #three",
+      "title_en": "📰 AV // LAB: an interactive audio-visual portfolio built with Three.js and Web Audio",
+      "content_en": "📰 AV // LAB: An interactive audio-visual portfolio built with Three.js and Web Audio\n\nTypical portfolios featuring audio-visual projects usually resemble a feed of pre-recorded videos. In the AV // LAB project, this approach has been reimagined: instead of static renders, the creator has transferred his patches from the Cycling '74 Max 9, Jitter, and RNBO environments directly into the browser using Three.js and the Web Audio API.\n\n👉 Read in full in Instant View ⚡️\n\n#ThreeJS #WebAudio #CreativeCoding #MaxMSP #GLSL #AudioVisual\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-11T16-21-22-022Z-44ceb3dd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-11T16-21-22-022Z-44ceb3dd.jpg\n\n## Tags\n\n#telegram-import #live-sync #threejs #webaudio #creativecoding #maxmsp #glsl #audiovisual #backend #audio #three"
+    },
+    {
+      "id": 3838,
+      "date": "2026-12-11T15:33:42.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-11T15-33-41-4...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3838,
+      "tags": [],
+      "content": "📰 Статья\n\nЭто не должно отображаться\n\n👉 Читать полностью в Instant View ⚡️\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-11T15-33-41-490Z-e9274e78.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-11T15-33-41-490Z-e9274e78.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "Item",
+      "content_en": "📰 Article\n\nThis should not be displayed\n\n👉 Read in full in Instant View ⚡️\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-11T15-33-41-490Z-e9274e78.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-11T15-33-41-490Z-e9274e78.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
+      "id": 3837,
+      "date": "2026-12-11T11:21:49.000Z",
+      "title": "⚡ Behringer MINI POPS 7: звук Oxygène с секвенсором",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3837,
+      "tags": [
+        "hardware",
+        "musictech"
+      ],
+      "content": "Behringer скопировала японскую драм-машину 1966 года, звучащую у Жан-Мишеля Жарра, OMD и Aphex Twin. Оригинальный аналог дополнили современным управлением.\n\n• 🔹 13 аналоговых голосов и тумблер Drum Variant для двух снейров.\n• 🔹 16-шаговый секвенсор на 32 паттерна и Track Mode.\n• 🔹 Аналоговый дисторшн и раздельные выходы Voice Out.\n• 🔹 Sync In, вход под педаль, MIDI DIN и USB-C.\n\nОтличная находка для ретро-грува в DAW без охоты за раритетом.\n\n🔗 Источник\n#Hardware #MusicTech\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #hardware #musictech",
+      "title_en": "⚡ Behringer MINI POPS 7: Oxygène sound with a sequencer",
+      "content_en": "Behringer has replicated a 1966 Japanese drum machine, the sound of which can be heard in the music of Jean-Michel Jarre, OMD, and Aphex Twin. The original analogue has been enhanced with modern controls.\n\n• 🔹 13 analogue voices and a Drum Variant toggle switch for two snare drums.\n• 🔹 16-step sequencer with 32 patterns and Track Mode.\n• 🔹 Analogue distortion and separate Voice Out outputs.\n• 🔹 Sync In, pedal input, MIDI DIN, and USB-C.\n\nA great find for retro groove in a DAW without having to hunt for a rarity.\n\n🔗 Source\n#Hardware #MusicTech\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #hardware #musictech"
+    },
+    {
       "id": 3836,
       "date": "2026-12-10T20:18:57.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-10T20-18-58-1...",
@@ -5632,94 +5710,6 @@
         "slack"
       ],
       "content": "📌 TL;DR: OpenDots — это хостируемая платформа для запуска постоянных AI-ассистентов, способных работать с вашим компьютером, корпоративным софтом и голосовой связью.\n\nПроект от команды CopilotKit предлагает развернуть собственных AI-коллег, которые не просто отвечают на вопросы в чате, а выполняют реальные задачи. Система совместима с любыми современными фреймворками для агентов и готова к внедрению в корпоративную инфраструктуру.\n\nАссистенты получают полный доступ к базовым инструментам операционной системы: могут управлять браузером, терминалом и файлами. Благодаря интеграции с популярными мессенджерами вроде Slack и Microsoft Teams, AI-сотрудники органично встраиваются в привычные рабочие процессы команд.\n\n* 🔹 Полный контроль над окружением: браузер, терминал и файловая система\n* 🔹 Интеграция с корпоративными коммуникациями (Slack, Teams и др.)\n* 🔹 Выделенные пространства (Spaces) и страницы для организации проектов\n* 🔹 Встроенная поддержка голосовых вызовов\n* 🔹 Кроссплатформенный доступ через веб и мобильные устройства\n💡 Почему это важно: Инструмент стирает грань между обычным чат-ботом и полноценным цифровым коллегой, которого можно полностью настроить под задачи бизнеса на собственном сервере.\n\n🔗 Источник\n\n#AI #OpenSource #Automation #Agents #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #automation #agents #devtools #tools #для #ai-сотрудники #slack"
-    },
-    {
-      "id": 3537,
-      "date": "2026-10-03T16:47:41.000Z",
-      "title": "🚀 Antigravity CLI теперь на Android",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3537,
-      "tags": [
-        "ai",
-        "android",
-        "termux",
-        "devtools",
-        "opensource",
-        "cli",
-        "design",
-        "mobile",
-        "tools",
-        "antigravity"
-      ],
-      "content": "📌 TL;DR: Популярный агентский инструмент Antigravity CLI получил поддержку Android через Termux, позволив запускать полноценных AI-агентов прямо со смартфона.\n\nРазработчики выпустили обновление версии 1.2.15, которое открывает возможность работы с терминальным агентом Antigravity прямо на мобильных устройствах под управлением Android. Это позволяет управлять разработкой, искать баги и запускать автономные задачи в любом месте, где есть доступ к телефону и терминалу.\n\nДля установки инструмента в среде Termux достаточно использовать стандартную команду загрузки:\ncurl -fsSL https://antigravity.google/cli/install.sh | bash\nПосле этого можно сразу приступать к работе, вызвав команду agy.\n\n• 🔹 Полноценный агент разработки в вашем кармане\n• 🔹 Работа через привычную среду Termux\n• 🔹 Написание и отладка кода в мобильных условиях\n\n💡 Почему это важно: Размытие границ между десктопной и мобильной разработкой ускоряет процессы: теперь мониторить и запускать агентов для решения задач можно буквально на ходу.\n\n🔗 Источник\n\n#AI #Android #Termux #DevTools #OpenSource #CLI\n\n## Links\n\n- https://antigravity.google/cli/install.sh\n\n## Tags\n\n#telegram-import #live-sync #ai #android #termux #devtools #opensource #cli #design #mobile #tools #antigravity #запускать #для #команду"
-    },
-    {
-      "id": 3536,
-      "date": "2026-10-02T21:05:56.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-02T21-05-55-1...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3536,
-      "tags": [
-        "freecad",
-        "ai",
-        "3dmodeling",
-        "opensource",
-        "devtools",
-        "engineering",
-        "3d",
-        "tools"
-      ],
-      "content": "📰 Итоги дня: От параметрического 3D-моделирования к AI-инженерии в FreeCAD\n\nСегодня мы проделали огромный путь: от точного параметрического моделирования реальной мебели по ГОСТу до развёртывания передовой AI-инфраструктуры прямо внутри профессиональной CAD-системы. В этой статье мы подробно разберем ключевые этапы нашей работы, технические инсайты и практику интеграции искусственного интеллекта в инженерные задачи.\n\n👉 Читать полностью в Instant View ⚡️\n\n#FreeCAD #AI #3DModeling #OpenSource #DevTools #Engineering\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-02T21-05-55-151Z-bd63fde6.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-02T21-05-55-151Z-bd63fde6.jpg\n\n## Tags\n\n#telegram-import #live-sync #freecad #ai #3dmodeling #opensource #devtools #engineering #3d #tools #параметрического"
-    },
-    {
-      "id": 3535,
-      "date": "2026-10-02T10:48:41.000Z",
-      "title": "🚀 Google анонсировал официальный CLI для Stitch",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3535,
-      "tags": [
-        "google",
-        "cli",
-        "devtools",
-        "opensource",
-        "ai",
-        "webdev",
-        "design",
-        "tools",
-        "stitch"
-      ],
-      "content": "📌 TL;DR: Разработчики выпустили утилиту командной строки @google/stitch для интеграции локальных агентов, генерации UI и работы с дев-сервером прямо из терминала.\n\nЭкосистема вокруг Stitch продолжает расширяться. После релиза MCP и SDK команда представила полноценный CLI, который объединяет привычные инструменты разработки с облачными и локальными возможностями платформы.\n\nНовый инструмент позволяет разработчикам автоматизировать привычные процессы, не покидая интерфейс командной строки, или делегировать задачи любимым агентам.\n\n• 🔹 Подключение к локальным кодинг-агентам\n• 🔹 Генерация экранов и дизайн-систем на лету\n• 🔹 Отправка снепшотов локального сервера разработки в Stitch\n\n💡 Почему это важно: Инструмент ускоряет прототипирование и избавляет от необходимости переключаться между интерфейсами, органично встраиваясь в привычный процесс разработки.\n\n🔗 Источник\n\n#Google #CLI #DevTools #OpenSource #AI #WebDev\n\n## Tags\n\n#telegram-import #live-sync #google #cli #devtools #opensource #ai #webdev #design #tools #stitch #разработки #для"
-    },
-    {
-      "id": 3534,
-      "date": "2026-10-02T10:46:14.000Z",
-      "title": "🕷 Web crawlers для JS и CSS",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3534,
-      "tags": [
-        "webscraping",
-        "javascript",
-        "css",
-        "opensource",
-        "automation",
-        "frontend",
-        "backend"
-      ],
-      "content": "📌 TL;DR: Эффективный инструмент для веб-краулинга на базе современных технологий JavaScript и CSS.\n\nСовременные веб-приложения становятся все сложнее, а извлечение данных из них требует продвинутых подходов. Новый инструмент упрощает сбор информации с динамических сайтов, обеспечивая высокую скорость работы и точность парсинга.\n\nРешение создано для разработчиков, аналитиков и специалистов по работе с данными, которым необходим надежный сбор контента в условиях постоянного усложнения веб-интерфейсов.\n\n• 🔹 Поддержка современных стандартов JavaScript и CSS\n• 🔹 Высокая производительность при обходе страниц\n• 🔹 Гибкая настройка параметров извлечения данных\n\n💡 Почему это важно: Автоматизация сбора данных позволяет значительно сэкономить время на подготовку датасетов и мониторинг изменений в сети.\n\n🔗 Источник\n\n#WebScraping #JavaScript #CSS #OpenSource #Automation\n\n## Tags\n\n#telegram-import #live-sync #webscraping #javascript #css #opensource #automation #frontend #backend #данных #для #инструмент"
-    },
-    {
-      "id": 3532,
-      "date": "2026-10-02T10:42:43.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-02T10-42-44-5...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3532,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-02T10-42-44-562Z-547610b9.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-02T10-42-44-562Z-547610b9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
     },
     {
       "id": 3456,

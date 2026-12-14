@@ -2,6 +2,11 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { marked } from 'marked';
 import DOMPurify from 'dompurify';
 import AudioService from '../../services/AudioService';
+import {
+  applyCachedTranslations,
+  postNeedsEnglishTranslation,
+  translatePostToEnglish
+} from '../../services/translate';
 import { translations } from '../../data/translations';
 import { 
   Search, 
@@ -384,7 +389,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
       .then(res => res.json())
       .then(data => {
         if (data && data.posts) {
-          setPosts(data.posts);
+          setPosts(applyCachedTranslations(data.posts));
         }
         setLoadingData(false);
       })
@@ -425,6 +430,53 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
     // Sort by date and slice to limit
     return result.slice(0, limit);
   }, [posts, searchQuery, limit, selectedTag]);
+
+  // Runtime fallback: translate any visible posts missing English fields
+  const translatingPostIdsRef = useRef(new Set());
+  useEffect(() => {
+    if (language !== 'en') return undefined;
+
+    const candidates = [];
+    if (selectedPost && postNeedsEnglishTranslation(selectedPost)) {
+      candidates.push(selectedPost);
+    }
+    for (const post of filteredPosts) {
+      if (postNeedsEnglishTranslation(post) && !candidates.some((c) => c.id === post.id)) {
+        candidates.push(post);
+      }
+    }
+
+    const pending = candidates.filter((p) => !translatingPostIdsRef.current.has(p.id));
+    if (pending.length === 0) return undefined;
+
+    let cancelled = false;
+    const run = async () => {
+      for (const post of pending.slice(0, 15)) {
+        if (cancelled) break;
+        translatingPostIdsRef.current.add(post.id);
+        try {
+          const translated = await translatePostToEnglish(post, (p) =>
+            resolvePostTitle(p, t.untitledPost, 'ru')
+          );
+          if (cancelled || !translated) continue;
+
+          setPosts((prev) =>
+            prev.map((item) => (item.id === post.id ? { ...item, ...translated } : item))
+          );
+          setSelectedPost((prev) =>
+            prev && prev.id === post.id ? { ...prev, ...translated } : prev
+          );
+        } catch {
+          // Non-fatal: keep Russian fallback if translation API is unreachable
+        }
+      }
+    };
+
+    run();
+    return () => {
+      cancelled = true;
+    };
+  }, [language, filteredPosts, selectedPost, t.untitledPost]);
 
   // Construct Graph Nodes and Links
   const graphData = useMemo(() => {
@@ -587,7 +639,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
       const rawHtml = marked.parse(displayContent);
       return DOMPurify.sanitize(rawHtml);
     } catch {
-      return resolvePostContent(selectedPost, language);
+      return DOMPurify.sanitize(resolvePostContent(selectedPost, language));
     }
   }, [selectedPost, t.untitledPost, language]);
 
@@ -1532,7 +1584,7 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
                   {filteredPosts.length > 0 ? (
                     filteredPosts.map(post => {
                       const cardTags = sanitizePostTags(post.tags, language);
-                      const isAudioPost = extractPostMedia(post)?.type === 'audio';
+                      const isAudioPost = extractPostMedia(post, language)?.type === 'audio';
                       return (
                         <div 
                           key={post.id}

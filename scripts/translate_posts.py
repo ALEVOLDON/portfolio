@@ -3,6 +3,8 @@ import json
 import re
 import time
 import argparse
+import urllib.request
+import urllib.parse
 from pathlib import Path
 
 # Fix stdout encoding on Windows
@@ -12,7 +14,10 @@ if sys.stdout.encoding.lower() != 'utf-8':
     except Exception:
         pass
 
-from deep_translator import MyMemoryTranslator
+try:
+    from deep_translator import MyMemoryTranslator
+except ImportError:
+    MyMemoryTranslator = None
 
 def has_cyrillic(value):
     return bool(re.search(r'[\u0400-\u04FF]', str(value or '')))
@@ -116,6 +121,22 @@ def split_text_into_chunks(text, max_len=450):
         chunks.append(current)
     return chunks
 
+def translate_via_google_gtx(text, timeout=10):
+    params = urllib.parse.urlencode({
+        "client": "gtx",
+        "sl": "ru",
+        "tl": "en",
+        "dt": "t",
+        "q": text,
+    })
+    url = f"https://translate.googleapis.com/translate_a/single?{params}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        payload = json.loads(resp.read().decode("utf-8"))
+    if isinstance(payload, list) and payload and isinstance(payload[0], list):
+        return "".join(seg[0] for seg in payload[0] if isinstance(seg, list) and seg and seg[0])
+    return ""
+
 def translate_piece(translator, text, retries=3):
     text = text.strip()
     if not text:
@@ -125,14 +146,23 @@ def translate_piece(translator, text, retries=3):
 
     for attempt in range(retries):
         try:
-            res = translator.translate(text)
-            if res:
+            res = translate_via_google_gtx(text)
+            if not res and translator is not None:
+                res = translator.translate(text)
+            if res and "MYMEMORY WARNING:" not in res.upper():
                 if has_cyrillic(text) and has_cyrillic(res):
-                    time.sleep(1.0)
+                    time.sleep(0.8)
                     continue
                 return res
         except Exception as e:
-            wait_time = 2.0 * (attempt + 1)
+            if translator is not None:
+                try:
+                    res = translator.translate(text)
+                    if res and "MYMEMORY WARNING:" not in res.upper() and not (has_cyrillic(text) and has_cyrillic(res)):
+                        return res
+                except Exception:
+                    pass
+            wait_time = 1.5 * (attempt + 1)
             time.sleep(wait_time)
             if attempt == retries - 1:
                 print(f" [API error: {e}]", end="", flush=True)
@@ -216,7 +246,7 @@ def main():
     limit = total_posts if args.all else min(args.count, total_posts)
     print(f"Processing target: first {limit} posts with email '{args.email}'...")
 
-    translator = MyMemoryTranslator(source='ru-RU', target='en-GB', email=args.email)
+    translator = MyMemoryTranslator(source='ru-RU', target='en-GB', email=args.email) if MyMemoryTranslator else None
     translated_count = 0
     skipped_count = 0
 

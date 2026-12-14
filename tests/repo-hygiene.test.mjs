@@ -38,6 +38,7 @@ describe('repository hygiene and assets', () => {
       'data/posts.json',
       'favicon-32x32.png',
       'apple-touch-icon.png',
+      'og-preview.png',
       'site.webmanifest',
     ];
 
@@ -60,5 +61,13 @@ describe('repository hygiene and assets', () => {
         `Missing manifest icon: public/${iconRel}`
       );
     }
+  });
+
+  it('verifies index.html contains large social preview Open Graph meta tags', () => {
+    const html = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf-8');
+    assert.ok(html.includes('content="summary_large_image"'));
+    assert.ok(html.includes('content="https://alevoldon.com/og-preview.png"'));
+    assert.ok(html.includes('property="og:image:width" content="1200"'));
+    assert.ok(html.includes('property="og:image:height" content="630"'));
   });
 });

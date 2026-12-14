@@ -29,7 +29,7 @@
 - 🎛️ **Background Engine HUD Panel**: floating diagnostics for brightness, drift velocity, palette (**cyber / solar / emerald / void**), quality profiles, and theme modes: **Manual Lock**, **Chrono Sync**, **Matrix Cycle**
 - 🧬 **Dual hero avatar (A/B)**: **3D GLB** obsidian-diamond glass head *or* compressed **video head** — same glass frame, gyro HUD rings, and Thought Stream; toggle persists in `localStorage`
 - 💭 **Thought Stream**: shared 2D overlay of ambient tech words + multilingual glowing quotes (click or timed) on both avatar modes
-- 🔊 **Generative Sound & Eurorack Synth**: Web Audio drone/UI/spatial audio + draggable MODEL CZ-1 modular console with AI preset orchestrator
+- 🔊 **Generative Sound & Eurorack Synth**: Web Audio stereo pad, tape delay, reverb, generative ambient + draggable MODEL CZ-1 modular console with AI preset orchestrator
 - 🛠️ **"What I Create" capabilities panel** with terminal-style hover diagnostics
 - 🎛️ **Dual-Mode Project Slider**: featured outcomes vs live GitHub telemetry
 - 💊 **Holographic Capsule Navbar** + elastic active-link tracker
@@ -42,7 +42,8 @@
 - ☁️ **Cloudflare R2 Media CDN**: Mind Vault Telegram images & videos served via R2 with incremental sync (`scripts/sync_media_r2.py`)
 - 🚀 **Vercel** deploy + serverless contact → **Telegram** + Turnstile
 - 📊 **Analytics**: Vercel Analytics + Microsoft Clarity
-- 🧠 **Mind Vault** force-directed knowledge graph of vault posts
+- 🧠 **Mind Vault** force-directed knowledge graph of vault posts with bilingual auto-translation (`prebuild` + runtime fallback) and audio post player with Gemini TTS English audio (`audio_en`)
+- 🧪 **Zero-Dependency Test Suite & Agent Configs**: `npm test` (28 unit/API/hook/hygiene tests via `node:test`), `AGENTS.md`, and `.agents/` memory, rules, and lifecycle hooks
 
 ---
 
@@ -96,6 +97,8 @@
 - **O(1) Performance Scaling**: Utilizes Map key-value lookups inside the requestAnimationFrame loop to bypass O(N) array scans, preserving a stable 60 FPS even with 250+ post nodes.
 - **Rich Document Reader**: Features an embedded Markdown parser (`marked` + `dompurify`) rendering fully stylized article views with Lucide metadata blocks and direct opening links to Telegram.
 - **Knowledge Controls & Categories**: HUD controls to dynamically restrict post limits, toggle tag visibility on/off, freeze/unfreeze simulation, and recenter/stabilize the layout. Offers quick category filter buttons (`ИИ`, `Дизайн`, `Звук`, `Разработка`) to instantly filter graph nodes by core domain tags.
+- **Automatic Bilingual Translation**: `scripts/translate-posts.mjs` auto-translates missing `title_en` / `content_en` fields on `prebuild`, backed by a runtime cached fallback in `src/services/translate.js` so English mode always displays translated posts.
+- **Audio Post Player & Gemini TTS**: Embedded audio post playback with English voice versions (`audio_en`) generated via `scripts/generate_en_audio.py`.
 
 ### 📨 Contact System
 - **Inline Form**: A sleek contact form completely replacing `mailto:`.
@@ -124,7 +127,9 @@
 ## 📁 Project Structure
 
 ```text
+AGENTS.md                        # Root agent instructions and architecture map
 ANALYTICS_GUIDE.md
+.agents/                         # Agent memory, rules, and lifecycle hooks
 docs/
 └── plasma-background-notes.md   # Shader / plasma design notes
 public/
@@ -134,8 +139,11 @@ public/
 └── data/
     └── posts.json               # Mind Vault posts (Obsidian / Telegram sync)
 scripts/
+├── hooks/                       # Antigravity session & post-edit hooks
+├── generate_en_audio.py         # Gemini TTS generator for English audio_en posts
 ├── sync_media_r2.py             # Incremental sync of Telegram media to Cloudflare R2
-└── translate_posts.py           # Post translation helper
+├── translate-posts.mjs          # Node prebuild auto-translation script
+└── translate_posts.py           # Python CLI post translation helper
 src/
 ├── components/
 │   ├── UI/                      # Navbar, cursor, Ambient Engine, Spotify, etc.
@@ -145,12 +153,15 @@ src/
 │   └── Sections/                # Hero, About, Projects, Contact, BrainGraph, …
 ├── hooks/                       # usePortfolioData
 ├── data/                        # quotes.js, translations.js
-├── services/                    # AudioService, GitHub client
+├── services/                    # AudioService, GitHub client, translate fallback
 ├── App.jsx
 ├── index.css
 └── main.jsx
+tests/                           # Zero-dependency node:test suites (unit, API, hooks, hygiene)
 api/
-└── contact.js                   # Serverless Telegram contact
+└── contact.js                   # Vercel serverless Telegram contact
+netlify/functions/
+└── contact.js                   # Netlify serverless Telegram contact
 ```
 
 ---
@@ -174,7 +185,13 @@ api/
    ```
    *The app will be available at `http://localhost:5173`*
 
-3. **Production Build**
+3. **Run Tests & Linter**
+   ```bash
+   npm test
+   npm run lint
+   ```
+
+4. **Production Build**
    ```bash
    npm run build
    ```

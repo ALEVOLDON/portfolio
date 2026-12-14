@@ -40,7 +40,8 @@ const verifyTurnstileToken = async ({ secretKey, token, ip }) => {
         headers: {
             'Content-Type': 'application/x-www-form-urlencoded'
         },
-        body: body.toString()
+        body: body.toString(),
+        signal: AbortSignal.timeout(10000)
     });
 
     if (!response.ok) {
@@ -68,6 +69,10 @@ export async function handler(event) {
     try {
         payload = JSON.parse(event.body || '{}');
     } catch {
+        return json({ error: 'Invalid request body.' }, 400);
+    }
+
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
         return json({ error: 'Invalid request body.' }, 400);
     }
 
@@ -101,7 +106,11 @@ export async function handler(event) {
         }
 
         try {
-            const rawIp = event.headers['client-ip'] || event.headers['x-forwarded-for'] || '';
+            const rawIp =
+                event.headers?.['x-nf-client-connection-ip'] ||
+                event.headers?.['client-ip'] ||
+                event.headers?.['x-forwarded-for'] ||
+                '';
             const clientIp = String(rawIp).split(',')[0].trim();
             const verification = await verifyTurnstileToken({
                 secretKey: turnstileSecretKey,
@@ -147,6 +156,7 @@ export async function handler(event) {
             headers: {
                 'Content-Type': 'application/json'
             },
+            signal: AbortSignal.timeout(10000),
             body: JSON.stringify({
                 chat_id: chatId,
                 text,

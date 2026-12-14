@@ -32,7 +32,8 @@ const verifyTurnstileToken = async ({ secretKey, token, ip }) => {
         headers: {
             'Content-Type': 'application/x-www-form-urlencoded'
         },
-        body: body.toString()
+        body: body.toString(),
+        signal: AbortSignal.timeout(10000)
     });
 
     if (!response.ok) {
@@ -55,13 +56,17 @@ export default async function handler(req, res) {
         return res.status(500).json({ error: 'Telegram integration is not configured.' });
     }
 
-    let payload = req.body || {};
+    let payload = req.body ?? {};
     if (typeof payload === 'string') {
         try {
             payload = JSON.parse(payload || '{}');
         } catch {
             return res.status(400).json({ error: 'Invalid request body.' });
         }
+    }
+
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+        return res.status(400).json({ error: 'Invalid request body.' });
     }
 
     const name = String(payload.name || '').trim();
@@ -94,7 +99,7 @@ export default async function handler(req, res) {
         }
 
         try {
-            const rawIp = req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || '';
+            const rawIp = req.headers?.['x-real-ip'] || req.headers?.['x-forwarded-for'] || '';
             const clientIp = String(rawIp).split(',')[0].trim();
             const verification = await verifyTurnstileToken({
                 secretKey: turnstileSecretKey,
@@ -140,6 +145,7 @@ export default async function handler(req, res) {
             headers: {
                 'Content-Type': 'application/json'
             },
+            signal: AbortSignal.timeout(10000),
             body: JSON.stringify({
                 chat_id: chatId,
                 text,

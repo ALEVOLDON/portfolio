@@ -270,7 +270,7 @@ const App = () => {
         {bgMode === 'video' ? (
           <VideoBackground brightness={bgConfig.brightness} />
         ) : (
-          <PlasmaBackground key={bgConfig.theme} {...bgConfig} />
+          <PlasmaBackground {...bgConfig} />
         )}
       </Suspense>
       <div className="cyber-grid-overlay" />

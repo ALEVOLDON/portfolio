@@ -13,6 +13,8 @@ const ModularSynth = ({ onClose }) => {
 
     const isDragging = useRef(false);
     const dragOffset = useRef({ x: 0, y: 0 });
+    const aiPresetTimerRef = useRef(null);
+    const dragListenersRef = useRef({ move: null, up: null });
 
     // Local state to keep track of knob readouts
     const [params, setParams] = useState({ ...AudioService.synthParams });
@@ -26,7 +28,11 @@ const ModularSynth = ({ onClose }) => {
         setAiStatus('Synthesizing...');
         AudioService.playTick();
 
-        setTimeout(() => {
+        if (aiPresetTimerRef.current) {
+            clearTimeout(aiPresetTimerRef.current);
+        }
+
+        aiPresetTimerRef.current = setTimeout(() => {
             let preset = null;
             if (query.includes('drone') || query.includes('дроун') || query.includes('космос') || query.includes('space')) {
                 preset = {
@@ -155,6 +161,22 @@ const ModularSynth = ({ onClose }) => {
         return () => window.removeEventListener('synthParamsUpdated', syncParams);
     }, []);
 
+    // Clean up pending AI preset timer and drag listeners on unmount
+    useEffect(() => {
+        return () => {
+            if (aiPresetTimerRef.current) {
+                clearTimeout(aiPresetTimerRef.current);
+                aiPresetTimerRef.current = null;
+            }
+            if (dragListenersRef.current.move) {
+                document.removeEventListener('mousemove', dragListenersRef.current.move);
+            }
+            if (dragListenersRef.current.up) {
+                document.removeEventListener('mouseup', dragListenersRef.current.up);
+            }
+        };
+    }, []);
+
     // Drag-and-drop window logic (Desktop only)
     const handleMouseDown = (e) => {
         if (isMobile) return;
@@ -164,22 +186,22 @@ const ModularSynth = ({ onClose }) => {
             x: e.clientX - position.x,
             y: e.clientY - position.y
         };
-        document.addEventListener('mousemove', handleMouseMove);
-        document.addEventListener('mouseup', handleMouseUp);
+        const onMove = (moveEvent) => {
+            if (!isDragging.current) return;
+            const newX = Math.max(0, Math.min(window.innerWidth - 380, moveEvent.clientX - dragOffset.current.x));
+            const newY = Math.max(60, Math.min(window.innerHeight - 350, moveEvent.clientY - dragOffset.current.y));
+            setPosition({ x: newX, y: newY });
+        };
+        const onUp = () => {
+            isDragging.current = false;
+            document.removeEventListener('mousemove', onMove);
+            document.removeEventListener('mouseup', onUp);
+            dragListenersRef.current = { move: null, up: null };
+        };
+        dragListenersRef.current = { move: onMove, up: onUp };
+        document.addEventListener('mousemove', onMove);
+        document.addEventListener('mouseup', onUp);
         e.preventDefault();
-    };
-
-    const handleMouseMove = (e) => {
-        if (!isDragging.current || isMobile) return;
-        const newX = Math.max(0, Math.min(window.innerWidth - 380, e.clientX - dragOffset.current.x));
-        const newY = Math.max(60, Math.min(window.innerHeight - 350, e.clientY - dragOffset.current.y));
-        setPosition({ x: newX, y: newY });
-    };
-
-    const handleMouseUp = () => {
-        isDragging.current = false;
-        document.removeEventListener('mousemove', handleMouseMove);
-        document.removeEventListener('mouseup', handleMouseUp);
     };
 
     // Synth Parameter set triggers

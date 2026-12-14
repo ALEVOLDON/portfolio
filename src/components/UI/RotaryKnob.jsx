@@ -23,27 +23,7 @@ const RotaryKnob = ({
         setIsDragging(true);
         startY.current = e.clientY;
         startValue.current = value;
-        document.addEventListener('mousemove', handleMouseMove);
-        document.addEventListener('mouseup', handleMouseUp);
         e.preventDefault(); // Prevent text selection
-    };
-
-    const handleMouseMove = (e) => {
-        const deltaY = startY.current - e.clientY; // drag up = increase
-        const pixelRange = 150; // drag 150px to go from min to max
-        const valueRange = max - min;
-        const deltaValue = (deltaY / pixelRange) * valueRange;
-        let newValue = startValue.current + deltaValue;
-
-        // Clamp value
-        newValue = Math.max(min, Math.min(max, newValue));
-        onChange(newValue);
-    };
-
-    const handleMouseUp = () => {
-        setIsDragging(false);
-        document.removeEventListener('mousemove', handleMouseMove);
-        document.removeEventListener('mouseup', handleMouseUp);
     };
 
     // Touch support for mobile
@@ -52,40 +32,52 @@ const RotaryKnob = ({
         setIsDragging(true);
         startY.current = e.touches[0].clientY;
         startValue.current = value;
-        document.addEventListener('touchmove', handleTouchMove, { passive: false });
-        document.addEventListener('touchend', handleTouchEnd);
         e.preventDefault();
-    };
-
-    const handleTouchMove = (e) => {
-        if (e.touches.length !== 1) return;
-        const deltaY = startY.current - e.touches[0].clientY;
-        const pixelRange = 120; // slightly more sensitive on touch
-        const valueRange = max - min;
-        const deltaValue = (deltaY / pixelRange) * valueRange;
-        let newValue = startValue.current + deltaValue;
-
-        newValue = Math.max(min, Math.min(max, newValue));
-        onChange(newValue);
-        e.preventDefault();
-    };
-
-    const handleTouchEnd = () => {
-        setIsDragging(false);
-        document.removeEventListener('touchmove', handleTouchMove);
-        document.removeEventListener('touchend', handleTouchEnd);
     };
 
     useEffect(() => {
+        if (!isDragging) return undefined;
+
+        const handleMouseMove = (e) => {
+            const deltaY = startY.current - e.clientY; // drag up = increase
+            const pixelRange = 150; // drag 150px to go from min to max
+            const valueRange = max - min;
+            const deltaValue = (deltaY / pixelRange) * valueRange;
+            const newValue = Math.max(min, Math.min(max, startValue.current + deltaValue));
+            onChange(newValue);
+        };
+
+        const handleMouseUp = () => {
+            setIsDragging(false);
+        };
+
+        const handleTouchMove = (e) => {
+            if (e.touches.length !== 1) return;
+            const deltaY = startY.current - e.touches[0].clientY;
+            const pixelRange = 120; // slightly more sensitive on touch
+            const valueRange = max - min;
+            const deltaValue = (deltaY / pixelRange) * valueRange;
+            const newValue = Math.max(min, Math.min(max, startValue.current + deltaValue));
+            onChange(newValue);
+            e.preventDefault();
+        };
+
+        const handleTouchEnd = () => {
+            setIsDragging(false);
+        };
+
+        document.addEventListener('mousemove', handleMouseMove);
+        document.addEventListener('mouseup', handleMouseUp);
+        document.addEventListener('touchmove', handleTouchMove, { passive: false });
+        document.addEventListener('touchend', handleTouchEnd);
+
         return () => {
-            // Clean up listeners on unmount if user drags and unmounts
             document.removeEventListener('mousemove', handleMouseMove);
             document.removeEventListener('mouseup', handleMouseUp);
             document.removeEventListener('touchmove', handleTouchMove);
             document.removeEventListener('touchend', handleTouchEnd);
         };
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [value]);
+    }, [isDragging, min, max, onChange]);
 
     const radius = size / 2;
     const center = radius;

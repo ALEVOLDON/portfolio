@@ -497,6 +497,12 @@ const InteractiveAvatar = ({ theme = 'cyber', profile, loading, language = 'en' 
             });
           }
         });
+
+        if (scene.environment && !disposedTextures.has(scene.environment)) {
+          scene.environment.dispose();
+          disposedTextures.add(scene.environment);
+          scene.environment = null;
+        }
       }
 
       if (renderer) renderer.dispose();

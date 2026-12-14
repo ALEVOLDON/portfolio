@@ -29,7 +29,7 @@ const Hero = ({
                                 {avatarMode === 'video' ? (
                                     <VideoAvatar theme={theme} profile={profile} language={language} />
                                 ) : (
-                                    <InteractiveAvatar key={theme} theme={theme} profile={profile} loading={loading} language={language} />
+                                    <InteractiveAvatar theme={theme} profile={profile} loading={loading} language={language} />
                                 )}
                             </Suspense>
 

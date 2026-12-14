@@ -2,6 +2,7 @@ import React, { useState, useMemo, useEffect, useRef } from 'react';
 import Icon from '../UI/Icon';
 import GenerativeThumbnail from './GenerativeThumbnail';
 import { translations } from '../../data/translations';
+import { trackEvent } from '../../services/analytics';
 
 const Projects = ({ theme = 'cyber', repos, loading, language = 'en' }) => {
     const [projectMode, setProjectMode] = useState('featured'); // 'featured' or 'telemetry'
@@ -243,6 +244,7 @@ const Projects = ({ theme = 'cyber', repos, loading, language = 'en' }) => {
                                                 href={repo.html_url} 
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
+                                                onClick={() => trackEvent('project_click', { project: repo.name, mode: projectMode })}
                                                 onDragStart={(e) => e.preventDefault()}
                                                 className={`group relative bg-cyber-dark border border-white/10 rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:scale-[1.02] flex flex-col h-full select-none cursor-pointer tech-corners ${
                                                     projectMode === 'featured' 

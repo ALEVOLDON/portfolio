@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Icon from '../UI/Icon';
 import { translations } from '../../data/translations';
+import { trackEvent } from '../../services/analytics';
 
 const INITIAL_FORM = {
     name: '',
@@ -210,12 +211,14 @@ const Contact = ({ language = 'en' }) => {
             }
 
             setStatus('success');
+            trackEvent('contact_submit', { status: 'success', language });
             setFeedback(t.successMsg);
             setForm(INITIAL_FORM);
             if (turnstileEnabled) resetTurnstile(true);
         } catch (err) {
             console.error('Failed to send message:', err);
             setStatus('error');
+            trackEvent('contact_submit', { status: 'error', language });
             setFeedback(err.message || t.sendFailedMsg);
             if (turnstileEnabled) resetTurnstile(true);
         }

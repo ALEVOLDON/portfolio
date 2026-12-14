@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useState, useEffect, useCallback } from 'react';
+import React, { Suspense, lazy, useState, useEffect, useCallback, useRef } from 'react';
 import CustomCursor from './components/UI/CustomCursor';
 import BackgroundControls from './components/UI/BackgroundControls';
 import Navbar from './components/UI/Navbar';
@@ -14,6 +14,7 @@ import AudioService from './services/AudioService';
 import ModularSynth from './components/Synth/ModularSynth';
 import { translations } from './data/translations';
 import { usePortfolioData } from './hooks/usePortfolioData';
+import { trackEvent } from './services/analytics';
 
 const PlasmaBackground = lazy(() => import('./components/Three/PlasmaBackground'));
 const VideoBackground = lazy(() => import('./components/Three/VideoBackground'));
@@ -79,6 +80,7 @@ const App = () => {
   const [themeMode, setThemeMode] = useState(() => readStorage('themeMode', 'manual'));
   const [cycleProgress, setCycleProgress] = useState(0);
   const [showSynth, setShowSynth] = useState(false);
+  const isInitialLanguageMount = useRef(true);
 
   const syncModesForTheme = useCallback((nextTheme) => {
     if (nextTheme === 'cyber') {
@@ -128,6 +130,21 @@ const App = () => {
   useEffect(() => {
     writeStorage('themeMode', themeMode);
   }, [themeMode]);
+
+  // Analytics: track language switches (skip initial mount) and synth opens
+  useEffect(() => {
+    if (isInitialLanguageMount.current) {
+      isInitialLanguageMount.current = false;
+      return;
+    }
+    trackEvent('language_change', { language });
+  }, [language]);
+
+  useEffect(() => {
+    if (showSynth) {
+      trackEvent('synth_open');
+    }
+  }, [showSynth]);
 
   // Chrono Sync logic
   useEffect(() => {

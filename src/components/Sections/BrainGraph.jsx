@@ -7,6 +7,7 @@ import {
   postNeedsEnglishTranslation,
   translatePostToEnglish
 } from '../../services/translate';
+import { trackEvent } from '../../services/analytics';
 import { translations } from '../../data/translations';
 import { 
   Search, 
@@ -368,6 +369,19 @@ const BrainGraph = ({ theme = 'cyber', language = 'en' }) => {
   useEffect(() => { selectedPostRef.current = selectedPost; }, [selectedPost]);
   useEffect(() => { selectedTagRef.current = selectedTag; }, [selectedTag]);
   useEffect(() => { physicsEnabledRef.current = physicsEnabled; }, [physicsEnabled]);
+
+  // Track post open once per selected post ID
+  const lastTrackedPostIdRef = useRef(null);
+  useEffect(() => {
+    if (!selectedPost?.id) {
+      lastTrackedPostIdRef.current = null;
+      return;
+    }
+    if (lastTrackedPostIdRef.current !== selectedPost.id) {
+      lastTrackedPostIdRef.current = selectedPost.id;
+      trackEvent('post_open', { postId: selectedPost.id, language });
+    }
+  }, [selectedPost, language]);
 
   // Auto-scroll to the reader panel on mobile screens when a post is selected
   useEffect(() => {

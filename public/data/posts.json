@@ -1,9 +1,49 @@
 {
   "posts": [
     {
+      "id": 3847,
+      "date": "2026-12-14T20:18:38.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-3...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3847,
+      "tags": [
+        "ai",
+        "threejs",
+        "3d",
+        "astra",
+        "daft",
+        "punk"
+      ],
+      "content": "📰 GPT 6.3 Astra за 12 часов собрала 3D-шоу Daft Punk в Three.js\n\nПедро Франчески запустил GPT 6.3 Astra в Persistent mode, чтобы воссоздать сет Daft Punk Alive 2007 в Париже. Модель 12 часов изучала видео тура и сама собрала сцену на Three.js: световую пирамиду, треугольные LED-экраны и толпу.\n\nЗритель может переключаться между пятью камерами и сравнивать рендер с живой записью. Кейс показывает, как длинные агентские сессии позволяют LLM осиливать сложную световую синхронизацию и 3D-сцены целиком.\n\n🔗 Источник\n#AI #ThreeJS\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-367Z-b429199d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-367Z-b429199d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #threejs #3d #astra #daft #punk",
+      "title_en": "📰 GPT 6.3 Astra assembled a 3D Daft Punk show in Three.js in 12 hours",
+      "content_en": "📰 GPT 6.3 Astra assembled a 3D Daft Punk show in Three.js in 12 hours\n\nPedro Franceschi ran GPT 6.3 Astra in Persistent mode to recreate the Daft Punk Alive 2007 set in Paris. The model spent 12 hours studying the video of the tour and assembled the stage herself using Three.js: a light pyramid, triangular LED screens and a crowd.\n\nThe viewer can switch between five cameras and compare the rendering with the live recording. The case shows how long agent sessions allow LLM to master complex lighting synchronization and entire 3D scenes.\n\n🔗 Source\n#AI #ThreeJS\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-367Z-b429199d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-367Z-b429199d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #threejs #3d #astra #daft #punk"
+    },
+    {
+      "id": 3846,
+      "date": "2026-12-14T15:50:14.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-14T15-50-14-8...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3846,
+      "tags": [
+        "buildinpublic",
+        "webdev",
+        "ai",
+        "react",
+        "threejs",
+        "devlog",
+        "frontend",
+        "design"
+      ],
+      "content": "📰 ️ Релиз alevoldon.com v1.10.0: от поломки перевода до полного аудита проекта\n\nИногда масштабное обновление начинается с совершенно бытовой мелочи. В случае с alevoldon.com всё началось с наблюдения, что свежие заметки на английской версии сайта внезапно снова отображаются на русском языке. Попытка быстро починить баг вскрыла целый ряд архитектурных узких мест и привела к полноценному аудиту кодовой базы, итогом которого стал релиз v1.10.0.\n\n👉 Читать полностью в Instant View ⚡️\n\n#BuildInPublic #WebDev #AI #React #ThreeJS #DevLog\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T15-50-14-880Z-36b15976.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T15-50-14-880Z-36b15976.jpg\n\n## Tags\n\n#telegram-import #live-sync #buildinpublic #webdev #ai #react #threejs #devlog #frontend #design",
+      "title_en": "📰 ️ Release of alevoldon.com v1.10.0: from translation failure to full project audit",
+      "content_en": "📰 ️ Release of alevoldon.com v1.10.0: from translation failure to full project audit\n\nSometimes a large-scale update begins with a completely everyday trifle. In the case of alevoldon.com, it all started with the observation that recent posts on the English version of the site were suddenly displayed in Russian again. An attempt to quickly fix the bug revealed a number of architectural bottlenecks and led to a full audit of the code base, which resulted in the release of v1.10.0.\n\n👉 Read in full in Instant View ⚡️\n\n#BuildInPublic #WebDev #AI #React #ThreeJS #DevLog\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T15-50-14-880Z-36b15976.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T15-50-14-880Z-36b15976.jpg\n\n## Tags\n\n#telegram-import #live-sync #buildinpublic #webdev #ai #react #threejs #devlog #frontend #design"
+    },
+    {
       "id": 3845,
       "date": "2026-12-14T07:00:21.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-14T07-00-30-3...",
+      "title": "📰 Astra воссоздала в Blender сгоревшие в 1966 году Sutro Baths",
       "channel": "Telegram Channel",
       "telegram_chat_id": -1001329670526,
       "telegram_message_id": 3845,
@@ -14,7 +54,7 @@
         "baths",
         "sutro"
       ],
-      "content": "📰 Astra воссоздала в Blender сгоревшие в 1966 году Sutro Baths\n\nAstra собрала детальную 3D-сцену комплекса Sutro Baths в Сан-Франциско для Blender. Здание сгорело в 1966 году и почти не попало на киноплёнку, поэтому сцену восстановили по архивным чертежам и сотням старых фото.\n\nВ рендере оживили стеклянные своды, бассейны с мостиками, горки, прыжки с каната, десятки пловцов и соседний Cliff House у океана. Это наглядный пример сборки живой 3D-локации из старых архивов.\n\n🔗 Источник\n#Blender #3D\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T07-00-30-391Z-d814b9a6.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T07-00-30-391Z-d814b9a6.jpg\n\n## Tags\n\n#telegram-import #live-sync #blender #3d #astra #baths #sutro",
+      "content": "Astra собрала детальную 3D-сцену комплекса Sutro Baths в Сан-Франциско для Blender. Здание сгорело в 1966 году и почти не попало на киноплёнку, поэтому сцену восстановили по архивным чертежам и сотням старых фото.\n\nВ рендере оживили стеклянные своды, бассейны с мостиками, горки, прыжки с каната, десятки пловцов и соседний Cliff House у океана. Это наглядный пример сборки живой 3D-локации из старых архивов.\n\n🔗 Источник\n#Blender #3D\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #blender #3d #astra #baths #sutro",
       "title_en": "📰 Astra recreated the Sutro Baths that burned down in 1966 in Blender",
       "content_en": "📰 Astra recreated the Sutro Baths that burned down in 1966 in Blender\n\nAstra put together a detailed 3D scene of the Sutro Baths complex in San Francisco for Blender. The building burned down in 1966 and was barely captured on film, so the stage was restored using archival drawings and hundreds of old photographs.\n\nThe render brought to life glass vaults, swimming pools with bridges, slides, rope jumps, dozens of swimmers and the nearby Cliff House by the ocean. This is a clear example of assembling a live 3D location from old archives.\n\n🔗 Source\n#Blender #3D\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-14T07-00-30-391Z-d814b9a6.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-14T07-00-30-391Z-d814b9a6.jpg\n\n## Tags\n\n#telegram-import #live-sync #blender #3d #astra #baths #sutro"
     },
@@ -5773,48 +5813,6 @@
       "content": "📌 TL;DR: Команда xAI выпустила экспериментальный TypeScript SDK для работы с моделями Grok и серверными инструментами.\n\nxAI представила официальный TypeScript SDK для разработчиков, объединяющий работу с текстом, голосом, изображениями и видео в рамках одной библиотеки. Пакет уже доступен для установки через npm.\n\nГлавная особенность SDK заключается во встроенной поддержке серверных инструментов xAI. Разработчики получают доступ к поиску в реальном времени по платформе X, веб-поиску, выполнению кода и удаленным MCP-модулям «из коробки» без необходимости настраивать сложные прокси или сторонние интеграции.\n\n• 🔹 Единый интерфейс для текста, голоса, картинок и видео\n• 🔹 Поддержка актуальных моделей Grok\n• 🔹 Встроенный поиск по данным соцсети X в реальном времени\n• 🔹 Инструменты веб-поиска и безопасного выполнения кода\n• 🔹 Поддержка удаленного MCP (Model Context Protocol)\n\n💡 Почему это важно: Релиз упрощает создание комплексных ИИ-агентов на TypeScript с доступом к актуальному вебу и данным соцсети X без ручной обвязки API.\n\n🔗 Источник\n\n#xAI #Grok #TypeScript #SDK #WebDev #AI #DevTools\n\n## Tags\n\n#telegram-import #live-sync #xai #grok #typescript #sdk #webdev #ai #devtools #frontend #backend #tools #для #без #видео",
       "title_en": "🚀 Official TypeScript SDK from xAI",
       "content_en": "📌 TL;DR: The xAI team has released an experimental TypeScript SDK for working with Grok models and server tools.\n\nxAI has introduced the official TypeScript SDK for developers, combining work with text, voice, images and video within one library. The package is already available for installation via npm.\n\nThe main feature of the SDK is the built-in support for xAI server tools. Developers get access to real-time platform X search, web search, code execution, and remote MCP modules out of the box without the need to set up complex proxies or third-party integrations.\n\n• 🔹 Unified interface for text, voice, pictures and video\n• 🔹 Support for current Grok models\n• 🔹 Built-in search according to social network data X in real time\n• 🔹 Web search and secure code execution tools\n• 🔹 Support for remote MCP (Model Context Protocol)\n\n💡 Why this is important: The release simplifies the creation of complex AI agents in TypeScript with access to the current web and data from the social network X without manual API binding.\n\n🔗 Source\n\n#xAI #Grok #TypeScript #SDK #WebDev #AI #DevTools\n## Tags\n\n#telegram-import #live-sync #xai #grok #typescript #sdk #webdev #ai #devtools #frontend #backend #tools #для #без #видео"
-    },
-    {
-      "id": 3543,
-      "date": "2026-10-03T16:48:06.000Z",
-      "title": "🤖 Grok научился предлагать помощь проактивно",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3543,
-      "tags": [
-        "ai",
-        "grok",
-        "llm",
-        "automation",
-        "technews"
-      ],
-      "content": "📌 TL;DR: Чат-бот Grok получил обновление, позволяющее ему самостоятельно предлагать подсказки и сценарии помощи без прямых запросов от пользователя.\n\nКоманда разработчиков продолжает эволюцию интерфейсов взаимодействия с искусственным интеллектом в сторону автономности. Новая функция избавляет пользователей от необходимости формулировать промпты с нуля, когда направление задачи уже понятно контексту.\n\nСистема анализирует текущие действия или диалог и предугадывает потребности, предлагая релевантные инструменты или варианты продолжения работы. Это значительно снижает когнитивную нагрузку и ускоряет рутинные операции в чате.\n\n💡 Почему это важно: Переход от реактивных интерфейсов («ответь на вопрос») к проактивным («предложи решение») делает работу с AI более естественной и приближает ассистентов к полноценным цифровым напарникам.\n\n🔗 Источник\n\n#AI #Grok #LLM #Automation #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #llm #automation #technews #или #интерфейсов #предлагать",
-      "title_en": "🤖 Grok has learned to offer help proactively",
-      "content_en": "📌 TL;DR: The Grok chatbot has received an update that allows it to independently offer tips and help scripts without direct requests from the user.\n\nThe development team continues the evolution of interfaces for interaction with artificial intelligence towards autonomy. The new feature eliminates the need for users to formulate prompts from scratch when the direction of the task is already clear to the context.\n\nThe system analyzes current actions or dialogue and anticipates needs, offering relevant tools or options for continuing work. This significantly reduces cognitive load and speeds up routine chat operations.\n\n💡 Why this is important: The transition from reactive interfaces (“answer a question”) to proactive (“suggest a solution”) makes working with AI more natural and brings assistants closer to full-fledged digital partners.\n\n🔗 Source\n\n#AI #Grok #LLM #Automation #TechNews\n## Tags\n\n#telegram-import #live-sync #ai #grok #llm #automation #technews #или #интерфейсов #предлагать"
-    },
-    {
-      "id": 3542,
-      "date": "2026-10-03T16:48:02.000Z",
-      "title": "🚀 Muse Gadgets: open-source прошивка для кастомных AI-устройств",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3542,
-      "tags": [
-        "ai",
-        "opensource",
-        "iot",
-        "hardware",
-        "esp32",
-        "devtools",
-        "backend",
-        "design",
-        "tools",
-        "muse",
-        "linux"
-      ],
-      "content": "📌 TL;DR: Нат Фридман представил Muse Gadgets — open-source прошивку ESP32 и Linux SDK для сборки собственных аппаратных периферийных устройств, интегрируемых с экосистемой Muse.\n\nПроект позволяет инженерам и энтузиастам создавать кастомные аппаратные гаджеты, способные работать в связке с Muse. Архитектура построена на базе микроконтроллеров ESP32 и Linux SDK, что дает полный контроль над «железом» и открывает широкие возможности для прототипирования умных девайсов.\n\nГлавная фишка проекта — полная готовность к работе с современными агентами кодинга. Разработчику достаточно получить API-токен на официальном сайте и направить своего AI-ассистента на репозиторий проекта, чтобы автоматически сгенерировать код для нового периферийного устройства.\n\n* 🔹 Open-source прошивка для микроконтроллеров ESP32\n* 🔹 Linux SDK для гибкой интеграции и разработки\n* 🔹 Нативная поддержка генерации кода через AI-агентов по репозиторию\n* 🔹 Простая авторизация и получение токенов для кастомных устройств\n💡 Почему это важно: Проект снижает порог входа в разработку IoT-железа. Теперь создавать физические устройства под управлением AI-агентов можно за считанные минуты без ручного написания всей низкоуровневой логики.\n\n🔗 Источник\n\n#AI #OpenSource #IoT #Hardware #ESP32 #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #iot #hardware #esp32 #devtools #backend #design #tools #для #muse #linux",
-      "title_en": "🚀 Muse Gadgets: open-source firmware for custom AI devices",
-      "content_en": "📌 TL;DR: Nat Friedman presented Muse Gadgets - open-source ESP32 firmware and Linux SDK for building your own hardware peripherals that integrate with the Muse ecosystem.\n\nThe project allows engineers and enthusiasts to create custom hardware gadgets that can work in conjunction with Muse. The architecture is built on the basis of ESP32 microcontrollers and Linux SDK, which gives full control over the hardware and opens up wide opportunities for prototyping smart devices.\n\nThe main feature of the project is its full readiness to work with modern coding agents. The developer just needs to obtain an API token on the official website and direct his AI assistant to the project repository to automatically generate code for a new peripheral device.\n\n* 🔹 Open-source firmware for ESP32 microcontrollers\n* 🔹 Linux SDK for flexible integration and development\n* 🔹 Native support for code generation through AI repository agents\n* 🔹 Easy authorization and receipt of tokens for custom devices\n💡 Why this is important: The project lowers the barrier to entry into the development of IoT hardware.\n\nNow you can create physical devices controlled by AI agents in a matter of minutes without manually writing all the low-level logic.\n\n🔗 Source\n\n#AI #OpenSource #IoT #Hardware #ESP32 #DevTools\n## Tags\n\n#telegram-import #live-sync #ai #opensource #iot #hardware #esp32 #devtools #backend #design #tools #для #muse #linux"
     },
     {
       "id": 3456,

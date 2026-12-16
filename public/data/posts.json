@@ -1,6 +1,109 @@
 {
   "posts": [
     {
+      "id": 3853,
+      "date": "2026-12-16T08:30:27.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-1...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3853,
+      "tags": [
+        "opensource",
+        "devtools",
+        "tools",
+        "atom",
+        "tree-sitter"
+      ],
+      "content": "⚡ Zed — быстрый редактор от авторов Atom и Tree-sitter\n\nКоманда zed-industries развивает на GitHub открытый редактор кода Zed, делая ставку на высокую производительность и мультиплеерную работу.\n\n• 🔹 Проект создают разработчики, стоявшие за редактором Atom и парсером Tree-sitter.\n• 🔹 Главная фишка — режим мультиплеера для совместного написания кода.\n• 🔹 Репозиторий активно развивается: в нём уже 2k issues и 825 pull requests.\n\nСтоит заглянуть в репо, если присматриваете быстрый open-source редактор для повседневных задач.\n\n🔗 Источник\n#OpenSource #DevTools\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-156Z-73bb5d4b.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-156Z-73bb5d4b.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #devtools #tools #atom #tree-sitter",
+      "title_en": "⚡ Zed - fast editor from the authors of Atom and Tree-sitter",
+      "content_en": "⚡ Zed - fast editor from the authors of Atom and Tree-sitter\n\nThe zed-industries team is developing the Zed open source code editor on GitHub, focusing on high performance and multiplayer functionality.\n\n• 🔹 The project is created by the developers behind the Atom editor and the Tree-sitter parser.\n• 🔹 The main feature is the multiplayer mode for writing code together.\n• 🔹 The repository is actively developing: it already has 2k issues and 825 pull requests.\n\nIt's worth checking out the repo if you're looking for a fast open-source editor for everyday tasks.\n\n🔗 Source\n#OpenSource #DevTools\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-156Z-73bb5d4b.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-156Z-73bb5d4b.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #devtools #tools #atom #tree-sitter"
+    },
+    {
+      "id": 3852,
+      "date": "2026-12-16T07:09:20.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-09-20-8...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3852,
+      "tags": [
+        "ai"
+      ],
+      "content": "📰 # Рой из трёх RTX 3090 с LLM без операционки и CUDA\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-09-20-878Z-b2f22842.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-09-20-878Z-b2f22842.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai",
+      "title_en": "📰 # A swarm of three RTX 3090 with LLM without OS and CUDA",
+      "content_en": "📰 # A swarm of three RTX 3090 with LLM without OS and CUDA\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-09-20-878Z-b2f22842.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-09-20-878Z-b2f22842.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai"
+    },
+    {
+      "id": 3851,
+      "date": "2026-12-16T07:08:55.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-56-6...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3851,
+      "tags": [
+        "ai",
+        "acid",
+        "astra",
+        "gpt-6"
+      ],
+      "content": "📰 Dark acid techno на 13 дорожек от GPT-6.3 Astra\n\nПользователь X без опыта в музыке собрал через GPT-6.3 Astra четырёхминутный трек «Blood Rave» (138 bpm, D minor). В отличие от Suno, модель не выдала сплошной аудиофайл, а написала и свела проект в Open Studio из 13 дорожек (Kick, Sub, 303, Acid, DarkPad и др.) от Intro до Drop 3 и Outro.\n\nАвтор лишь слушал микс и подсказывал, что поправить. Вместо «чёрного ящика» нейросеть отработала как саунд-продюсер с контролем партий.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-56-646Z-9df2de7c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-56-646Z-9df2de7c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #acid #astra #gpt-6",
+      "title_en": "📰 Dark acid techno on 13 tracks from GPT-6.3 Astra",
+      "content_en": "📰 Dark acid techno on 13 tracks from GPT-6.3 Astra\n\nUser X, with no experience in music, compiled a four-minute track “Blood Rave” (138 bpm, D minor) using GPT-6.3 Astra. Unlike Suno, the model did not produce a continuous audio file, but wrote and mixed a project in Open Studio consisting of 13 tracks (Kick, Sub, 303, Acid, DarkPad, etc.) from Intro to Drop 3 and Outro.\n\nThe author just listened to the mix and suggested what to fix. Instead of a “black box,” the neural network worked as a sound producer with party control.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-56-646Z-9df2de7c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-56-646Z-9df2de7c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #acid #astra #gpt-6"
+    },
+    {
+      "id": 3850,
+      "date": "2026-12-16T07:08:44.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-45-3...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3850,
+      "tags": [
+        "unrealengine",
+        "ai",
+        "3d",
+        "engine",
+        "unreal"
+      ],
+      "content": "📰 Квартира Декарда в Unreal Engine 5.9 по 528 кадрам\n\nАвтор @echtzeittokyo воссоздал квартиру из Blade Runner по кадрам без чертежей: Astra 6.3 посчитала настенные блоки (по 40,6 см) на 528 фреймах, восстановила позиции кинокамер и собрала геометрию в Blender через MCP.\n\nВесь реквизит (961 объект) — от машины Esper до посуды и фото на рояле — дорисовали в Seedream, перевели в 3D через Tripo (для монитора использовали Seedance) и свели с реалтайм-светом и дождём в Unreal Engine 5.9.\n\n🔗 Источник\n#UnrealEngine #AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-45-339Z-61d6dd0a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-45-339Z-61d6dd0a.jpg\n\n## Tags\n\n#telegram-import #live-sync #unrealengine #ai #3d #engine #unreal",
+      "title_en": "📰 Deckard's apartment in Unreal Engine 5.9 at 528 frames",
+      "content_en": "📰 Deckard's apartment in Unreal Engine 5.9 at 528 frames\n\nThe author @echtzeittokyo recreated the apartment from Blade Runner from frames without drawings: Astra 6.3 counted wall blocks (40.6 cm each) on 528 frames, restored the positions of the movie cameras and assembled the geometry in Blender via MCP.\n\nAll the props (961 objects) - from the Esper car to the dishes and photos on the piano - were completed in Seedream, converted to 3D via Tripo (Seedance was used for the monitor) and combined with real-time light and rain in Unreal Engine 5.9.\n\n🔗 Source\n#UnrealEngine #AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-45-339Z-61d6dd0a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-45-339Z-61d6dd0a.jpg\n\n## Tags\n\n#telegram-import #live-sync #unrealengine #ai #3d #engine #unreal"
+    },
+    {
+      "id": 3849,
+      "date": "2026-12-16T07:08:28.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-30-1...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3849,
+      "tags": [
+        "ai",
+        "google",
+        "lyria"
+      ],
+      "content": "⚡ Lyria 4 — редактирование треков от Google\n\nGoogle показала Lyria 4 — аналог Nano Banana для аудио. Модель понимает структуру композиции и правит отдельные куски без перегенерации всего трека.\n\nЧто показали в демо:\n\n• 🔹 Extend a track — дописывает продолжение с нужной секунды.\n• 🔹 Genre swap — меняет жанр на лету (UK Garage, R&B, Island Pop).\n• 🔹 Lyric translation — переводит и перепевает вокал (французский, испанский, немецкий и др.).\n\nПолезно для быстрых тестов аранжировок, но доступ привязан к подписке и региону.\n\n🔗 Источник\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-30-166Z-e9209dd4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-30-166Z-e9209dd4.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #google #lyria",
+      "title_en": "⚡ Lyria 4 - editing tracks from Google",
+      "content_en": "⚡ Lyria 4 - editing tracks from Google\n\nGoogle showed Lyria 4 - an analogue of Nano Banana for audio. The model understands the structure of the composition and edits individual pieces without regenerating the entire track.\n\nWhat was shown in the demo:\n\n• 🔹 Extend a track - adds a continuation from the required second.\n• 🔹 Genre swap - changes genre on the fly (UK Garage, R&B, Island Pop).\n• 🔹 Lyric translation - translates and re-sings vocals (French, Spanish, German, etc.).\n\nUseful for quick tests of arrangements, but access is limited to subscription and region.\n\n🔗 Source\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-30-166Z-e9209dd4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T07-08-30-166Z-e9209dd4.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #google #lyria"
+    },
+    {
+      "id": 3848,
+      "date": "2026-12-15T20:25:54.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-15T20-25-54-4...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3848,
+      "tags": [
+        "ai",
+        "audioengineering",
+        "abletonlive",
+        "mcp",
+        "pythondsp",
+        "sounddesign",
+        "design"
+      ],
+      "content": "📰 ИИ как аудиоинженер: собираем три клубных микса от Python DSP до Ableton Live 12 через MCP\n\nБольшинство экспериментов с нейросетями в музыке сводятся к генерации трека по текстовому промпту. Но что, если использовать ИИ не как «генератор музыки», а как полноценного аудиоинженера и саунд-дизайнера? На примере 3-минутного лайв-джема g t w y — haven't come up with yet (первого из 19 треков новой сессии) мы проверили, насколько далеко можно зайти в гибридной связке из программного DSP и живой DAW.\n\n👉 Читать полностью в Instant View ⚡️\n\n#AI #AudioEngineering #AbletonLive #MCP #PythonDSP #SoundDesign\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-15T20-25-54-485Z-e6df7984.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-15T20-25-54-485Z-e6df7984.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #audioengineering #abletonlive #mcp #pythondsp #sounddesign #design",
+      "title_en": "📰 AI as an audio engineer: putting together three club mixes from Python DSP to Ableton Live 12 via MCP",
+      "content_en": "📰 AI as an audio engineer: putting together three club mixes from Python DSP to Ableton Live 12 via MCP\n\nMost experiments with neural networks in music come down to generating a track based on a text prompt. But what if we use AI not as a “music generator”, but as a full-fledged audio engineer and sound designer? Using the example of the 3-minute live jam g t w y - haven't come up with yet (the first of 19 tracks of the new session), we tested how far you can go in a hybrid combination of software DSP and live DAW.\n\n👉 Read in full in Instant View ⚡️\n\n#AI #AudioEngineering #AbletonLive #MCP #PythonDSP #SoundDesign\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-15T20-25-54-485Z-e6df7984.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-15T20-25-54-485Z-e6df7984.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #audioengineering #abletonlive #mcp #pythondsp #sounddesign #design"
+    },
+    {
       "id": 3847,
       "date": "2026-12-14T20:18:38.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-14T20-18-38-3...",
@@ -5699,120 +5802,6 @@
       "content": "📰 M-VAVE FM-1: как дешёвый синтезатор превратился в платформу\n\nКажется, вокруг M-VAVE FM-1 сейчас происходит один из самых интересных hardware-хаков. Ещё недавно это был просто очень дешёвый компактный FM-синтезатор примерно за €60–70 — маленький 12-голосный инструмент с DX7-подобной FM-архитектурой. А теперь за считанные дни вокруг него начала формироваться целая экосистема кастомных прошивок.\n\n👉 Читать полностью в Instant View ⚡️\n\n#Hardware #Synthesizer #MusicTech #OpenSource #Groovebox #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #synthesizer #musictech #opensource #groovebox #devtools #tools #fm-1 #m-vave #вокруг",
       "title_en": "📰 M-VAVE FM-1: how a cheap synthesizer turned into a platform",
       "content_en": "📰 M-VAVE FM-1: how a cheap synthesizer turned into a platform\n\nIt seems that one of the most interesting hardware hacks is currently happening around the M-VAVE FM-1. Until recently, it was just a very cheap compact FM synthesizer for about €60–70 - a small 12-voice instrument with a DX7-like FM architecture. And now, in a matter of days, a whole ecosystem of custom firmware began to form around it.\n\n👉 Read in full in Instant View ⚡️\n\n#Hardware #Synthesizer #MusicTech #OpenSource #Groovebox #DevTools\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #synthesizer #musictech #opensource #groovebox #devtools #tools #fm-1 #m-vave #вокруг"
-    },
-    {
-      "id": 3549,
-      "date": "2026-10-05T01:53:49.000Z",
-      "title": "🤖 Новый курс от Google: архитектура AI-агентных систем",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3549,
-      "tags": [
-        "ai",
-        "googlecloud",
-        "agents",
-        "machinelearning",
-        "devtools",
-        "llm",
-        "learning",
-        "tools",
-        "google"
-      ],
-      "content": "📌 TL;DR: Практический курс от Google Cloud по проектированию масштабируемых и безопасных AI-агентов для production.\n\nGoogle Cloud Tech анонсировали образовательную программу, которая поможет разработчикам перейти от простых чат-ботов к сложным автономным системам. Обучение сосредоточено на создании надежной инфраструктуры под реальные бизнес-задачи.\n\nКурс охватывает ключевые аспекты современной разработки на базе LLM. Особое внимание уделяется предсказуемости поведения моделей и изоляции окружения для безопасного выполнения кода.\n\n• 🔹 Проектирование иерархических деревьев агентов\n• 🔹 Создание детерминированных workflow-агентов\n• 🔹 Выбор оптимальной среды хостинга для продакшена\n• 🔹 Обеспечение безопасности и масштабируемости систем\n\n💡 Почему это важно: Переход от экспериментов к продакшену в сфере AI упирается в архитектуру и безопасность. Этот курс дает четкий фреймворк для построения надежных агентных систем.\n\n🔗 Источник\n\n#AI #GoogleCloud #Agents #MachineLearning #DevTools #LLM\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecloud #agents #machinelearning #devtools #llm #learning #tools #для #курс #google",
-      "title_en": "🤖 New course from Google: architecture of AI agent systems",
-      "content_en": "📌 TL;DR: Practical course from Google Cloud on designing scalable and secure AI agents for production.\n\nGoogle Cloud Tech has announced an educational program that will help developers move from simple chatbots to complex autonomous systems. Training is focused on creating a reliable infrastructure for real business problems.\n\nThe course covers key aspects of modern LLM development. Particular attention is paid to predictable behavior of models and isolation of the environment for safe code execution.\n\n• 🔹 Designing hierarchical agent trees\n• 🔹 Creation of deterministic workflow agents\n• 🔹 Selecting the optimal hosting environment for production\n• 🔹 Ensuring security and scalability of systems\n\n💡 Why this is important: The transition from experimentation to production in the field of AI comes down to architecture and security. This course provides a clear framework for building robust agent systems.\n\n🔗 Source\n\n#AI #GoogleCloud #Agents #MachineLearning #DevTools #LLM\n## Tags\n\n#telegram-import #live-sync #ai #googlecloud #agents #machinelearning #devtools #llm #learning #tools #для #курс #google"
-    },
-    {
-      "id": 3548,
-      "date": "2026-10-05T01:50:35.000Z",
-      "title": "🎹 Кастомная прошивка превращает M-VAVE FM-1 в полноценный грувбокс",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3548,
-      "tags": [
-        "audiotech",
-        "musicproduction",
-        "hardware",
-        "synthesizers",
-        "opensource",
-        "gadgets",
-        "fm-1",
-        "m-vave"
-      ],
-      "content": "📌 TL;DR: Доступна платная версия кастомного ПО стоимостью $29, которая добавляет в компактное MIDI-устройство поддержку FM, виртуал-аналогового синтеза и драм-машины.\n\nРазработчики выпустили мажорное обновление для аппаратного контроллера M-VAVE FM-1. Платная версия прошивки за $29 кардинально меняет возможности девайса, превращая его в автономный 8-трековый инструмент для создания музыки «на лету».\n\nПроект получил полностью переработанный интерфейс с улучшенной графикой и логикой управления. Пользователям стали доступны несколько типов синтеза звука, встроенные секвенсоры и гибкая работа с драм-партиями без необходимости постоянного подключения к компьютеру.\n\n• 🔹 Поддержка до 8 независимых музыкальных треков\n• 🔹 Встроенные FM- и виртуал-аналоговые звуковые движки\n• 🔹 Отдельные модули для генерации ударных\n• 🔹 Переработанный графический интерфейс и оптимизированная навигация\n\n💡 Почему это важно: Бюджетные аппаратные контроллеры получают вторую жизнь благодаря энтузиастам. За небольшие деньги музыканты и продюсеры обретают полноценный походный инструмент для набросков и полноценных живых выступлений.\n\n🔗 Источник\n\n#AudioTech #MusicProduction #Hardware #Synthesizers #OpenSource #Gadgets\n\n## Tags\n\n#telegram-import #live-sync #audiotech #musicproduction #hardware #synthesizers #opensource #gadgets #для #fm-1 #m-vave",
-      "title_en": "🎹 Custom firmware turns M-VAVE FM-1 into a full-fledged groovebox",
-      "content_en": "📌 TL;DR: A paid version of the custom software is available for $29, which adds FM, virtual analog synthesis and drum machine support to the compact MIDI device.\n\nThe developers have released a major update for the M-VAVE FM-1 hardware controller. The paid version of the firmware for $29 radically changes the capabilities of the device, turning it into a standalone 8-track instrument for creating music on the fly.\n\nThe project received a completely redesigned interface with improved graphics and control logic. Users now have access to several types of sound synthesis, built-in sequencers and flexible work with drum parts without the need to constantly connect to a computer.\n\n• 🔹 Supports up to 8 independent music tracks\n• 🔹 Built-in FM and virtual analogue sound engines\n• 🔹 Separate modules for generating drums\n• 🔹 Redesigned graphical interface and optimized navigation\n\n💡 Why it matters: Budget hardware controllers are getting a second life thanks to enthusiasts. For little money, musicians and producers get a full-fledged traveling instrument for sketches and full-fledged live performances.\n\n🔗 Source\n\n#AudioTech #MusicProduction #Hardware #Synthesizers #OpenSource #Gadgets\n## Tags\n\n#telegram-import #live-sync #audiotech #musicproduction #hardware #synthesizers #opensource #gadgets #для #fm-1 #m-vave"
-    },
-    {
-      "id": 3547,
-      "date": "2026-10-05T01:42:06.000Z",
-      "title": "🎹 3dSam SLOOP: новая прошивка для M-VAVE FM-1",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3547,
-      "tags": [
-        "3d",
-        "fm-1"
-      ],
-      "content": "📌 TL;DR: Энтузиаст создал кастомную прошивку, превращающую бюджетный MIDI-контроллер в полноценный 4-трековый грувбокс.\n\nПроект 3dSam SLOOP меняет сценарий использования популярного бюджетного устройства M-VAVE FM-1. Новое системное ПО добавляет в устройство функции автономной музыкальной станции, позволяя создавать полноценные композиции без постоянного подключения к компьютеру.\n\nТакой апгрейд открывает интересные возможности для мобильных музыкантов и любителей живых выступлений. Устройство получает новые инструменты для работы с паттернами и секвенциями, расширяя стандартный функционал аппаратного контроллера до уровня полноценного творческого инструмента.\n\n* 🔹 4-трековый секвенсор для создания полноценных аранжировок\n* 🔹 Автономная работа без привязки к DAW\n* 🔹 Открытый исходный код и простота установки\n* 🔹 Сохранение базовых функций MIDI-контроллера\n💡 Почему это важно: Проект отлично демонстрирует силу open-source подхода, когда сообщество разработчиков и музыкантов способно вдвое увеличить ценность доступного\n\n## Tags\n\n#telegram-import #live-sync #3d #для #4-трековый #fm-1",
-      "title_en": "🎹 3dSam SLOOP: new firmware for M-VAVE FM-1",
-      "content_en": "📌 TL;DR: An enthusiast has created a custom firmware that turns a budget MIDI controller into a full-fledged 4-track groovebox.\n\nThe 3dSam SLOOP project changes the use case for the popular budget device M-VAVE FM-1. The new system software adds the functions of a stand-alone music station to the device, allowing you to create full-fledged compositions without a constant connection to a computer.\n\nThis upgrade opens up interesting opportunities for mobile musicians and live performance enthusiasts. The device receives new tools for working with patterns and sequences, expanding the standard functionality of the hardware controller to the level of a full-fledged creative tool.\n\n* 🔹 4-track sequencer for creating full-fledged arrangements\n* 🔹 Autonomous operation without connection to a DAW\n* 🔹 Open source and easy to install\n* 🔹 Preservation of basic MIDI controller functions\n💡 Why this is important: The project perfectly demonstrates the power of the open-source approach, when a community of developers and musicians is able to double the value of the available\n## Tags\n\n#telegram-import #live-sync #3d #для #4-трековый #fm-1"
-    },
-    {
-      "id": 3546,
-      "date": "2026-10-05T01:42:05.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-05T01-42-08-3...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3546,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T01-42-08-352Z-64675d7e.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T01-42-08-352Z-64675d7e.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T01-42-08-352Z-64675d7e.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T01-42-08-352Z-64675d7e.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3545,
-      "date": "2026-10-03T16:48:31.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-03T16-49-54-7...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3545,
-      "tags": [
-        "ai",
-        "grok",
-        "spacexai",
-        "machinelearning",
-        "technews",
-        "learning",
-        "ramp",
-        "router"
-      ],
-      "content": "🚀 Релиз Grok 4.7 в Ramp Router\n\n📌 TL;DR: Новая версия модели Grok 4.7 стала доступна в Ramp Router со скидкой 50% до 6 октября.\n\nКомпания SpaceXAI объявила о запуске Grok 4.7 на платформе Ramp Router. Пользователи могут опробовать обновленную модель с существенной скидкой, которая действует ограниченное время.\n\nОбновление приносит улучшенную производительность и новые возможности для интеграции в различные рабочие процессы, что делает инструмент еще более привлекательным для разработчиков и исследователей.\n\n💡 Почему это важно: Скидка на новые версии передовых моделей позволяет разработчикам тестировать передовые AI-решения с меньшими затратами.\n\n🔗 Источник\n\n#AI #Grok #SpaceXAI #MachineLearning #TechNews\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-03T16-49-54-701Z-24ede284.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-03T16-49-54-701Z-24ede284.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #spacexai #machinelearning #technews #learning #ramp #router #для",
-      "title_en": "🚀 Release of Grok 4.7 in Ramp Router",
-      "content_en": "🚀 Release of Grok 4.7 in Ramp Router\n\n📌 TL;DR: The new version of the Grok 4.7 model has become available in Ramp Router with a 50% discount until October 6th.\n\nSpaceXAI announced the launch of Grok 4.7 on the Ramp Router platform. Users can try out the updated model with a significant discount that is valid for a limited time.\n\nThe update brings improved performance and new capabilities for integration into various workflows, making the tool even more attractive to developers and researchers.\n\n💡 Why it's important: Discounts on new versions of cutting-edge models allow developers to test cutting-edge AI solutions at a lower cost.\n\n🔗 Source\n\n#AI #Grok #SpaceXAI #MachineLearning #TechNews\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-03T16-49-54-701Z-24ede284.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-03T16-49-54-701Z-24ede284.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #spacexai #machinelearning #technews #learning #ramp #router #для"
-    },
-    {
-      "id": 3544,
-      "date": "2026-10-03T16:48:10.000Z",
-      "title": "🚀 Официальный TypeScript SDK от xAI",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3544,
-      "tags": [
-        "xai",
-        "grok",
-        "typescript",
-        "sdk",
-        "webdev",
-        "ai",
-        "devtools",
-        "frontend",
-        "backend",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Команда xAI выпустила экспериментальный TypeScript SDK для работы с моделями Grok и серверными инструментами.\n\nxAI представила официальный TypeScript SDK для разработчиков, объединяющий работу с текстом, голосом, изображениями и видео в рамках одной библиотеки. Пакет уже доступен для установки через npm.\n\nГлавная особенность SDK заключается во встроенной поддержке серверных инструментов xAI. Разработчики получают доступ к поиску в реальном времени по платформе X, веб-поиску, выполнению кода и удаленным MCP-модулям «из коробки» без необходимости настраивать сложные прокси или сторонние интеграции.\n\n• 🔹 Единый интерфейс для текста, голоса, картинок и видео\n• 🔹 Поддержка актуальных моделей Grok\n• 🔹 Встроенный поиск по данным соцсети X в реальном времени\n• 🔹 Инструменты веб-поиска и безопасного выполнения кода\n• 🔹 Поддержка удаленного MCP (Model Context Protocol)\n\n💡 Почему это важно: Релиз упрощает создание комплексных ИИ-агентов на TypeScript с доступом к актуальному вебу и данным соцсети X без ручной обвязки API.\n\n🔗 Источник\n\n#xAI #Grok #TypeScript #SDK #WebDev #AI #DevTools\n\n## Tags\n\n#telegram-import #live-sync #xai #grok #typescript #sdk #webdev #ai #devtools #frontend #backend #tools #для #без #видео",
-      "title_en": "🚀 Official TypeScript SDK from xAI",
-      "content_en": "📌 TL;DR: The xAI team has released an experimental TypeScript SDK for working with Grok models and server tools.\n\nxAI has introduced the official TypeScript SDK for developers, combining work with text, voice, images and video within one library. The package is already available for installation via npm.\n\nThe main feature of the SDK is the built-in support for xAI server tools. Developers get access to real-time platform X search, web search, code execution, and remote MCP modules out of the box without the need to set up complex proxies or third-party integrations.\n\n• 🔹 Unified interface for text, voice, pictures and video\n• 🔹 Support for current Grok models\n• 🔹 Built-in search according to social network data X in real time\n• 🔹 Web search and secure code execution tools\n• 🔹 Support for remote MCP (Model Context Protocol)\n\n💡 Why this is important: The release simplifies the creation of complex AI agents in TypeScript with access to the current web and data from the social network X without manual API binding.\n\n🔗 Source\n\n#xAI #Grok #TypeScript #SDK #WebDev #AI #DevTools\n## Tags\n\n#telegram-import #live-sync #xai #grok #typescript #sdk #webdev #ai #devtools #frontend #backend #tools #для #без #видео"
     },
     {
       "id": 3456,

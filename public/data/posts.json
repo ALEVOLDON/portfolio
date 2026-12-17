@@ -1,6 +1,94 @@
 {
   "posts": [
     {
+      "id": 3858,
+      "date": "2026-12-16T23:30:35.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-30-34-6...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3858,
+      "tags": [
+        "scifi",
+        "appletv"
+      ],
+      "content": "📰 Extrapolations: 8 историй о технологиях и климате\n\nАнтология Apple TV охватывает 33 года — с 2037 по 2066-й. В центре сюжета — технологии и быт будущего: в 2059-м герой Эдварда Нортона ищет подвох в беспилотном самолёте на солнечных батареях, в 2066-м Джемма Чан сталкивается с арендой искусственных партнёров, а в 2046-м биолог пытается связаться с китом.\n\nВ ролях также Мерил Стрип, Кит Харингтон и Сиенна Миллер. Приземлённый sci-fi 2023 года на вечер для любителей Black Mirror.\n\n🔗 Источник\n#SciFi #AppleTV\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-30-34-696Z-a65213eb.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-30-34-696Z-a65213eb.jpg\n\n## Tags\n\n#telegram-import #live-sync #scifi #appletv",
+      "title_en": "📰 Extrapolations: 8 stories about technology and climate",
+      "content_en": "📰 Extrapolations: 8 stories about technology and climate\n\nThe Apple TV anthology spans 33 years, from 2037 to 2066. The plot centers on the technology and everyday life of the future: in 2059, Edward Norton's hero is looking for a catch in a solar-powered unmanned aircraft, in 2066, Gemma Chan is faced with leasing artificial partners, and in 2046, a biologist is trying to contact a whale.\n\nAlso starring Meryl Streep, Kit Harington and Sienna Miller. Down-to-earth 2023 sci-fi for an evening for Black Mirror fans.\n\n🔗 Source\n#SciFi #AppleTV\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-30-34-696Z-a65213eb.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-30-34-696Z-a65213eb.jpg\n\n## Tags\n\n#telegram-import #live-sync #scifi #appletv"
+    },
+    {
+      "id": 3857,
+      "date": "2026-12-16T23:01:44.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-01-44-1...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3857,
+      "tags": [
+        "ai",
+        "opensource",
+        "backend",
+        "3d",
+        "flow",
+        "google"
+      ],
+      "content": "⚡ Craft Flow: Google Flow в Antigravity\n\nOpen-source плагин (MIT) для Antigravity переносит генерацию графики, видео и звука прямо в сайдбар редактора. Ассеты сразу сохраняются в проект.\n\n• 🔹 Стек: Veo 3.1 GA, Lyria 4, Omni 1.2 Flash, Editable SVG и 4-Layer RGBA + 3D.\n• 🔹 Доступ: кредиты Google Flow, Gemini API Key или Vertex AI.\n• 🔹 Надёжность: показ цены до запуска, 30 мин на дозагрузку и 7 дней на возврат файла без повторной оплаты.\n\nГодно для быстрой сборки ассетов прямо в репозитории без браузера.\n\n🔗 Источник\n#AI #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-01-44-182Z-80372b8c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-01-44-182Z-80372b8c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #backend #3d #flow #google",
+      "title_en": "⚡ Craft Flow: Google Flow in Antigravity",
+      "content_en": "⚡ Craft Flow: Google Flow in Antigravity\n\nThe open-source plugin (MIT) for Antigravity transfers the generation of graphics, video and sound directly to the editor's sidebar. Assets are immediately saved to the project.\n\n• 🔹 Stack: Veo 3.1 GA, Lyria 4, Omni 1.2 Flash, Editable SVG and 4-Layer RGBA + 3D.\n• 🔹 Access: Google Flow credits, Gemini API Key or Vertex AI.\n• 🔹 Reliability: price display before launch, 30 minutes for additional download and 7 days to return the file without re-payment.\n\nSuitable for quickly building assets directly in the repository without a browser.\n\n🔗 Source\n#AI #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-01-44-182Z-80372b8c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T23-01-44-182Z-80372b8c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #backend #3d #flow #google"
+    },
+    {
+      "id": 3856,
+      "date": "2026-12-16T22:49:56.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T22-49-55-9...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3856,
+      "tags": [
+        "ai",
+        "chrome",
+        "design",
+        "skill",
+        "skills"
+      ],
+      "content": "⚡ Agent Skills в Gemini для Chrome 157\n\nВ Chrome 157 раскатывают агентские скиллы: повторяющиеся задачи в браузере упаковываются в файл SKILL.md со справочниками и запускаются в один шаг.\n\n• 🔹 Генерация release notes из закрытых задач и аудит UI по чек-листам\n• 🔹 Сводка из нескольких вкладок в бриф или таблицу (summarize-as-table)\n• 🔹 Импорт готовых SKILL.md из других инструментов на chrome://skills\n\nСтандартный SKILL.md избавляет от переписывания промптов под браузер, но раскатка в Chrome 157 пока постепенная.\n\n🔗 Источник\n#AI #Chrome\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T22-49-55-900Z-c8be01c2.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T22-49-55-900Z-c8be01c2.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #chrome #design #skill #skills",
+      "title_en": "⚡ Agent Skills in Gemini for Chrome 157",
+      "content_en": "⚡ Agent Skills in Gemini for Chrome 157\n\nIn Chrome 157, agent skills are being rolled out: repetitive tasks in the browser are packaged into a SKILL.md file with reference books and launched in one step.\n\n• 🔹 Generation of release notes from closed tasks and UI audit using checklists\n• 🔹 Summary from several tabs into a brief or table (summarize-as-table)\n• 🔹 Import ready-made SKILL.md from other tools to chrome://skills\n\nStandard SKILL.md eliminates the need to rewrite prompts for the browser, but the rollout in Chrome 157 is still gradual.\n\n🔗 Source\n#AI #Chrome\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T22-49-55-900Z-c8be01c2.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T22-49-55-900Z-c8be01c2.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #chrome #design #skill #skills"
+    },
+    {
+      "id": 3855,
+      "date": "2026-12-16T20:08:12.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T20-08-12-0...",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3855,
+      "tags": [
+        "ai",
+        "cybersecurity",
+        "security",
+        "gemini"
+      ],
+      "content": "📰 Google представила Gemini Titanium для киберзащиты\n\nКомпания анонсировала специализированную ИИ-модель Gemini Titanium, заточенную под задачи киберзащиты. Конкретных бенчмарков и деталей архитектуры в коротком анонсе пока не привели.\n\nВ публичный доступ модель не выкладывают — она открыта только одобренным партнёрам через Fairwind Beacon, новый уровень программы Fairwind с дополнительной проверкой и строгим контролем безопасности.\n\n🔗 Источник\n#AI #CyberSecurity\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T20-08-12-089Z-e9bce251.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T20-08-12-089Z-e9bce251.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #cybersecurity #security #gemini",
+      "title_en": "📰 Google introduced Gemini Titanium for cyber protection",
+      "content_en": "📰 Google introduced Gemini Titanium for cyber protection\n\nThe company announced a specialized AI model, Gemini Titanium, tailored for cyber defense tasks. Specific benchmarks and architectural details have not yet been provided in the short announcement.\n\nThe model is not made publicly available - it is open only to approved partners through Fairwind Beacon, a new level of the Fairwind program with additional verification and strict security controls.\n\n🔗 Source\n#AI #CyberSecurity\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-16T20-08-12-089Z-e9bce251.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-16T20-08-12-089Z-e9bce251.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #cybersecurity #security #gemini"
+    },
+    {
+      "id": 3854,
+      "date": "2026-12-16T20:07:48.000Z",
+      "title": "📰 Astra vs Fable: Звезда Смерти на чистом C++",
+      "channel": "Telegram Channel",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3854,
+      "tags": [
+        "ai",
+        "3d",
+        "backend",
+        "astra",
+        "fable",
+        "c"
+      ],
+      "content": "Автор Intelligence Bench дал GPT-6.3 Astra и Claude Fable 5.2 по 20 часов, карту NVIDIA RTX PRO 6000 ($15 000) и пару ревью. Нужно было без Blender и движков написать на C++ двухминутный 4K-ролик со Звездой Смерти, плюс свести саундтрек из OSS-библиотек и синтеза.\n\nAstra взяла CUDA с NVIDIA OptiX и выдала почти киношный свет и масштаб за $213 по API (378M токенов). Fable 5.2 написала рейтрейсер сама, но сцена вышла проще, с резкой подгрузкой деталей на лету и втрое дороже — $640 (1.23B токенов).\n\n🔗 Источник\n#AI #3D\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #ai #3d #backend #astra #fable #c",
+      "title_en": "📰 Astra vs Fable: Death Star in pure C++",
+      "content_en": "The Intelligence Bench author gave GPT-6.3 Astra and Claude Fable 5.2 20 hours each, an NVIDIA RTX PRO 6000 card ($15,000) and a couple of reviews. It was necessary to write a two-minute 4K video with the Death Star in C++ without Blender and engines, plus mix the soundtrack from OSS libraries and synthesis.\n\nAstra took CUDA with NVIDIA OptiX and produced almost cinematic light and scale for $213 API (378M tokens). Fable 5.2 wrote the ray tracer itself, but the scene turned out to be simpler, with sharp loading of details on the fly and three times more expensive - $640 (1.23B tokens).\n\n🔗 Source\n#AI #3D\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #ai #3d #backend #astra #fable #c"
+    },
+    {
       "id": 3853,
       "date": "2026-12-16T08:30:27.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-16T08-30-28-1...",
@@ -5708,100 +5796,6 @@
       "content": "📌 TL;DR: Banana Pi анонсировала производительную плату BPI-AIM7 для локального запуска Edge AI и робототехники.\n\nКомпания Banana Pi представила одноплатный компьютер BPI-AIM7, ориентированный на задачи периферийных вычислений и искусственного интеллекта. Новинка построена на базе популярного и мощного процессора Rockchip RK3588, который уже зарекомендовал себя в разнообразных встраиваемых системах.\n\nПлата предлагает гибкие конфигурации памяти и аппаратное ускорение для работы с нейросетями прямо на устройстве. Это делает её отличным кандидатом для создания умных камер, автономных роботов и локальных систем автоматизации без привязки к облачным серверам.\n\n* 🔹 Процессор: Rockchip RK3588\n* 🔹 NPU (нейропроцессор): производительность до 6 TOPS\n* 🔹 Оперативная память: от 8 до 32 ГБ RAM\n* 🔹 Накопитель: от 8 до 128 ГБ eMMC\n💡 Почему это важно: Устройства формата Edge AI позволяют обрабатывать данные локально, обеспечивая минимальные задержки и высокую конфиденциальность для проектов в области интернета вещей.\n\n🔗 Источник\n\n#AI #EdgeAI #BananaPi #Rockchip #Hardware #OpenSource #IoT\n\n## Tags\n\n#telegram-import #live-sync #ai #edgeai #bananapi #rockchip #hardware #opensource #iot #backend #для #banana #bpi-aim7",
       "title_en": "🧩 Banana Pi BPI-AIM7: new single-board with NPU based on Rockchip RK3588",
       "content_en": "📌 TL;DR: Banana Pi has announced the BPI-AIM7 performance board for running Edge AI and robotics locally.\n\nBanana Pi introduced the BPI-AIM7 single-board computer, focused on edge computing and artificial intelligence tasks. The new product is built on the basis of the popular and powerful Rockchip RK3588 processor, which has already proven itself in a variety of embedded systems.\n\nThe board offers flexible memory configurations and hardware acceleration for working with neural networks directly on the device. This makes it an excellent candidate for creating smart cameras, autonomous robots and local automation systems without being tied to cloud servers.\n\n* 🔹 Processor: Rockchip RK3588\n* 🔹 NPU (neural processor): performance up to 6 TOPS\n* 🔹 RAM: from 8 to 32 GB RAM\n* 🔹 Storage: 8 to 128 GB eMMC\n💡 Why this is important: Edge AI devices allow data to be processed locally, providing minimal latency and high privacy for Internet of Things projects.\n\n🔗 Source\n\n#AI #EdgeAI #BananaPi #Rockchip #Hardware #OpenSource #IoT\n## Tags\n\n#telegram-import #live-sync #ai #edgeai #bananapi #rockchip #hardware #opensource #iot #backend #для #banana #bpi-aim7"
-    },
-    {
-      "id": 3553,
-      "date": "2026-10-05T21:13:06.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-05T21-13-06-8...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3553,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T21-13-06-886Z-e043b928.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T21-13-06-886Z-e043b928.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T21-13-06-886Z-e043b928.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T21-13-06-886Z-e043b928.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3554,
-      "date": "2026-10-05T21:13:06.000Z",
-      "title": "🚀 Поддержка моделей Reflection AI в Ollama",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3554,
-      "tags": [
-        "ollama",
-        "opensource",
-        "ai",
-        "llm",
-        "devtools",
-        "machinelearning",
-        "backend",
-        "learning",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Популярный локальный рантайм Ollama объявил о добавлении новых открытых моделей от Reflection AI.\n\nРазработчики продолжают расширять экосистему доступных инструментов для локального запуска искусственного интеллекта. Интеграция новых американских моделей открывает свежие возможности для инженеров и исследователей, предпочитающих запускать передовые языковые модели на собственном железе.\n\nЭто обновление делает работу с локальными решениями еще более гибкой, позволяя тестировать различные архитектуры без привязки к облачным API.\n\n• 🔹 Нативный запуск моделей Reflection AI\n• 🔹 Полная совместимость с экосистемой Ollama\n• 🔹 Удобное управление через привычный CLI\n\n💡 Почему это важно: Локальный запуск новых открытых моделей гарантирует полную конфиденциальность данных и позволяет разработчикам экспериментировать с передовыми архитектурами без дополнительных затрат на облачную инфраструктуру.\n\n🔗 Источник\n\n#Ollama #OpenSource #AI #LLM #DevTools #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #ollama #opensource #ai #llm #devtools #machinelearning #backend #learning #tools #моделей #новых #без",
-      "title_en": "🚀 Support for Reflection AI models in Ollama",
-      "content_en": "📌 TL;DR: Popular local runtime Ollama has announced the addition of new open models from Reflection AI.\n\nDevelopers continue to expand the ecosystem of available tools for running artificial intelligence locally. The integration of new American models opens up fresh opportunities for engineers and researchers who prefer to run advanced language models on their own hardware.\n\nThis update makes working with on-premises solutions even more flexible, allowing you to test different architectures without being tied to cloud APIs.\n\n• 🔹 Native launch of Reflection AI models\n• 🔹 Fully compatible with the Ollama ecosystem\n• 🔹 Convenient control via the familiar CLI\n\n💡 Why it matters: Running new open models locally ensures complete data privacy and allows developers to experiment with cutting-edge architectures without the added cost of cloud infrastructure.\n\n🔗 Source\n\n#Ollama #OpenSource #AI #LLM #DevTools #MachineLearning\n## Tags\n\n#telegram-import #live-sync #ollama #opensource #ai #llm #devtools #machinelearning #backend #learning #tools #моделей #новых #без"
-    },
-    {
-      "id": 3552,
-      "date": "2026-10-05T21:03:41.000Z",
-      "title": "🎮 Genex: десктопное приложение для создания игр с помощью ИИ",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3552,
-      "tags": [
-        "ai",
-        "opensource",
-        "gamedev",
-        "devtools",
-        "threejs",
-        "blender",
-        "backend",
-        "3d",
-        "tools",
-        "chatgpt"
-      ],
-      "content": "📌 TL;DR: Open-source инструмент для разработки игр, объединяющий локальные языковые модели, облачные API и пайплайны генерации 3D-графики.\n\nРазработка игр всегда требовала пересечения множества дисциплин от программирования до 3D-моделирования. Проект Genex предлагает десктопное приложение, которое берет на себя значительную часть рутины, позволяя собирать прототипы и полноценные проекты с помощью ИИ-агентов прямо на вашем компьютере.\n\nПлатформа поддерживает работу как с локальными моделям, так и с подписками на популярные инструменты вроде Claude Code или ChatGPT. Архитектура включает самообучающийся комплекс для геймдева и интеграцию со стеком веб-технологий и профильного софта.\n\n• 🔹 Полный Open-source с лицензией MIT\n• 🔹 Поддержка локальных LLM и облачных решений (Claude Code, ChatGPT)\n• 🔹 Встроенный самообучающийся контур для задач геймдева\n• 🔹 Связка с Three.js, Blender и генераторами вроде Meshy\n• 🔹 Анонс плагинов для Unity и Unreal Engine в ближайшем будущем\n\n💡 Почему это важно: Инструмент снижает порог входа в создание игр, объединяя разрозненные этапы кодинга, анимации и 3D-дизайна в единую автономную среду.\n\n🔗 Источник\n\n#AI #OpenSource #GameDev #DevTools #ThreeJS #Blender\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #gamedev #devtools #threejs #blender #backend #3d #tools #для #игр #chatgpt",
-      "title_en": "🎮 Genex: desktop application for creating games using AI",
-      "content_en": "📌 TL;DR: An open-source tool for game development that combines local language models, cloud APIs and 3D graphics generation pipelines.\n\nGame development has always required the intersection of multiple disciplines, from programming to 3D modeling. The Genex project offers a desktop application that takes care of much of the routine, allowing you to assemble prototypes and full-fledged projects using AI agents right on your computer.\n\nThe platform supports working with both local models and subscriptions to popular tools like Claude Code or ChatGPT. The architecture includes a self-learning complex for game development and integration with a stack of web technologies and specialized software.\n\n• 🔹 Full Open-source with MIT license\n• 🔹 Support for local LLM and cloud solutions (Claude Code, ChatGPT)\n• 🔹 Built-in self-learning circuit for game development tasks\n• 🔹 Connection with Three.js, Blender and generators like Meshy\n• 🔹 Announcement of plugins for Unity and Unreal Engine in the near future\n\n💡 Why it's important: The tool lowers the barrier to entry into game creation by combining the disparate stages of coding, animation and 3D design into a single, self-contained environment.\n\n🔗 Source\n\n#AI #OpenSource #GameDev #DevTools #ThreeJS #Blender\n## Tags\n\n#telegram-import #live-sync #ai #opensource #gamedev #devtools #threejs #blender #backend #3d #tools #для #игр #chatgpt"
-    },
-    {
-      "id": 3551,
-      "date": "2026-10-05T20:31:57.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-31-58-9...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3551,
-      "tags": [
-        "telegra",
-        "fm-1"
-      ],
-      "content": "Собрал в одном месте весь материал по M-VAVE FM-1 и кастомным прошивкам, которые сейчас для него активно пилят.\nBaud Girl, Felucca, Groove OS, SLOOP и свежий X0X — от FM/VA-синтезатора до 8-трекового groovebox и почти полноценного ReBirth с 808/909/303.\nПолучается довольно безумная история: одно дешёвое железо → совершенно разные инструменты благодаря firmware.\nВсе основные функции, различия и ссылки на первоисточники собрал в одной статье.\nПохоже, FM-1 неожиданно превратился в маленькую аппаратную платформу для музыкальных экспериментов. 🛠\n\nhttps://telegra.ph/M-VAVE-FM-1-kak-deshyovyj-sintezator-prevratilsya-v-platformu-10-05-2\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-31-58-993Z-0f9f641d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-31-58-993Z-0f9f641d.jpg\n- https://telegra.ph/M-VAVE-FM-1-kak-deshyovyj-sintezator-prevratilsya-v-platformu-10-05-2\n\n## Tags\n\n#telegram-import #live-sync #telegra #fm-1 #для #собрал",
-      "title_en": "I collected in one place all the material on M-VAVE FM-1 and custom firmware, which are now being actively developed for it.",
-      "content_en": "I collected in one place all the material on M-VAVE FM-1 and custom firmware, which are now being actively developed for it. Baud Girl, Felucca, Groove OS, SLOOP and fresh X0X - from FM/VA synthesizer to 8-track groovebox and almost full-fledged ReBirth with 808/909/303. It turns out to be a pretty crazy story: one cheap hardware → completely different tools thanks to firmware.\n\nI collected all the main functions, differences and links to primary sources in one article. It looks like the FM-1 has suddenly become a small hardware platform for musical experimentation. 🛠\n\nhttps://telegra.ph/M-VAVE-FM-1-kak-deshyovyj-sintezator-prevratilsya-v-platformu-10-05-2\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-31-58-993Z-0f9f641d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-31-58-993Z-0f9f641d.jpg\n- https://telegra.ph/M-VAVE-FM-1-kak-deshyovyj-sintezator-prevratilsya-v-platformu-10-05-2\n\n## Tags\n\n#telegram-import #live-sync #telegra #fm-1 #для #собрал"
-    },
-    {
-      "id": 3550,
-      "date": "2026-10-05T20:15:44.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-6...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3550,
-      "tags": [
-        "hardware",
-        "synthesizer",
-        "musictech",
-        "opensource",
-        "groovebox",
-        "devtools",
-        "tools",
-        "fm-1",
-        "m-vave"
-      ],
-      "content": "📰 M-VAVE FM-1: как дешёвый синтезатор превратился в платформу\n\nКажется, вокруг M-VAVE FM-1 сейчас происходит один из самых интересных hardware-хаков. Ещё недавно это был просто очень дешёвый компактный FM-синтезатор примерно за €60–70 — маленький 12-голосный инструмент с DX7-подобной FM-архитектурой. А теперь за считанные дни вокруг него начала формироваться целая экосистема кастомных прошивок.\n\n👉 Читать полностью в Instant View ⚡️\n\n#Hardware #Synthesizer #MusicTech #OpenSource #Groovebox #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #synthesizer #musictech #opensource #groovebox #devtools #tools #fm-1 #m-vave #вокруг",
-      "title_en": "📰 M-VAVE FM-1: how a cheap synthesizer turned into a platform",
-      "content_en": "📰 M-VAVE FM-1: how a cheap synthesizer turned into a platform\n\nIt seems that one of the most interesting hardware hacks is currently happening around the M-VAVE FM-1. Until recently, it was just a very cheap compact FM synthesizer for about €60–70 - a small 12-voice instrument with a DX7-like FM architecture. And now, in a matter of days, a whole ecosystem of custom firmware began to form around it.\n\n👉 Read in full in Instant View ⚡️\n\n#Hardware #Synthesizer #MusicTech #OpenSource #Groovebox #DevTools\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-05T20-15-46-691Z-70ed78d4.jpg\n\n## Tags\n\n#telegram-import #live-sync #hardware #synthesizer #musictech #opensource #groovebox #devtools #tools #fm-1 #m-vave #вокруг"
     },
     {
       "id": 3456,

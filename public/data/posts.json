@@ -1,6 +1,56 @@
 {
   "posts": [
     {
+      "id": 3879,
+      "date": "2026-12-19T19:15:43.000Z",
+      "title": "🧠 Шпаргалка по актуальной линейке Gemini",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3879,
+      "tags": [
+        "gemini",
+        "ai",
+        "carbon",
+        "helium",
+        "neon"
+      ],
+      "content": "Philipp Schmid коротко разложил по полочкам, какую модель Gemini под какую задачу брать и что уже устарело:\n\n• helium — быстрые агентные задачи и чат (цифру «4» убрали)\n• neon — кодинг и сложная работа\n• carbon — глубокий long-horizon дебаг\n• titanium — кибербезопасность (через Fairwind)\n\nhydrogen и argon — уже прошлое поколение: вместо первого стоит брать helium, вместо второго — carbon или neon. Над неймингом ещё работают, так что дальше обещают логичнее.\n\n🔗 Источник\n#Gemini #AI\n\n📢 @dump_dump\n\n## Tags\n\n#telegram-import #live-sync #gemini #ai #carbon #helium #neon",
+      "title_en": "🧠 Cheat sheet for the current Gemini line",
+      "content_en": "Philipp Schmid briefly broke down which Gemini model to use for which task and what is already outdated:\n\n• helium - quick agent tasks and chat (the number “4” has been removed)\n• neon - coding and complex work\n• carbon — deep long-horizon debug\n• titanium - cybersecurity (via Fairwind)\n\nhydrogen and argon are already the last generation: instead of the first it is worth taking helium, instead of the second - carbon or neon. They are still working on the naming, so what they promise next is more logical.\n\n🔗 Source\n#Gemini #AI\n\n📢 @dump_dump\n## Tags\n\n#telegram-import #live-sync #gemini #ai #carbon #helium #neon"
+    },
+    {
+      "id": 3878,
+      "date": "2026-12-19T18:52:45.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-19T18-52-45-1...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3878,
+      "tags": [
+        "ai",
+        "3d",
+        "blender"
+      ],
+      "content": "⚡ Bob — 3D-движок на 1,35 МБ для AI-агентов\n\nПоказали Bob — CLI-движок на Rattle от Anthropic для скриптового 3D-моделирования. Работает через Unix pipes, скрипт сцены занимает ~70 токенов.\n\n• По замерам автора, шестерёнка — 5,3 мс против 768,8 мс в Blender 4.0.2 (145×)\n• Тройник — 11,6 мс против 651,8 мс (56×), панель — 7,0 мс против 703,1 мс (101×)\n• Нюанс: у Blender ~365 мс уходит на старт и ~185 мс на запись GLB и выход\n\n«Убить Blender» — громко, но для агентов под простую геометрию штука годная.\n\n🔗 Источник\n#AI #3D\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-19T18-52-45-141Z-3e95eac0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-19T18-52-45-141Z-3e95eac0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #3d #blender",
+      "title_en": "⚡ Bob - 1.35 MB 3D engine for AI agents",
+      "content_en": "⚡ Bob - 1.35 MB 3D engine for AI agents\n\nWe showed Bob - a CLI engine on Rattle from Anthropic for scripted 3D modeling. Works through Unix pipes, the scene script takes ~70 tokens.\n\n• According to the author’s measurements, the gear is 5.3 ms versus 768.8 ms in Blender 4.0.2 (145×)\n• Tee – 11.6 ms vs. 651.8 ms (56×), Panel – 7.0 ms vs. 703.1 ms (101×)\n• Note: Blender takes ~365 ms to start and ~185 ms to write GLB and exit\n\n“Kill Blender” is loud, but for agents with simple geometry it’s a good thing.\n\n🔗 Source\n#AI #3D\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-19T18-52-45-141Z-3e95eac0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-19T18-52-45-141Z-3e95eac0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #3d #blender"
+    },
+    {
+      "id": 3877,
+      "date": "2026-12-19T18:18:33.000Z",
+      "title": "🌙 Добро пожаловать в придорожный мотель «ЛУНА-66»",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3877,
+      "tags": [
+        "3d",
+        "tools",
+        "codepen"
+      ],
+      "content": "Сделал интерактивный 3D-сайт отеля на Море Спокойствия в стиле старого неона и ретро-футуризма. Никаких скучных лендингов — можно буквально погулять по локации прямо в браузере.\n\nЧто внутри:\n\n• Живая 3D-сцена: кратеры, вращающаяся Земля с облаками, метеорный поток и летающие ховеры на лунном шоссе\n• Вывеска с бегущими огнями и крутящимся Сатурном + ионная заправка H₂ / ION 24H и спутниковая тарелка\n• Дайнер «Синтез-Бургер» — кликни прямо по зданию, чтобы открыть меню и сделать заказ\n• Кликабельные окна номеров: можно выбрать капсулу и оформить «посадку»\n• Режим «НОЧЬ / ЗАТМЕНИЕ» и встроенное Spotify-радио\n• Полный перевод RU / EN (переключаются даже 3D-вывески на Луне!)\n\n👉 Залететь на огонёк: https://codepen.io/editor/GTWY/pen/01a28f4a-61b8-7320-8fc1-a80bf2fb2c2b\n\nЛучше всего смотреть со звуком и покрутить сцену мышкой или пальцем. Как вам атмосфера? Забронировали бы тут капсулу на пару лунных ночей? 🚀\n\n## Links\n\n- https://codepen.io/editor/GTWY/pen/01a28f4a-61b8-7320-8fc1-a80bf2fb2c2b\n\n## Tags\n\n#telegram-import #live-sync #3d #tools #codepen",
+      "title_en": "🌙 Welcome to the roadside motel “LUNA-66”",
+      "content_en": "I created an interactive 3D website for a hotel on the Sea of ​​Tranquility in the style of old neon and retro-futurism. No boring landing pages - you can literally walk around the location right in your browser.\n\nWhat's inside:\n\n• Live 3D scene: craters, rotating Earth with clouds, meteor shower and flying hovercraft on the lunar highway\n• Sign with running lights and spinning Saturn + H₂ / ION 24H ion refill and satellite dish\n• Diner “Sintez-Burger” - click directly on the building to open the menu and place an order\n• Clickable room windows: you can select a capsule and arrange “boarding”\n• NIGHT / ECLIPSE mode and built-in\n\nSpotify radio\n• Full translation of RU / EN (even 3D signs on the Moon are switched!)\n\n👉 Fly to the light: https://codepen.io/editor/GTWY/pen/01a28f4a-61b8-7320-8fc1-a80bf2fb2c2b\n\nIt's best to watch with sound and rotate the scene with your mouse or finger. How do you like the atmosphere? Would you book a capsule here for a couple of moonlit nights? 🚀\n## Links\n\n- https://codepen.io/editor/GTWY/pen/01a28f4a-61b8-7320-8fc1-a80bf2fb2c2b\n\n## Tags\n\n#telegram-import #live-sync #3d #tools #codepen"
+    },
+    {
       "id": 3876,
       "date": "2026-12-18T21:47:31.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-18T21-47-32-0...",
@@ -5683,63 +5733,6 @@
       "content": "📌 TL;DR: Теперь ИИ-ассистент Grok обзавелся собственным электронным адресом для автоматической регистрации на сайтах, переписки с компаниями и планирования встреч.\n\nРазработчики продолжают стирать грань между чат-ботами и полноценными цифровыми ассистентами. Новая функция позволяет Grok самостоятельно действовать от вашего имени в цифровом пространстве — от создания аккаунтов в сервисах до координации расписания с другими людьми.\n\nТакой подход избавляет пользователя от рутины при взаимодействии со сторонними платформами и сервисами, требующими верификации по почте.\n\n• 🔹 Автоматическая регистрация на интернет-ресурсах\n• 🔹 Ведение деловой переписки и коммуникация с компаниями\n• 🔹 Планирование встреч и согласование времени\n\n💡 Почему это важно: Ассистенты нового поколения переходят от простого ответа на вопросы к выполнению автономных многошаговых задач в реальном цифровом мире.\n\n🔗 Источник\n\n#AI #Grok #Automation #Agents #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #automation #agents #technews #встреч #для #компаниями",
       "title_en": "🤖 Personal email for Grok Bot",
       "content_en": "📌 TL;DR: Now the Grok AI assistant has its own email address for automatic registration on websites, correspondence with companies and scheduling meetings.\n\nDevelopers continue to blur the line between chatbots and full-fledged digital assistants. The new feature allows Grok to independently act on your behalf in the digital space - from creating accounts in services to coordinating schedules with other people.\n\nThis approach relieves the user of routine when interacting with third-party platforms and services that require verification by mail.\n\n• 🔹 Automatic registration on Internet resources\n• 🔹 Conducting business correspondence and communication with companies\n• 🔹 Planning meetings and agreeing on time\n\n💡 Why it matters: The next generation of assistants are moving from simply answering questions to performing autonomous, multi-step tasks in the real digital world.\n\n🔗 Source\n\n#AI #Grok #Automation #Agents #TechNews\n## Tags\n\n#telegram-import #live-sync #ai #grok #automation #agents #technews #встреч #для #компаниями"
-    },
-    {
-      "id": 3573,
-      "date": "2026-10-10T05:15:10.000Z",
-      "title": "🚀 Обновление Google AI Pro и Google Colab",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3573,
-      "tags": [
-        "google",
-        "colab",
-        "gemma",
-        "machinelearning",
-        "cloudgpu",
-        "devtools",
-        "ai",
-        "learning",
-        "tools",
-        "bf16"
-      ],
-      "content": "📌 TL;DR: Новые тарифные планы Google AI Pro объединяют подписку с возможностями Google Colab, открывая доступ к мощным GPU прямо в браузере.\n\nGoogle объединила возможности своих ИИ-подписок с облачной средой Google Colab. Теперь пользователи тарифных планов Google AI Pro получают доступ к ускорителям A100 с 80 ГБ видеопамяти, а владельцы максимальной подписки Ultra могут задействовать еще более производительные H100.\n\nТакой объем вычислительных ресурсов позволяет запускать, дообучать и кастомизировать передовые открытые модели непосредственно через браузер без необходимости настраивать локальное железо. Интеграция существенно упрощает рабочий процесс исследователей и разработчиков, работающих с тяжелыми архитектурами.\n\n• 🔹 Запуск Gemma 4 31B в формате bf16\n• 🔹 Полноценное дообучение (Full fine-tune) моделей вплоть до Gemma 4 E4B в bf16\n• 🔹 LoRA-тюнинг для моделей размером до Gemma 4 26B A4B в bf16\n• 🔹 QLoRA-тюнинг для архитектур масштабом до Gemma 4 31B в bf16\n\n💡 Почему это важно: Инженеры и разработчики получают облачную инфраструктуру промышленного уровня для работы с большими языковыми моделями без инвестиций в собственные серверные станции.\n\n🔗 Источник\n\n#Google #Colab #Gemma #MachineLearning #CloudGPU #DevTools #AI\n\n## Tags\n\n#telegram-import #live-sync #google #colab #gemma #machinelearning #cloudgpu #devtools #ai #learning #tools #bf16 #для #без",
-      "title_en": "🚀 Google AI Pro and Google Colab update",
-      "content_en": "📌 TL;DR: New Google AI Pro plans combine a subscription with Google Colab capabilities, giving you access to powerful GPUs right in your browser.\n\nGoogle has combined the power of its AI subscriptions with the Google Colab cloud environment. Now users of Google AI Pro tariff plans have access to A100 accelerators with 80 GB of video memory, and owners of the maximum Ultra subscription can use even more powerful H100.\n\nThis amount of computing resources allows you to run, further train and customize advanced open models directly through the browser without the need to configure local hardware. The integration greatly simplifies the workflow of researchers and developers working with heavy architectures.\n\n• 🔹 Launch Gemma 4 31B in bf16 format\n• 🔹 Full fine-tune for models up to Gemma 4 E4B in bf16\n• 🔹 LoRA tuning for models up to Gemma 4 26B A4B in bf16\n• 🔹 QLoRA tuning for architectures up to Gemma 4 31B scale in bf16\n\n💡 Why it's important: Engineers and developers get industrial-grade cloud infrastructure to work with large language models without investing in their own server stations.\n\n🔗 Source\n\n#Google #Colab #Gemma #MachineLearning #CloudGPU #DevTools #AI\n## Tags\n\n#telegram-import #live-sync #google #colab #gemma #machinelearning #cloudgpu #devtools #ai #learning #tools #bf16 #для #без"
-    },
-    {
-      "id": 3572,
-      "date": "2026-10-08T22:35:51.000Z",
-      "title": "🌐 Ежемесячные бонусы Gemini API для подписчиков Google AI Pro и Ultra",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3572,
-      "tags": [
-        "google",
-        "gemini",
-        "api",
-        "devtools",
-        "ai",
-        "opensource",
-        "backend",
-        "tools",
-        "ultra"
-      ],
-      "content": "📌 TL;DR: Подписчики тарифных планов Google AI Pro и Ultra могут ежемесячно получать бесплатные кредиты для работы с Gemini API.\n\nПользователи премиальных подписок от Google часто упускают возможность активировать ежемесячные бонусные кредиты для Gemini API. Их можно использовать с любыми актуальными моделями через персональный API-ключ.\n\nПолученные лимиты подходят для интеграции в собственный код, работы через утилиты вроде Antigravity CLI или подключения сторонних интерфейсов и сред разработки. Это отличный способ сэкономить на запуске экспериментов и пет-проектов без необходимости покупать отдельные пакеты запросов.\n\n* 🔹 Поддерживаются любые актуальные модели линейки Gemini\n* 🔹 Кредиты начисляются на ежемесячной основе для активных подписчиков Pro и Ultra\n* 🔹 Ключ можно использовать в коде, CLI-утилитах и сторонних клиентах\n💡 Почему это важно: Разработчики и энтузиасты получают легальный способ тестировать передовые мультимодальные модели Google в продакшене или разработке за счет уже оплаченной подписки.\n\n🔗 Источник\n\n#Google #Gemini #API #DevTools #AI #OpenSource\n\n## Tags\n\n#telegram-import #live-sync #google #gemini #api #devtools #ai #opensource #backend #tools #для #ultra #кредиты",
-      "title_en": "🌐 Monthly Gemini API bonuses for Google AI Pro and Ultra subscribers",
-      "content_en": "📌 TL;DR: Subscribers to Google AI Pro and Ultra plans can receive free monthly credits to use the Gemini API.\n\nGoogle Premium users often miss the opportunity to activate monthly bonus credits for the Gemini API. They can be used with any current models via a personal API key.\n\nThe resulting limits are suitable for integration into your own code, working through utilities like Antigravity CLI, or connecting third-party interfaces and development environments. This is a great way to save money on running experiments and pet projects without having to purchase separate request packages.\n\n* 🔹 All current models of the Gemini line are supported\n* 🔹 Credits are awarded on a monthly basis for active Pro and Ultra subscribers\n* 🔹 The key can be used in code, CLI utilities and third-party clients\n💡 Why it matters: Developers and enthusiasts get a legal way to test Google's cutting-edge multimodal models in production or development with an already paid subscription.\n\n🔗 Source\n\n#Google #Gemini #API #DevTools #AI #OpenSource\n## Tags\n\n#telegram-import #live-sync #google #gemini #api #devtools #ai #opensource #backend #tools #для #ultra #кредиты"
-    },
-    {
-      "id": 3571,
-      "date": "2026-10-08T22:35:50.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-08T22-35-50-5...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3571,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-08T22-35-50-536Z-f37bde74.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-08T22-35-50-536Z-f37bde74.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-08T22-35-50-536Z-f37bde74.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-08T22-35-50-536Z-f37bde74.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
     },
     {
       "id": 3456,

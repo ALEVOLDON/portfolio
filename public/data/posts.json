@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": 3880,
+      "date": "2026-12-20T11:06:20.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-0...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3880,
+      "tags": [
+        "antigravity",
+        "ui",
+        "design",
+        "theme"
+      ],
+      "content": "🎨 Генератор тем в Antigravity по команде /theme\n\nGoogle добавили в приложение Antigravity встроенную команду /theme. Ей можно скормить текстовый промпт, мудборд или скриншот и сразу получить готовое оформление.\n\n• Собирает светлую и тёмную палитры\n• Настраивает подсветку синтаксиса\n• Делает анимированные обои для Home и Chat (в видео — ночная пагода, медузы и дракон)\n• Применяется в один клик, ссылкой можно делиться\n\nУдобно, чтобы быстро подстроить вид окна под себя без ручного подбора цветов.\n\n🔗 Источник\n#Antigravity #UI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-003Z-445521e5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-003Z-445521e5.jpg\n\n## Tags\n\n#telegram-import #live-sync #antigravity #ui #design #theme",
+      "title_en": "🎨 Theme generator in Antigravity using the /theme command",
+      "content_en": "🎨 Theme generator in Antigravity using the /theme command\n\nGoogle has added a built-in /theme command to the Antigravity app. You can feed it a text prompt, moodboard or screenshot and immediately receive a ready-made design.\n\n• Collects light and dark palettes\n• Configures syntax highlighting\n• Makes animated wallpapers for Home and Chat (in the video - a night pagoda, jellyfish and a dragon)\n• Apply in one click, the link can be shared\n\nConvenient for quickly adjusting the look of the window to suit you without manually selecting colors.\n\n🔗 Source\n#Antigravity #UI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-003Z-445521e5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-003Z-445521e5.jpg\n\n## Tags\n\n#telegram-import #live-sync #antigravity #ui #design #theme"
+    },
+    {
       "id": 3879,
       "date": "2026-12-19T19:15:43.000Z",
       "title": "🧠 Шпаргалка по актуальной линейке Gemini",
@@ -5715,24 +5732,6 @@
       "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
       "title_en": "Untitled post",
       "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3574,
-      "date": "2026-10-10T05:34:18.000Z",
-      "title": "🤖 Персональный email для Grok Bot",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3574,
-      "tags": [
-        "ai",
-        "grok",
-        "automation",
-        "agents",
-        "technews"
-      ],
-      "content": "📌 TL;DR: Теперь ИИ-ассистент Grok обзавелся собственным электронным адресом для автоматической регистрации на сайтах, переписки с компаниями и планирования встреч.\n\nРазработчики продолжают стирать грань между чат-ботами и полноценными цифровыми ассистентами. Новая функция позволяет Grok самостоятельно действовать от вашего имени в цифровом пространстве — от создания аккаунтов в сервисах до координации расписания с другими людьми.\n\nТакой подход избавляет пользователя от рутины при взаимодействии со сторонними платформами и сервисами, требующими верификации по почте.\n\n• 🔹 Автоматическая регистрация на интернет-ресурсах\n• 🔹 Ведение деловой переписки и коммуникация с компаниями\n• 🔹 Планирование встреч и согласование времени\n\n💡 Почему это важно: Ассистенты нового поколения переходят от простого ответа на вопросы к выполнению автономных многошаговых задач в реальном цифровом мире.\n\n🔗 Источник\n\n#AI #Grok #Automation #Agents #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #grok #automation #agents #technews #встреч #для #компаниями",
-      "title_en": "🤖 Personal email for Grok Bot",
-      "content_en": "📌 TL;DR: Now the Grok AI assistant has its own email address for automatic registration on websites, correspondence with companies and scheduling meetings.\n\nDevelopers continue to blur the line between chatbots and full-fledged digital assistants. The new feature allows Grok to independently act on your behalf in the digital space - from creating accounts in services to coordinating schedules with other people.\n\nThis approach relieves the user of routine when interacting with third-party platforms and services that require verification by mail.\n\n• 🔹 Automatic registration on Internet resources\n• 🔹 Conducting business correspondence and communication with companies\n• 🔹 Planning meetings and agreeing on time\n\n💡 Why it matters: The next generation of assistants are moving from simply answering questions to performing autonomous, multi-step tasks in the real digital world.\n\n🔗 Source\n\n#AI #Grok #Automation #Agents #TechNews\n## Tags\n\n#telegram-import #live-sync #ai #grok #automation #agents #technews #встреч #для #компаниями"
     },
     {
       "id": 3456,

@@ -1,6 +1,73 @@
 {
   "posts": [
     {
+      "id": 3885,
+      "date": "2026-12-21T20:27:06.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-6...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3885,
+      "tags": [
+        "ai",
+        "backend",
+        "gpt-ada"
+      ],
+      "content": "🧠 OpenAI запустили Voyager и модель GPT-Ada\n\nЗакрытая программа раннего доступа к экспериментальным моделям для компаний и лабораторий. Первой стала GPT-Ada — по заявлению авторов, всё видео анонса целиком создано ею.\n\n• Заявленные задачи: проектирование чипов, оптимизация ядер, разработка ПО и игр\n• В науке: робототехника, космология, физика частиц и поиск лекарств\n• Доступа, API и бенчмарков нет — только работа с партнёрами\n\nПока это тизер без цифр и сроков. Ждём, что из этого дойдёт до общего релиза.\n\n🔗 Источник\n\n#AI\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-662Z-0efc284c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-662Z-0efc284c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #backend #gpt-ada",
+      "title_en": "🧠 OpenAI launched Voyager and GPT-Ada model",
+      "content_en": "🧠 OpenAI launched Voyager and GPT-Ada model\n\nClosed program of early access to experimental models for companies and laboratories. The first was GPT-Ada - according to the authors, the entire announcement video was created entirely by it.\n\n• Stated tasks: chip design, core optimization, software and game development\n• In science: robotics, cosmology, particle physics and drug discovery\n• No access, API or benchmarks - only work with partners\n\nFor now, this is a teaser without numbers or deadlines. We are waiting to see what comes of this before the general release.\n\n🔗 Source\n\n#AI\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-662Z-0efc284c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-662Z-0efc284c.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #backend #gpt-ada"
+    },
+    {
+      "id": 3884,
+      "date": "2026-12-21T14:07:00.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-21T14-07-01-2...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3884,
+      "tags": [
+        "learning",
+        "ai",
+        "github",
+        "code",
+        "agents",
+        "full_roadmap_ai_enthusiast_2027",
+        "roadmap"
+      ],
+      "content": "VectorPath — мой личный roadmap в AI Engineering\nКручу свой пет-проект VectorPath — AI Engineering Roadmap 2027.\nСуть проста: интерактивная платформа, которая тащит тебя от базового знакомства с LLM до деплоя автономных AI agents и монетизации.\n\nЧто в стеке:\n3 уровня: Beginner, Developer, Monetization.\n15 уроков без воды.\n6 реальных проектов.\nRAG, MCP, PydanticAI, Multi-Agent Systems.\nCoding Agents и мультимодальность.\nГеймификация: XP, ачивки, прогресс.\nДоки, примеры и GitHub.\n\nГлавный вайб — не просто гонять промпты, а понимать, как собирать из этого работающие системы.\nЭкосистема меняется на глазах, поэтому статичная карта — это уже мёртвый код. Проект живой, фундамент залит, но он постоянно обновляется.\n\n🛠 Ссылка: https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/\n💭 Кстати, а нужна ли вообще единая карта в AI Engineering, когда индустрия едет на полной скорости?\n\nКод открыт: GitHub — https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T14-07-01-259Z-163a5f1c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T14-07-01-259Z-163a5f1c.jpg\n- https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/\n- https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027\n\n## Tags\n\n#telegram-import #live-sync #learning #ai #github #code #agents #full_roadmap_ai_enthusiast_2027 #roadmap",
+      "title_en": "VectorPath - my personal roadmap in AI Engineering",
+      "content_en": "VectorPath - my personal roadmap in AI Engineering\nI'm rocking my pet project VectorPath - AI Engineering Roadmap 2027.\nThe essence is simple: an interactive platform that takes you from basic acquaintance with LLM to the deployment of autonomous AI agents and monetization.\n\nWhat's on the stack:\n3 levels: Beginner, Developer, Monetization.\n15 lessons without water.\n6 real projects.\nRAG, MCP, PydanticAI, Multi-Agent Systems.\nCoding Agents and multimodality.\nGamification: XP, achievements, progress.\nDocs, examples and GitHub.\n\nThe main vibe is not just to drive prompts, but to understand how to assemble working systems from it.\nThe ecosystem is changing before our eyes, so a static map is already dead code. The project is alive, the foundation has been poured, but it is constantly being updated.\n\n🛠 Link: https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/\n💭 By the way, is there a need for a single map in AI Engineering when the industry is moving at full speed?\n\nThe code is open: GitHub - https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T14-07-01-259Z-163a5f1c.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T14-07-01-259Z-163a5f1c.jpg\n- https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/\n- https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027\n\n## Tags\n\n#telegram-import #live-sync #learning #ai #github #code #agents #full_roadmap_ai_enthusiast_2027 #roadmap"
+    },
+    {
+      "id": 3882,
+      "date": "2026-12-21T13:58:38.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-58-39-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3882,
+      "tags": [
+        "ai",
+        "opensource"
+      ],
+      "content": "🧠 VectorPath: роадмап по AI-инженерии на 2027\n\nНа GitHub Pages выложили open-source программу для системного погружения в AI-разработку. На схеме путь разбит на три блока: Foundations, Agents & MCP и Production.\n\n• 15 двуязычных уроков с подсказками\n• 6 стартовых проектов, готовых к работе офлайн\n• Бесплатный сертификат по завершении программы\n\nХороший ориентир, чтобы собрать базу по агентам и выводу в продакшен — можно сохранить и проходить в своём темпе.\n\n🔗 Источник\n#AI #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-58-39-878Z-53a6cb3a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-58-39-878Z-53a6cb3a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource",
+      "title_en": "🧠 VectorPath: AI engineering roadmap for 2027",
+      "content_en": "🧠 VectorPath: AI engineering roadmap for 2027\n\nAn open-source program for systematic immersion in AI development was posted on GitHub Pages. In the diagram, the path is divided into three blocks: Foundations, Agents & MCP and Production.\n\n• 15 bilingual lessons with tips\n• 6 starter projects, ready to work offline\n• Free certificate upon completion of the program\n\nA good guideline for collecting a database of agents and launching into production - you can save it and go through it at your own pace.\n\n🔗 Source\n#AI #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-58-39-878Z-53a6cb3a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-58-39-878Z-53a6cb3a.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource"
+    },
+    {
+      "id": 3881,
+      "date": "2026-12-21T13:57:30.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-57-32-8...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3881,
+      "tags": [
+        "ai",
+        "gemini",
+        "high"
+      ],
+      "content": "⚡ Gemini Helium вышел в Google Antigravity\n\nМодель уже доступна всем пользователям Antigravity. Авторы заявляют, что она лидирует в своём классе на Artificial Analysis Intelligence Index и заметно экономичнее.\n\n• В High thinking повторяет балл Gemini Hydrogen, тратя на 40%+ меньше выходных токенов\n• В Extra High завершает ходы кода до 2× быстрее в их внутренних тестах\n• Через /swarm можно дробить задачи на параллельные подзадачи\n\nИнтересный вариант для повседневного кодинга, если тесты подтвердятся на реальных репо.\n\n🔗 Источник\n#AI #Gemini\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-57-32-848Z-2fa73d10.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-57-32-848Z-2fa73d10.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini #high",
+      "title_en": "⚡ Gemini Helium released on Google Antigravity",
+      "content_en": "⚡ Gemini Helium released on Google Antigravity\n\nThe model is already available to all Antigravity users. The authors claim that it is a leader in its class on the Artificial Analysis Intelligence Index and is noticeably more economical.\n\n• In High thinking, repeats the Gemini Hydrogen score, spending 40%+ less output tokens\n• Extra High completes code moves up to 2x faster in their internal tests\n• Through /swarm you can split tasks into parallel subtasks\n\nAn interesting option for everyday coding if the tests are confirmed on real repos.\n\n🔗 Source\n#AI #Gemini\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-57-32-848Z-2fa73d10.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-21T13-57-32-848Z-2fa73d10.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini #high"
+    },
+    {
       "id": 3880,
       "date": "2026-12-20T11:06:20.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-20T11-06-23-0...",
@@ -5665,73 +5732,6 @@
       "content": "🎛️ M-VAVE FM-1 Firmware Hub\n\n📌 TL;DR: Появился единый open-source хаб альтернативных прошивок для MIDI-контроллера M-VAVE FM-1.\n\nРазработчики и энтузиасты получили централизованную площадку, где собраны все актуальные модификации и версии ПО для популярного устройства. Больше не нужно искать кастомные прошивки по разрозненным форумам и репозиториям.\n\nПроект значительно упрощает процесс кастомизации оборудования, позволяя раскрыть скрытый потенциал бюджетного MIDI-контроллера с помощью открытого кода и сообщества.\n\n• 🔹 Все актуальные прошивки в одном месте\n• 🔹 Open-source подход к модификации устройства\n• 🔹 Простая установка и доступ к исходному коду\n\n💡 Почему это важно: Открытые прошивки продлевают жизнь железу и дают полный контроль над функционалом бюджетных MIDI-устройств.\n\n🔗 Источник\n\n#OpenSource #MIDI #MusicTech #Hardware #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #midi #musictech #hardware #devtools #tools #прошивки #fm-1 #m-vave",
       "title_en": "🎛️ M-VAVE FM-1 Firmware Hub",
       "content_en": "🎛️ M-VAVE FM-1 Firmware Hub\n\n📌 TL;DR: A single open-source hub of alternative firmware for the M-VAVE FM-1 MIDI controller has appeared.\n\nDevelopers and enthusiasts received a centralized platform where all the latest modifications and software versions for the popular device are collected. You no longer need to search for custom firmware in scattered forums and repositories.\n\nThe project greatly simplifies the process of customizing equipment, allowing you to unlock the hidden potential of a budget MIDI controller with the help of open source and community.\n\n• 🔹 All current firmware in one place\n• 🔹 Open-source approach to device modification\n• 🔹 Easy installation and access to source code\n\n💡 Why this is important: Open firmware extends the life of hardware and gives full control over the functionality of budget MIDI devices.\n\n🔗 Source\n\n#OpenSource #MIDI #MusicTech #Hardware #DevTools\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #midi #musictech #hardware #devtools #tools #прошивки #fm-1 #m-vave"
-    },
-    {
-      "id": 3578,
-      "date": "2026-10-10T05:35:00.000Z",
-      "title": "🚀 Microsoft-Decision-1: новая модель для быстрой логики",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3578,
-      "tags": [
-        "ai",
-        "microsoft",
-        "machinelearning",
-        "automation",
-        "technews",
-        "learning",
-        "microsoft-decision-1"
-      ],
-      "content": "📌 TL;DR: Microsoft представила специализированную модель Microsoft-Decision-1, которая обходит тяжелые LLM в задачах структурированного принятия решений.\n\nСовременные языковые модели часто избыточны для логических развилок и бизнес-процессов, где важны скорость отклика и предсказуемость. Новая разработка от Microsoft оптимизирована специально под такие сценарии, обеспечивая минимальные задержки при высоком качестве результатов.\n\nМодель ориентирована на автоматизацию рабочих процессов, корпоративные системы и приложения, где критически важна мгновенная реакция без ущерба для точности принятых решений. Это альтернатива громоздким универсальным моделям в узкоспециализированных нишах.\n\n* 🔹 Высокая скорость работы и минимальная задержка (latency)\n* 🔹 Превосходство над стандартными LLM в задачах структурированного выбора\n* 🔹 Оптимизация под логические и бизнес-процессы\n💡 Почему это важно: Разработчики получают быстрый и эффективный инструмент для автоматизации логики, снижающий затраты на инференс по сравнению с полноценными большими языковыми моделями.\n\n🔗 Источник\n\n#AI #Microsoft #MachineLearning #Automation #TechNews\n\n## Tags\n\n#telegram-import #live-sync #ai #microsoft #machinelearning #automation #technews #learning #для #модель #microsoft-decision-1",
-      "title_en": "🚀 Microsoft-Decision-1: a new model for fast logic",
-      "content_en": "📌 TL;DR: Microsoft introduced a specialized model, Microsoft-Decision-1, which bypasses heavy LLMs in structured decision-making problems.\n\nModern language models are often redundant for logic and business processes where responsiveness and predictability are important. The new development from Microsoft is optimized specifically for such scenarios, providing minimal delays with high quality results.\n\nThe model is focused on workflow automation, corporate systems and applications where instant response is critical without compromising the accuracy of decisions made. This is an alternative to bulky universal models in highly specialized niches.\n\n* 🔹 High speed and minimal latency\n* 🔹 Outperforms standard LLMs in structured choice tasks\n* 🔹 Optimization for logical and business processes\n💡 Why this is important: Developers get a fast and efficient tool for automating logic, reducing the cost of inference compared to full-fledged large language models.\n\n🔗 Source\n\n#AI #Microsoft #MachineLearning #Automation #TechNews\n## Tags\n\n#telegram-import #live-sync #ai #microsoft #machinelearning #automation #technews #learning #для #модель #microsoft-decision-1"
-    },
-    {
-      "id": 3577,
-      "date": "2026-10-10T05:35:00.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-59-6...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3577,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-59-693Z-51812708.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-59-693Z-51812708.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-59-693Z-51812708.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-59-693Z-51812708.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3576,
-      "date": "2026-10-10T05:34:37.000Z",
-      "title": "🚀 Релиз Qwen-Image-2.1-Turbo",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3576,
-      "tags": [
-        "ai",
-        "qwen",
-        "machinelearning",
-        "opensource",
-        "imagegeneration",
-        "devtools",
-        "backend",
-        "learning",
-        "tools",
-        "qwen-image-2"
-      ],
-      "content": "📌 TL;DR: Команда Qwen представила ускоренную модель генерации и редактирования изображений Qwen-Image-2.1-Turbo, способную создавать качественный контент всего за 8 шагов шумоподавления.\n\nНовинка построена на базе архитектуры Qwen-Image-2.1 с 7 миллиардами параметров и сохраняет высокое разрешение 2K при существенном приросте скорости работы. Модель поддерживает как текстовую генерацию, так и последовательное редактирование с помощью естественного языка — от добавления аксессуаров до глубокой модификации сцены.\n\nРазработчики могут интегрировать решение через библиотеку Diffusers, используя рекомендованное расписание сэмплирования, либо воспользоваться официальными API версиями Pro и Turbo для интеграции в продакшн-системы. Открытые веса уже доступны для локального запуска и кастомизации.\n\n* 🔹 Архитектура: 7B visual generation\n* 🔹 Скорость: 8 шагов denoising\n* 🔹 Разрешение: до 2K\n* 🔹 Редактирование: текстовые промпты на естественном языке\n* 🔹 Интеграция: Diffusers и облачные API\n💡 Почему это важно: Сокращение шагов генерации до однозначных чисел критически важно для снижения задержек и стоимости инференса в пользовательских приложениях без потери детализации картинки.\n\n🔗 Источник\n\n#AI #Qwen #MachineLearning #OpenSource #ImageGeneration #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #qwen #machinelearning #opensource #imagegeneration #devtools #backend #learning #tools #qwen-image-2 #для #шагов",
-      "title_en": "🚀 Release Qwen-Image-2.1-Turbo",
-      "content_en": "📌 TL;DR: The Qwen team introduced an accelerated image generation and editing model, Qwen-Image-2.1-Turbo, capable of creating high-quality content in just 8 steps of noise reduction.\n\nThe new product is built on the basis of the Qwen-Image-2.1 architecture with 7 billion parameters and maintains high 2K resolution with a significant increase in operating speed. The model supports both text generation and sequential editing using natural language - from adding accessories to deep scene modification.\n\nDevelopers can integrate the solution through the Diffusers library using the recommended sampling schedule, or use the official Pro and Turbo API versions for integration into production systems. Open weights are already available for local launch and customization.\n\n* 🔹 Architecture: 7B visual generation\n* 🔹 Speed: 8 steps denoising\n* 🔹 Resolution: up to 2K\n* 🔹 Editing: text prompts in natural language\n* 🔹 Integration: Diffusers and cloud APIs\n💡 Why this is important: Reducing generation steps to single digits is critical to reducing latency and inference costs in consumer applications without losing image detail.\n\n🔗 Source\n\n#AI #Qwen #MachineLearning #OpenSource #ImageGeneration #DevTools\n## Tags\n\n#telegram-import #live-sync #ai #qwen #machinelearning #opensource #imagegeneration #devtools #backend #learning #tools #qwen-image-2 #для #шагов"
-    },
-    {
-      "id": 3575,
-      "date": "2026-10-10T05:34:36.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-9...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3575,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-34-35-930Z-cdc8386d.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
     },
     {
       "id": 3456,

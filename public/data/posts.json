@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "id": 3886,
+      "date": "2026-12-23T23:01:40.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-5...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3886,
+      "tags": [],
+      "content": "2026: год, когда многое стало очевидным\n\n2026-й подходит к концу. И это хороший момент не просто подвести итоги, а попытаться понять, чему нас научил этот год.\n\nИИ перестал быть игрушкой и превратился в полноценный инструмент изменения мира. Автоматизация добралась до интеллектуального труда. Один человек с правильными инструментами способен делать то, для чего раньше требовалась целая команда.\n\nНо технологический прогресс не сделал человечество автоматически умнее, добрее или счастливее. Войны продолжаются, инфраструктура остаётся хрупкой, информационный шум растёт, а внимание человека становится товаром.\n\nКажется, мы наконец начали понимать несколько простых вещей:\n\n— Стабильность не гарантирована.\n— Диплом и должность больше не определяют твою ценность.\n— Умение учиться важнее накопленных знаний.\n— Информация не равна пониманию.\n— Технологии дают возможности, но не определяют, как ими пользоваться.\n— Время, здоровье, свобода и человеческие отношения гораздо ценнее, чем кажется.\n\nВозможно, главный парадокс 2026 года в том, что чем более технологичным становится мир, тем важнее остаётся способность оставаться человеком.\n\nНе нужно ждать идеальных обстоятельств. Будущее не наступит само по себе — его придётся создавать.\n\n🛠 Практический вывод: инвестируйте время в навыки, самостоятельность и инструменты, которые расширяют ваши возможности.\n\n💭 Наблюдение: в эпоху искусственного интеллекта самым дефицитным ресурсом постепенно становится не интеллект, а осмысленность.\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-526Z-7293993a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-526Z-7293993a.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "2026: the year when many things became obvious",
+      "content_en": "2026: the year when many things became obvious\n\n2026 is coming to an end. And this is a good moment not just to summarize, but to try to understand what this year has taught us.\n\nAI has ceased to be a toy and has become a full-fledged tool for changing the world. Automation has reached intellectual work. One person with the right tools can do what previously required an entire team.\n\nBut technological progress has not automatically made humanity smarter, kinder, or happier. Wars continue, infrastructure remains fragile, information noise grows, and human attention becomes a commodity.\n\nIt seems that we have finally begun to understand a few simple things:\n\n— Stability is not guaranteed.\n— A diploma and a position no longer determine your worth.\n— The ability to learn is more important than accumulated knowledge.\n— Information does not equal understanding.\n— Technologies provide opportunities, but do not determine how to use them.\n— Time, health, freedom and human relationships are much more valuable than they seem.\n\nPerhaps the main paradox of 2026 is that the more technological the world becomes, the more important the ability to remain human remains.\n\nThere is no need to wait for ideal circumstances. The future will not come on its own; it will have to be created.\n\n🛠 Bottom Line: Invest time in skills, autonomy, and tools that empower you.\n\n💭 Observation: in the era of artificial intelligence, the most scarce resource is gradually becoming not intelligence, but meaningfulness.\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-526Z-7293993a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-526Z-7293993a.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
       "id": 3885,
       "date": "2026-12-21T20:27:06.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-21T20-27-06-6...",
@@ -268,7 +280,7 @@
       "telegram_message_id": 3869,
       "tags": [],
       "content": "📰 Советский интернет 1960-х: история проекта ОГАС, который опередил время\n\nЗадолго до появления современного интернета, облачных платформ и распределённых вычислений в СССР существовал амбициозный проект по цифровизации целой страны. Ещё в 1962 году советский учёный Виктор Глушков предложил создать ОГАС — Общегосударственную автоматизированную систему учёта и управления.\n\n👉 Читать полностью в Instant View ⚡️\n\n#ОГАС #ИсторияИТ #Кибернетика #Технологии #СССР\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-18T03-03-48-536Z-dc4ad3b5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-18T03-03-48-536Z-dc4ad3b5.jpg\n\n## Tags\n\n#telegram-import #live-sync #огас #историяит #кибернетика #технологии #ссср",
-      "title_en": "📰 The Soviet Internet of the 1960s: The Story of the OGAS Project, Which Was Ahead of Its Time"
+      "title_en": "📰 Soviet Internet of the 1960s: the history of the OGAS project, which was ahead of its time"
     },
     {
       "id": 3868,
@@ -5711,27 +5723,6 @@
       "content": "📌 TL;DR: Новый API-сервис преобразует целый музыкальный трек в многоканальный редактируемый MIDI без разделения на дорожки.\n\nКоманда Mirelo открыла доступ к профессиональному инструменту Audio-to-MIDI Pro через API. Разработка позволяет отправить готовый трек целиком и получить разделенные партии для каждого инструмента, включая аккорды, тональность, темп и размер.\n\nТехнология превосходит предыдущую модель MuScriptor, демонстрируя наибольший прирост точности на ударных инструментах. Решение уже используют сторонние разработчики, например в сервисе Convert to MIDI от Riffle Studio.\n\n* 🔹 Выдача по одной MIDI-дорожке на каждый инструмент\n* 🔹 Экспорт в форматах MusicXML и PDF для нотных станов\n* 🔹 Поддержка треков длительностью до 15 минут в одном запросе\n* 🔹 Улучшенная стабильность без зависаний на длинных композициях\n💡 Почему это важно: Инструмент автоматизирует сложный процесс расшифровки музыки, экономя часы ручной работы музыкантам, саунд-продюсерам и разработчикам музыкального софта.\n\n🔗 Источник\n\n#AI #AudioAI #MIDI #MusicTech #API #OpenSource #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #audioai #midi #musictech #api #opensource #devtools #backend #tools #audio-to-midi #mirelo #без",
       "title_en": "🎹 Audio-to-MIDI Pro in Mirelo API",
       "content_en": "📌 TL;DR: The new API service converts an entire music track into multi-channel editable MIDI without dividing into tracks.\n\nThe Mirelo team has opened access to the professional Audio-to-MIDI Pro tool via API. The development allows you to send the finished track in its entirety and receive separate parts for each instrument, including chords, key, tempo and time signature.\n\nThe technology surpasses the previous MuScriptor model, demonstrating the greatest increase in accuracy on percussion instruments. The solution is already used by third-party developers, for example in the Convert to MIDI service from Riffle Studio.\n\n* 🔹 Outputs one MIDI track for each instrument\n* 🔹 Export in MusicXML and PDF formats for sheet music\n* 🔹 Supports tracks up to 15 minutes in one request\n* 🔹 Improved stability without freezing on long tracks\n💡 Why it's important: The tool automates the complex process of transcribing music, saving musicians, sound producers and music software developers hours of manual work.\n\n🔗 Source\n\n#AI #AudioAI #MIDI #MusicTech #API #OpenSource #DevTools\n## Tags\n\n#telegram-import #live-sync #ai #audioai #midi #musictech #api #opensource #devtools #backend #tools #audio-to-midi #mirelo #без"
-    },
-    {
-      "id": 3579,
-      "date": "2026-10-10T05:36:45.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-9...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3579,
-      "tags": [
-        "opensource",
-        "midi",
-        "musictech",
-        "hardware",
-        "devtools",
-        "tools",
-        "fm-1",
-        "m-vave"
-      ],
-      "content": "🎛️ M-VAVE FM-1 Firmware Hub\n\n📌 TL;DR: Появился единый open-source хаб альтернативных прошивок для MIDI-контроллера M-VAVE FM-1.\n\nРазработчики и энтузиасты получили централизованную площадку, где собраны все актуальные модификации и версии ПО для популярного устройства. Больше не нужно искать кастомные прошивки по разрозненным форумам и репозиториям.\n\nПроект значительно упрощает процесс кастомизации оборудования, позволяя раскрыть скрытый потенциал бюджетного MIDI-контроллера с помощью открытого кода и сообщества.\n\n• 🔹 Все актуальные прошивки в одном месте\n• 🔹 Open-source подход к модификации устройства\n• 🔹 Простая установка и доступ к исходному коду\n\n💡 Почему это важно: Открытые прошивки продлевают жизнь железу и дают полный контроль над функционалом бюджетных MIDI-устройств.\n\n🔗 Источник\n\n#OpenSource #MIDI #MusicTech #Hardware #DevTools\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #midi #musictech #hardware #devtools #tools #прошивки #fm-1 #m-vave",
-      "title_en": "🎛️ M-VAVE FM-1 Firmware Hub",
-      "content_en": "🎛️ M-VAVE FM-1 Firmware Hub\n\n📌 TL;DR: A single open-source hub of alternative firmware for the M-VAVE FM-1 MIDI controller has appeared.\n\nDevelopers and enthusiasts received a centralized platform where all the latest modifications and software versions for the popular device are collected. You no longer need to search for custom firmware in scattered forums and repositories.\n\nThe project greatly simplifies the process of customizing equipment, allowing you to unlock the hidden potential of a budget MIDI controller with the help of open source and community.\n\n• 🔹 All current firmware in one place\n• 🔹 Open-source approach to device modification\n• 🔹 Easy installation and access to source code\n\n💡 Why this is important: Open firmware extends the life of hardware and gives full control over the functionality of budget MIDI devices.\n\n🔗 Source\n\n#OpenSource #MIDI #MusicTech #Hardware #DevTools\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-36-44-986Z-15002df7.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #midi #musictech #hardware #devtools #tools #прошивки #fm-1 #m-vave"
     },
     {
       "id": 3456,

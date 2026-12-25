@@ -1,6 +1,65 @@
 {
   "posts": [
     {
+      "id": 3890,
+      "date": "2026-12-25T04:28:02.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-6...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3890,
+      "tags": [
+        "opensource",
+        "audio",
+        "design"
+      ],
+      "content": "📰 Вышел Surge XT 1.4.0 — крупный апдейт open-source синта\n\nОдин из главных бесплатных синтезаторных плагинов получил версию 1.4.0. Работает на macOS, Linux и Windows, исходники открыты.\n\nВ самом посте заявляют именно функциональное обновление, а подробный список изменений вынесли в статью Synth Anatomy. На скриншоте — знакомый интерфейс с двумя сценами, 3 осцилляторами, FM-роутингом, MPE, 8 макросами, LFO/S-LFO и блоком Insert FX (показан Bonsai).\n\n🔗 Источник\n#OpenSource #Audio\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-634Z-7bf6e4ac.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-634Z-7bf6e4ac.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #audio #design",
+      "title_en": "📰 Surge XT 1.4.0 has been released - a major update of open-source synth",
+      "content_en": "📰 Surge XT 1.4.0 has been released - a major update of open-source synth\n\nOne of the main free synth plugins has received version 1.4.0. Works on macOS, Linux and Windows, open source.\n\nThe post itself states a functional update, and a detailed list of changes was included in the Synth Anatomy article. The screenshot shows a familiar interface with two scenes, 3 oscillators, FM routing, MPE, 8 macros, LFO/S-LFO and an Insert FX block (Bonsai shown).\n\n🔗 Source\n#OpenSource #Audio\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-634Z-7bf6e4ac.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-634Z-7bf6e4ac.jpg\n\n## Tags\n\n#telegram-import #live-sync #opensource #audio #design"
+    },
+    {
+      "id": 3889,
+      "date": "2026-12-25T04:19:54.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-19-53-6...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3889,
+      "tags": [
+        "ai",
+        "gemini"
+      ],
+      "content": "🧠 Промпт, чтобы выжать максимум из Gemini\n\nПост на 6.2K лайков в X для тех, кто держит подписку Gemini, но считает его слабее GPT-6.3 Astra и Opus 5.6. Вместо просмотра 17-минутного видео автор предлагает скормить ссылку самому Gemini с жёстким промптом:\n\n• Убрать воду и учесть ваш стек, задачи и опыт\n• Показать, какие возможности простаивают\n• Дать 1 сценарий автоматизации и 3 узла без лишнего расхода квоты\n• Выдать план на вечер без мотивации и общих фраз\n\nРабочий шаблон, чтобы переводить длинные гайды в сетап.\n\n🔗 Источник\n#AI #Gemini\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-19-53-672Z-7fce7c7d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-19-53-672Z-7fce7c7d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini",
+      "title_en": "🧠 Prompt to get the most out of Gemini",
+      "content_en": "🧠 Prompt to get the most out of Gemini\n\nPost with 6.2K likes in X for those who have a Gemini subscription, but consider it weaker than GPT-6.3 Astra and Opus 5.6. Instead of watching a 17-minute video, the author suggests feeding the link to Gemini itself with a hard prompt:\n\n• Remove the water and take into account your stack, tasks and experience\n• Show which features are idle\n• Provide 1 automation script and 3 nodes without wasting quota\n• Give out a plan for the evening without motivation and general phrases\n\nA working template to translate long guides into setup.\n\n🔗 Source\n#AI #Gemini\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-19-53-672Z-7fce7c7d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-19-53-672Z-7fce7c7d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #gemini"
+    },
+    {
+      "id": 3888,
+      "date": "2026-12-25T04:16:24.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-16-23-1...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3888,
+      "tags": [
+        "ai",
+        "opensource",
+        "design"
+      ],
+      "content": "🎵 Dettato: локальный Audio-to-MIDI\n\nЛаунчер для Pinokio, который переводит аудио в многодорожечный MIDI прямо на ПК. По заявлению автора, 4-минутный трек разбирается за 15 секунд на RTX 5060, Apple Silicon тоже поддерживается.\n\n• 4 модели всего на 28M параметров под Apache 2.0\n• Есть веб-UI с подменой инструментов и soundfont-превью\n• Можно отрендерить результат в MP3 или WAV\n• Минус: иногда путает дорожки инструментов, нужна чистка\n\nПодойдёт для быстрого чернового снятия партий в один клик.\n\n🔗 Источник\n#AI #OpenSource\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-16-23-128Z-eed53fd1.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-16-23-128Z-eed53fd1.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #design",
+      "title_en": "🎵 Dettato: local Audio-to-MIDI",
+      "content_en": "🎵 Dettato: local Audio-to-MIDI\n\nLauncher for Pinokio that converts audio to multi-track MIDI directly on your PC. According to the author, a 4-minute track can be disassembled in 15 seconds on the RTX 5060; Apple Silicon is also supported.\n\n• 4 models with a total of 28M parameters for Apache 2.0\n• There is a web UI with tool substitution and soundfont preview\n• You can render the result as MP3 or WAV\n• Disadvantage: sometimes the instrument paths get confused, need cleaning\n\nSuitable for quick draft batches in one click.\n\n🔗 Source\n#AI #OpenSource\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-16-23-128Z-eed53fd1.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-16-23-128Z-eed53fd1.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #design"
+    },
+    {
+      "id": 3887,
+      "date": "2026-12-24T21:31:05.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-24T21-31-05-3...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3887,
+      "tags": [],
+      "content": "Сегодня впервые посмотрел «Рокки» (1976).\nИ только сейчас осознал, что этому фильму уже 50 лет. Пятьдесят! Он старше меня.\nУдивительно, как некоторые культовые фильмы умудряются обходить тебя стороной десятилетиями.\nИ знаете, что самое интересное? Это совсем не столько фильм о боксе, сколько история человека, который пытается доказать самому себе, что он чего-то стоит.\nТеперь впереди ещё вся серия. Иногда приятно обнаружить, что у тебя есть целая классная история, которую ты ещё не видел.\nЛучше поздно, чем никогда.\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-24T21-31-05-341Z-b6416ab5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-24T21-31-05-341Z-b6416ab5.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
+      "title_en": "Today I watched Rocky (1976) for the first time.",
+      "content_en": "Today I watched Rocky (1976) for the first time. And only now I realized that this film is already 50 years old. Fifty! He's older than me. It's amazing how some cult films manage to pass you by for decades. And you know what's most interesting? This is not so much a film about boxing as it is the story of a man who is trying to prove to himself that he is worth something. Now there's still a whole series to go.\n\nSometimes it's nice to discover that you have a whole cool story that you haven't seen yet. Better late than never.\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-24T21-31-05-341Z-b6416ab5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-24T21-31-05-341Z-b6416ab5.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
+    },
+    {
       "id": 3886,
       "date": "2026-12-23T23:01:40.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-24T06-41-32-5...",
@@ -5644,85 +5703,6 @@
       "content": "Кажется, Google Colab решил сделать мой день. 😁\n\nЗашёл в настройки среды выполнения — а там NVIDIA A100. Выбрал, запустил проверку и получил подтверждение:\n\n🚀 A100 SXM4 — 40 ГБ VRAM\n⚡️ CUDA 13.0\n🧠 PyTorch 2.11\n\nИ всё это в облаке, без покупки нового железа.\n\nТеперь хочу проверить, какие LLM можно запускать на таком GPU, попробовать квантизацию и поэкспериментировать с AI-агентами.\n\nМоя RTX 3050 с 8 ГБ VRAM пока отдыхает. Посмотрим, что можно выжать из облачных мощностей.\n\nИнтересно, какие модели вы бы первыми запустили на A100?\n\n#AI #GoogleColab #LLM #Python #MachineLearning\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #llm #python #machinelearning #learning #a100 #vram #какие",
       "title_en": "Looks like Google Colab has decided to make my day. 😁",
       "content_en": "Looks like Google Colab has decided to make my day. 😁\n\nI went into the runtime settings - and there was NVIDIA A100. I selected it, ran the check and received confirmation:\n\n🚀 A100 SXM4 – 40 GB VRAM\n⚡️CUDA 13.0\n🧠 PyTorch 2.11\n\nAnd all this in the cloud, without purchasing new hardware.\n\nNow I want to check which LLMs can be run on such a GPU, try quantization and experiment with AI agents.\n\nMy RTX 3050 with 8 GB VRAM is resting for now. Let's see what we can squeeze out of cloud power.\n\nI wonder which models you would launch on the A100 first?\n\n#AI #GoogleColab #LLM #Python #MachineLearning\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #llm #python #machinelearning #learning #a100 #vram #какие"
-    },
-    {
-      "id": 3583,
-      "date": "2026-10-10T11:48:43.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T11-48-45-6...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3583,
-      "tags": [
-        "dump",
-        "devupdate",
-        "telegrambot",
-        "ai",
-        "automation",
-        "opensource",
-        "design",
-        "3d",
-        "telegram"
-      ],
-      "content": "📰 Прокачали генерацию постов, обложек и логику ассистента в DUMP Bot\n\n📌 TL;DR: Комплексный апдейт конвейера публикаций: кинематографичные 3D-обложки для Imagen/FLUX, умная структура постов и экспертный Tone of Voice для ответов в комментариях.\n\nСегодня провели ревизию и прокачали ключевые узлы нашего бота-помощника: от генерации медиа до поведения в дискуссиях под статьями.\n\n👉 Читать полностью в Instant View ⚡️\n\n#DUMP #DevUpdate #TelegramBot #AI #Automation #OpenSource\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T11-48-45-634Z-2d47c786.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T11-48-45-634Z-2d47c786.jpg\n\n## Tags\n\n#telegram-import #live-sync #dump #devupdate #telegrambot #ai #automation #opensource #design #3d #telegram #для #постов #прокачали",
-      "title_en": "📰 We upgraded the generation of posts, covers and assistant logic in DUMP Bot",
-      "content_en": "📰 We upgraded the generation of posts, covers and assistant logic in DUMP Bot\n\n📌 TL;DR: Comprehensive update to the publishing pipeline: cinematic 3D covers for Imagen/FLUX, smart post structure and expert Tone of Voice for responses in comments.\n\nToday we reviewed and upgraded the key components of our assistant bot: from media generation to behavior in discussions under articles.\n\n👉 Read in full in Instant View ⚡️\n\n#DUMP #DevUpdate #TelegramBot #AI #Automation #OpenSource\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T11-48-45-634Z-2d47c786.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T11-48-45-634Z-2d47c786.jpg\n\n## Tags\n\n#telegram-import #live-sync #dump #devupdate #telegrambot #ai #automation #opensource #design #3d #telegram #для #постов #прокачали"
-    },
-    {
-      "id": 3582,
-      "date": "2026-10-10T05:39:20.000Z",
-      "title": "🚀 Microsoft-Decision-1 доступна на OpenRouter",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3582,
-      "tags": [
-        "ai",
-        "openrouter",
-        "llm",
-        "microsoft",
-        "machinelearning",
-        "devtools",
-        "learning",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Новая модель Microsoft-Decision-1 на базе Qwen3.5-9B появилась на OpenRouter, предлагая рекордную точность при экстремальной скорости обработки данных.\n\nMicrosoft представила свою новую модель принятия решений, которая уже доступна разработчикам через OpenRouter. Новинка демонстрирует впечатляющие результаты в бенчмарках и обходит многие передовые аналоги как по производительности, так и по скорости работы.\n\nПосттренировка модели проводилась на базе архитектуры Qwen3.5-9B, что позволило достичь высокой стабильности ответов и минимального процента изменений при вариативных запросах.\n\n* 🔹 Точность: Наивысший показатель среди 36 слепых бенчмарков (около 150 000 вопросов)\n* 🔹 Скорость: В 4.5 раза быстрее ближайшего конкурента и в 35 раз быстрее GPT-6 Sol\n* 🔹 Стабильность: Решения меняются всего на 1.3% при измененных входных данных\n* 🔹 Контекст: Поддержка окна до 32K токенов\n* 🔹 Стоимость: $0.042 за миллион входных токенов, вывод полностью бесплатен\n💡 Почему это важно: Модель предлагает беспрецедентное соотношение скорости и точности для задач автоматизации и принятия решений при минимальных затратах на инфраструктуру.\n\n🔗 Источник\n\n#AI #OpenRouter #LLM #Microsoft #MachineLearning #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #openrouter #llm #microsoft #machinelearning #devtools #learning #tools #при #модель #скорости",
-      "title_en": "🚀 Microsoft-Decision-1 is available on OpenRouter",
-      "content_en": "📌 TL;DR: The new Microsoft-Decision-1 model based on Qwen3.5-9B has arrived on OpenRouter, offering record accuracy at extreme processing speeds.\n\nMicrosoft has unveiled its new decision-making model, which is already available to developers via OpenRouter. The new product demonstrates impressive results in benchmarks and outperforms many advanced analogs in both performance and speed.\n\nPost-training of the model was carried out on the basis of the Qwen3.5-9B architecture, which made it possible to achieve high stability of answers and a minimum percentage of changes for variable queries.\n\n* 🔹 Accuracy: Highest among 36 blind benchmarks (about 150,000 questions)\n* 🔹 Speed: 4.5 times faster than the nearest competitor and 35 times faster than GPT-6 Sol\n* 🔹 Stability: Solutions change by only 1.3% with changed input data\n* 🔹 Context: Support window up to 32K tokens\n* 🔹 Cost: $0.042 per million input tokens, withdrawal is completely free\n💡 Why this is important: The model offers\n\nAn unprecedented balance of speed and accuracy for automation and decision-making tasks with minimal infrastructure costs.\n\n🔗 Source\n\n#AI #OpenRouter #LLM #Microsoft #MachineLearning #DevTools\n## Tags\n\n#telegram-import #live-sync #ai #openrouter #llm #microsoft #machinelearning #devtools #learning #tools #при #модель #скорости"
-    },
-    {
-      "id": 3581,
-      "date": "2026-10-10T05:39:20.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-39-19-1...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3581,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-39-19-169Z-bcfa9e9a.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-39-19-169Z-bcfa9e9a.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-39-19-169Z-bcfa9e9a.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T05-39-19-169Z-bcfa9e9a.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3580,
-      "date": "2026-10-10T05:37:36.000Z",
-      "title": "🎹 Audio-to-MIDI Pro в API от Mirelo",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3580,
-      "tags": [
-        "ai",
-        "audioai",
-        "midi",
-        "musictech",
-        "api",
-        "opensource",
-        "devtools",
-        "backend",
-        "tools",
-        "audio-to-midi",
-        "mirelo"
-      ],
-      "content": "📌 TL;DR: Новый API-сервис преобразует целый музыкальный трек в многоканальный редактируемый MIDI без разделения на дорожки.\n\nКоманда Mirelo открыла доступ к профессиональному инструменту Audio-to-MIDI Pro через API. Разработка позволяет отправить готовый трек целиком и получить разделенные партии для каждого инструмента, включая аккорды, тональность, темп и размер.\n\nТехнология превосходит предыдущую модель MuScriptor, демонстрируя наибольший прирост точности на ударных инструментах. Решение уже используют сторонние разработчики, например в сервисе Convert to MIDI от Riffle Studio.\n\n* 🔹 Выдача по одной MIDI-дорожке на каждый инструмент\n* 🔹 Экспорт в форматах MusicXML и PDF для нотных станов\n* 🔹 Поддержка треков длительностью до 15 минут в одном запросе\n* 🔹 Улучшенная стабильность без зависаний на длинных композициях\n💡 Почему это важно: Инструмент автоматизирует сложный процесс расшифровки музыки, экономя часы ручной работы музыкантам, саунд-продюсерам и разработчикам музыкального софта.\n\n🔗 Источник\n\n#AI #AudioAI #MIDI #MusicTech #API #OpenSource #DevTools\n\n## Tags\n\n#telegram-import #live-sync #ai #audioai #midi #musictech #api #opensource #devtools #backend #tools #audio-to-midi #mirelo #без",
-      "title_en": "🎹 Audio-to-MIDI Pro in Mirelo API",
-      "content_en": "📌 TL;DR: The new API service converts an entire music track into multi-channel editable MIDI without dividing into tracks.\n\nThe Mirelo team has opened access to the professional Audio-to-MIDI Pro tool via API. The development allows you to send the finished track in its entirety and receive separate parts for each instrument, including chords, key, tempo and time signature.\n\nThe technology surpasses the previous MuScriptor model, demonstrating the greatest increase in accuracy on percussion instruments. The solution is already used by third-party developers, for example in the Convert to MIDI service from Riffle Studio.\n\n* 🔹 Outputs one MIDI track for each instrument\n* 🔹 Export in MusicXML and PDF formats for sheet music\n* 🔹 Supports tracks up to 15 minutes in one request\n* 🔹 Improved stability without freezing on long tracks\n💡 Why it's important: The tool automates the complex process of transcribing music, saving musicians, sound producers and music software developers hours of manual work.\n\n🔗 Source\n\n#AI #AudioAI #MIDI #MusicTech #API #OpenSource #DevTools\n## Tags\n\n#telegram-import #live-sync #ai #audioai #midi #musictech #api #opensource #devtools #backend #tools #audio-to-midi #mirelo #без"
     },
     {
       "id": 3456,

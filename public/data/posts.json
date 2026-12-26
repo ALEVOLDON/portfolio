@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "id": 3891,
+      "date": "2026-12-25T21:51:08.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-4...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3891,
+      "tags": [
+        "homelab",
+        "android",
+        "h96max",
+        "monitoring",
+        "design",
+        "mobile"
+      ],
+      "content": "📰 Свой мониторинг для ТВ-приставки H96 Max: нативное Android-приложение и живой виджет\n\nСтаренькая ТВ-приставка H96 Max (Rockchip RK3318, 4 ГБ RAM, Android 11 + Termux) уже давно работает у меня 24/7 как домашний микросервер. На ней крутятся боты, потоковое радио с SD-карты и сбор телеметрии с ИБП ExeGate и холодильника Samsung.\n\nРаньше для присмотра за всем этим хозяйством хватало веб-дашборда H96 Monitor, открытого через браузер. Теперь довёл систему до состояния полноценного инструмента: почистил интерфейс, добавил защиту от случайных сливов адресов на скриншотах и собрал компактный Android-клиент с живым виджетом.\n\n👉 Читать полностью в Instant View ⚡️\n\n#homelab #android #h96max #monitoring\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-415Z-fe50d1cd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-415Z-fe50d1cd.jpg\n\n## Tags\n\n#telegram-import #live-sync #homelab #android #h96max #monitoring #design #mobile",
+      "title_en": "📰 Your own monitoring for the H96 Max TV set-top box: native Android application and live widget",
+      "content_en": "📰 Your own monitoring for the H96 Max TV set-top box: native Android application and live widget\n\nAn old H96 Max TV set-top box (Rockchip RK3318, 4 GB RAM, Android 11 + Termux) has been working for me 24/7 for a long time as a home microserver. It runs bots, streams radio from an SD card, and collects telemetry from an ExeGate UPS and a Samsung refrigerator.\n\nPreviously, the H96 Monitor web dashboard, opened through a browser, was enough to keep an eye on all this. Now I have brought the system to the status of a full-fledged tool: I cleaned the interface, added protection against accidental leaks of addresses in screenshots, and assembled a compact Android client with a live widget.\n\n👉 Read in full in Instant View ⚡️\n\n#homelab #android #h96max #monitoring\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-415Z-fe50d1cd.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-415Z-fe50d1cd.jpg\n\n## Tags\n\n#telegram-import #live-sync #homelab #android #h96max #monitoring #design #mobile"
+    },
+    {
       "id": 3890,
       "date": "2026-12-25T04:28:02.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T04-28-01-6...",
@@ -5682,27 +5701,6 @@
       "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
       "title_en": "Untitled post",
       "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
-    },
-    {
-      "id": 3584,
-      "date": "2026-10-10T12:29:13.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-9...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3584,
-      "tags": [
-        "ai",
-        "googlecolab",
-        "llm",
-        "python",
-        "machinelearning",
-        "learning",
-        "a100",
-        "vram"
-      ],
-      "content": "Кажется, Google Colab решил сделать мой день. 😁\n\nЗашёл в настройки среды выполнения — а там NVIDIA A100. Выбрал, запустил проверку и получил подтверждение:\n\n🚀 A100 SXM4 — 40 ГБ VRAM\n⚡️ CUDA 13.0\n🧠 PyTorch 2.11\n\nИ всё это в облаке, без покупки нового железа.\n\nТеперь хочу проверить, какие LLM можно запускать на таком GPU, попробовать квантизацию и поэкспериментировать с AI-агентами.\n\nМоя RTX 3050 с 8 ГБ VRAM пока отдыхает. Посмотрим, что можно выжать из облачных мощностей.\n\nИнтересно, какие модели вы бы первыми запустили на A100?\n\n#AI #GoogleColab #LLM #Python #MachineLearning\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #llm #python #machinelearning #learning #a100 #vram #какие",
-      "title_en": "Looks like Google Colab has decided to make my day. 😁",
-      "content_en": "Looks like Google Colab has decided to make my day. 😁\n\nI went into the runtime settings - and there was NVIDIA A100. I selected it, ran the check and received confirmation:\n\n🚀 A100 SXM4 – 40 GB VRAM\n⚡️CUDA 13.0\n🧠 PyTorch 2.11\n\nAnd all this in the cloud, without purchasing new hardware.\n\nNow I want to check which LLMs can be run on such a GPU, try quantization and experiment with AI agents.\n\nMy RTX 3050 with 8 GB VRAM is resting for now. Let's see what we can squeeze out of cloud power.\n\nI wonder which models you would launch on the A100 first?\n\n#AI #GoogleColab #LLM #Python #MachineLearning\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-14-978Z-3bd87bc3.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #googlecolab #llm #python #machinelearning #learning #a100 #vram #какие"
     },
     {
       "id": 3456,

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "id": 3892,
+      "date": "2026-12-26T22:45:15.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-0...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3892,
+      "tags": [
+        "google",
+        "cloudrun",
+        "tools",
+        "apps",
+        "cloud"
+      ],
+      "content": "⚡ Виртуальный камин в Antigravity Apps\n\nВ блоге Google Antigravity показали, как собрать интерактивный праздничный камин, кастомизировать его и сразу задеплоить на живой .cloud.run URL.\n\n• Сборка, настройка и публикация в одном потоке через Antigravity Apps\n• Доступны веб-приложение, CLI, IDE, SDK и расширения\n• Итог — готовая ссылка для шаринга\n\nПолного кода в превью нет, но как быстрый тест деплоя на Cloud Run идея годная.\n\n🔗 Источник\n#Google #CloudRun\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-068Z-92b13ad5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-068Z-92b13ad5.jpg\n\n## Tags\n\n#telegram-import #live-sync #google #cloudrun #tools #apps #cloud",
+      "title_en": "⚡ Virtual fireplace in Antigravity Apps",
+      "content_en": "⚡ Virtual fireplace in Antigravity Apps\n\nThe Google Antigravity blog showed how to assemble an interactive holiday fireplace, customize it and immediately deploy it to a live .cloud.run URL.\n\n• Build, configure and publish in one thread via Antigravity Apps\n• Web app, CLI, IDE, SDK and extensions available\n• The result is a ready-made link for sharing\n\nThere is no full code in the preview, but the idea is good as a quick test of deployment on Cloud Run.\n\n🔗 Source\n#Google #CloudRun\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-068Z-92b13ad5.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-068Z-92b13ad5.jpg\n\n## Tags\n\n#telegram-import #live-sync #google #cloudrun #tools #apps #cloud"
+    },
+    {
       "id": 3891,
       "date": "2026-12-25T21:51:08.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-25T21-51-08-4...",
@@ -5689,18 +5707,6 @@
       "content": "📌 TL;DR: Популярный инструмент командной строки получил крупное обновление с закрепленным промптом, плагинами и улучшенным интерфейсом.\n\nКоманда разработчиков выпустила мажорное обновление Antigravity CLI до версии 1.3.3. Релиз привносит множество полезных улучшений для разработчиков, которые активно используют этот инструмент в повседневной работе с LLM и автоматизацией.\n\nГлавный фокус патча сделан на удобстве чтения длинных ответов, расширении экосистемы через плагины и тонкой настройке интерфейса терминала.\n\n• 🔹 Закрепленный промпт: В режиме без мерцания исходный вопрос фиксируется в верхней части экрана при прокрутке длинных ответов с возможностью быстрого возврата.\n• 🔹 Система плагинов: Новая команда /plugin позволяет искать и устанавливать плагины, объединяющие навыки, MCP-серверы, субагенты, правила и хуки.\n• 🔹 Умная детализация: Средний уровень детализации по умолчанию группирует связанные вызовы инструментов и мысли в аккуратные сводки.\n• 🔹 Улучшенный TUI: Оптимизирована работа интерфейса командной строки, включая более плавную работу с командой /diff.\n• 🔹 Нетерпеливые MCP-инструменты: Добавлена поддержка принудительной загрузки через метаданные _meta.\n\n💡 Почему это важно: Обновление делает работу со сложными цепочками вызовов в терминале значительно нагляднее и избавляет от необходимости постоянно скроллить логи вручную.\n\n🔗 Источник\n\n#AI #CLI #OpenSource #DevTools #MCP\n\n## Tags\n\n#telegram-import #live-sync #ai #cli #opensource #devtools #mcp #design #tools #обновление #длинных #инструмент",
       "title_en": "🚀 Antigravity CLI 1.3.3 released",
       "content_en": "📌 TL;DR: The popular command line tool has received a major update with a fixed prompt, plugins and an improved interface.\n\nThe development team has released a major update of Antigravity CLI to version 1.3.3. The release brings many useful improvements for developers who actively use this tool in their daily work with LLM and automation.\n\nThe main focus of the patch is on the ease of reading long answers, expanding the ecosystem through plugins and fine-tuning the terminal interface.\n\n• 🔹 Sticky Prompt: In non-flicker mode, the original question is fixed at the top of the screen when scrolling through long answers with the ability to quickly return. • 🔹 Plugin system: The new /plugin command allows you to search and install plugins that combine skills, MCP servers, subagents, rules and hooks.\n\n• 🔹 Smart granularity: The default Medium granularity level groups related tool calls and thoughts into neat summaries. • 🔹 Improved TUI: The command line interface has been optimized, including a smoother experience with the /diff command. • 🔹 Impatient MCP tools: Added support for forced loading via _meta metadata.\n\n💡 Why this is important: The update makes working with complex call chains in the terminal much clearer and eliminates the need to constantly scroll the logs manually.\n\n🔗 Source\n\n#AI #CLI #OpenSource #DevTools #MCP\n## Tags\n\n#telegram-import #live-sync #ai #cli #opensource #devtools #mcp #design #tools #обновление #длинных #инструмент"
-    },
-    {
-      "id": 3585,
-      "date": "2026-10-10T12:29:13.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-7...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3585,
-      "tags": [],
-      "content": "## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive",
-      "title_en": "Untitled post",
-      "content_en": "##Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg)\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-10T12-29-22-752Z-68af5bb9.jpg\n\n## Tags\n\n#telegram-import #live-sync #post #archive"
     },
     {
       "id": 3456,

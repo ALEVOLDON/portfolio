@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": 3893,
+      "date": "2026-12-27T08:25:10.000Z",
+      "title": "🎧 Запустил JMF Radio в открытом эфире!",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3893,
+      "tags": [
+        "backend",
+        "design",
+        "3d",
+        "pages",
+        "github",
+        "code",
+        "jmf-radio",
+        "radio"
+      ],
+      "content": "Собрал свой 24/7 онлайн-радиоклуб прямо в браузере — с живой 3D-сценой, диджейской стойкой и реальным аудиопотоком.\n\nЧто внутри:\n\n• 3D-клуб в реальном времени (Three.js): свет, лазеры, сцена, танцпол, бар, VIP-зона и 9 ракурсов камеры (от DJ Focus и DJ POV до Cinema Cam).\n• Две деки + микшер (Web Audio API): кроссфейдер, 3-полосный EQ, фильтры, эффекты (filter, echo, reverb, flanger), hot-cue пэды, лупы, джог-колёса и живые VU-метры.\n• Режим RADIO: компактный плеер, очередь треков, пресеты эквалайзера и фильтрация по 5 стилям (Techno & Acid, House & Deep, UK Bass & Breaks, Lo-Fi & Chill, Electro & Synth).\n• 930+ треков в ротации с моего домашнего сервера на Termux — звук льётся напрямую через HTTPS-поток, фронт работает на Cloudflare Pages с автоматическим HTTPS и поддержкой мобилок/PWA.\n\nЗалетать слушать:\n👉 https://jmf-radio.pages.dev\n\n(На старте жмите ENTER CLUB, чтобы браузер включил звук. Работает на ПК и телефоне — на смартфонах автоматом включается облегчённая графика.)\n\nИсходники: https://github.com/ALEVOLDON/jmf-radio\n\nЗаходите, крутите камеры, переключайте стили — и кидайте в комменты, как оно звучит и как крутится на ваших устройствах! 🔥\n\n📢 @dump_dump\n\n## Links\n\n- https://jmf-radio.pages.dev\n- https://github.com/ALEVOLDON/jmf-radio\n\n## Tags\n\n#telegram-import #live-sync #backend #design #3d #pages #github #code #jmf-radio #radio",
+      "title_en": "🎧 Launched JMF Radio on air!",
+      "content_en": "I created my 24/7 online radio club right in the browser - with a live 3D stage, a DJ stand and a real audio stream.\n\nWhat's inside:\n\n• Real-time 3D club (Three.js): lights, lasers, stage, dance floor, bar, VIP area and 9 camera angles (from DJ Focus and DJ POV to Cinema Cam). • Two decks + mixer (Web Audio API): crossfader, 3-band EQ, filters, effects (filter, echo, reverb, flanger), hot-cue pads, loops, jog wheels and live VU meters.\n\n• RADIO mode: compact player, track queue, equalizer presets and filtering by 5 styles (Techno & Acid, House & Deep, UK Bass & Breaks, Lo-Fi & Chill, Electro & Synth). • 930+ tracks in rotation from my home server on Termux - the sound flows directly through an HTTPS stream, the front runs on Cloudflare Pages with automatic HTTPS and mobile/PWA support.\n\nFly in to listen:\n👉 https://jmf-radio.pages.dev\n\n(At the start, press ENTER CLUB so that the browser turns on the sound. Works on a PC and phone - on smartphones, lightweight graphics are automatically turned on.)\n\nSources: https://github.com/ALEVOLDON/jmf-radio\n\nCome in, turn the cameras, switch styles - and comment how it sounds and how it plays on your devices! 🔥\n\n📢 @dump_dump\n## Links\n\n- https://jmf-radio.pages.dev\n- https://github.com/ALEVOLDON/jmf-radio\n\n## Tags\n\n#telegram-import #live-sync #backend #design #3d #pages #github #code #jmf-radio #radio"
+    },
+    {
       "id": 3892,
       "date": "2026-12-26T22:45:15.000Z",
       "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-26T22-45-16-0...",
@@ -5687,26 +5708,6 @@
       "content": "📌 TL;DR: Лидирующий репозиторий на GitHub позволяет ИИ-агентам воссоздавать нужные функции из любых приложений без доступа к исходному коду.\n\nПроект стремительно выбился в тренды GitHub и привлекает огромное внимание разработчиков. Его ключевая идея заключается в том, чтобы дать автономному агенту возможность изучать поведение готового приложения, анализировать его интерфейс и логику работы, а затем генерировать аналогичный функционал с нуля.\n\nТакой подход кардинально меняет привычные процессы разработки и прототипирования. Вместо ручного изучения чужих API и написания интеграций с нуля разработчики получают инструмент, способный автоматизировать анализ чужих программных решений за считанные минуты.\n\n• 🔹 Анализ интерфейсов и логики работы сторонних приложений\n• 🔹 Генерация готового кода для реализации аналогичных функций\n• 🔹 Работа полностью «вслепую» без доступа к оригинальному исходному коду\n• 🔹 Автоматизация рутинных задач при изучении чужих архитектур\n\n💡 Почему это важно: Инструмент стирает привычные границы между разработкой и исследованием готового софта, позволяя агентам брать на себя самую сложную аналитическую работу.\n\n🔗 Источник\n\n#AI #GitHub #OpenSource #DevTools #ReverseEngineering\n\n## Tags\n\n#telegram-import #live-sync #ai #github #opensource #devtools #reverseengineering #backend #tools #готового #чужих #анализ",
       "title_en": "🚀 Reverse Engineer Anything: reverse engineering using AI agents",
       "content_en": "📌 TL;DR: Leading GitHub repository allows AI agents to recreate desired functionality from any application without access to the source code.\n\nThe project has quickly become a GitHub trend and is attracting a lot of attention from developers. Its key idea is to give an autonomous agent the ability to study the behavior of a finished application, analyze its interface and operating logic, and then generate similar functionality from scratch.\n\nThis approach radically changes the usual development and prototyping processes. Instead of manually studying other people's APIs and writing integrations from scratch, developers receive a tool that can automate the analysis of other people's software solutions in a matter of minutes.\n\n• 🔹 Analysis of interfaces and operating logic of third-party applications\n• 🔹 Generation of ready-made code to implement similar functions\n• 🔹 Working completely “blindly” without access to the original source code\n• 🔹 Automation of routine tasks when studying foreign architectures\n\n💡 Why this is important: The tool erases the usual boundaries between the development and research of ready-made software, allowing agents to take on the most complex analytical work.\n\n🔗 Source\n\n#AI #GitHub #OpenSource #DevTools #ReverseEngineering\n## Tags\n\n#telegram-import #live-sync #ai #github #opensource #devtools #reverseengineering #backend #tools #готового #чужих #анализ"
-    },
-    {
-      "id": 3586,
-      "date": "2026-10-11T06:26:39.000Z",
-      "title": "🚀 Вышел Antigravity CLI 1.3.3",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3586,
-      "tags": [
-        "ai",
-        "cli",
-        "opensource",
-        "devtools",
-        "mcp",
-        "design",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Популярный инструмент командной строки получил крупное обновление с закрепленным промптом, плагинами и улучшенным интерфейсом.\n\nКоманда разработчиков выпустила мажорное обновление Antigravity CLI до версии 1.3.3. Релиз привносит множество полезных улучшений для разработчиков, которые активно используют этот инструмент в повседневной работе с LLM и автоматизацией.\n\nГлавный фокус патча сделан на удобстве чтения длинных ответов, расширении экосистемы через плагины и тонкой настройке интерфейса терминала.\n\n• 🔹 Закрепленный промпт: В режиме без мерцания исходный вопрос фиксируется в верхней части экрана при прокрутке длинных ответов с возможностью быстрого возврата.\n• 🔹 Система плагинов: Новая команда /plugin позволяет искать и устанавливать плагины, объединяющие навыки, MCP-серверы, субагенты, правила и хуки.\n• 🔹 Умная детализация: Средний уровень детализации по умолчанию группирует связанные вызовы инструментов и мысли в аккуратные сводки.\n• 🔹 Улучшенный TUI: Оптимизирована работа интерфейса командной строки, включая более плавную работу с командой /diff.\n• 🔹 Нетерпеливые MCP-инструменты: Добавлена поддержка принудительной загрузки через метаданные _meta.\n\n💡 Почему это важно: Обновление делает работу со сложными цепочками вызовов в терминале значительно нагляднее и избавляет от необходимости постоянно скроллить логи вручную.\n\n🔗 Источник\n\n#AI #CLI #OpenSource #DevTools #MCP\n\n## Tags\n\n#telegram-import #live-sync #ai #cli #opensource #devtools #mcp #design #tools #обновление #длинных #инструмент",
-      "title_en": "🚀 Antigravity CLI 1.3.3 released",
-      "content_en": "📌 TL;DR: The popular command line tool has received a major update with a fixed prompt, plugins and an improved interface.\n\nThe development team has released a major update of Antigravity CLI to version 1.3.3. The release brings many useful improvements for developers who actively use this tool in their daily work with LLM and automation.\n\nThe main focus of the patch is on the ease of reading long answers, expanding the ecosystem through plugins and fine-tuning the terminal interface.\n\n• 🔹 Sticky Prompt: In non-flicker mode, the original question is fixed at the top of the screen when scrolling through long answers with the ability to quickly return. • 🔹 Plugin system: The new /plugin command allows you to search and install plugins that combine skills, MCP servers, subagents, rules and hooks.\n\n• 🔹 Smart granularity: The default Medium granularity level groups related tool calls and thoughts into neat summaries. • 🔹 Improved TUI: The command line interface has been optimized, including a smoother experience with the /diff command. • 🔹 Impatient MCP tools: Added support for forced loading via _meta metadata.\n\n💡 Why this is important: The update makes working with complex call chains in the terminal much clearer and eliminates the need to constantly scroll the logs manually.\n\n🔗 Source\n\n#AI #CLI #OpenSource #DevTools #MCP\n## Tags\n\n#telegram-import #live-sync #ai #cli #opensource #devtools #mcp #design #tools #обновление #длинных #инструмент"
     },
     {
       "id": 3456,

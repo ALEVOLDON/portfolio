@@ -1,6 +1,77 @@
 {
   "posts": [
     {
+      "id": 3897,
+      "date": "2026-12-30T00:08:48.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-30T00-08-47-9...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3897,
+      "tags": [
+        "arduino",
+        "diy",
+        "design",
+        "audio"
+      ],
+      "content": "🛠 DIY-синтезатор на Arduino и Web Audio\n\nНа Arduino Project Hub собрали синтезатор, который превращает движения в звук прямо в браузере. Плата шлёт телеметрию по socket.io, а app.js генерирует аккорды и арпеджио.\n\n• Железо: UNO Q 2GB, Modulino Joystick, Buttons, Knob и Distance\n• 9 ладов: от Major и Dorian до Blues и пентатоники\n• Web Audio с пресетами Warm Pad и Pluck: ADSR, фильтр, drive, chorus, delay и reverb\n\nКод под CC0 — удобно взять как базу под свои опыты со звуком.\n\n🔗 Источник\n#Arduino #DIY\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-30T00-08-47-961Z-63229dad.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-30T00-08-47-961Z-63229dad.jpg\n\n## Tags\n\n#telegram-import #live-sync #arduino #diy #design #audio",
+      "title_en": "🛠 DIY synthesizer on Arduino and Web Audio",
+      "content_en": "🛠 DIY synthesizer on Arduino and Web Audio\n\nThe Arduino Project Hub has built a synthesizer that turns movements into sound right in the browser. The board sends telemetry via socket.io, and app.js generates chords and arpeggios.\n\n• Hardware: UNO Q 2GB, Modulino Joystick, Buttons, Knob and Distance\n• 9 frets: from Major and Dorian to Blues and Pentatonic scale\n• Web Audio with Warm Pad and Pluck presets: ADSR, filter, drive, chorus, delay and reverb\n\nThe code under CC0 is convenient to use as a base for your experiments with sound.\n\n🔗 Source\n#Arduino #DIY\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-30T00-08-47-961Z-63229dad.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-30T00-08-47-961Z-63229dad.jpg\n\n## Tags\n\n#telegram-import #live-sync #arduino #diy #design #audio"
+    },
+    {
+      "id": 3896,
+      "date": "2026-12-29T20:18:58.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-18-57-6...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3896,
+      "tags": [
+        "ai",
+        "nvidia",
+        "backend",
+        "learning"
+      ],
+      "content": "🛠 Самостоятельные курсы NVIDIA по deep learning\n\nНа странице собраны онлайн-курсы в формате self-paced: NVIDIA заявляет, что настроить end-to-end проект или отдельную технику разработки можно примерно за два часа — в любое время и с обычного компьютера, нужен только интернет.\n\nХороший вариант, если хочется закрыть конкретный пробел по AI за один вечер и не подстраиваться под расписание. Список самих курсов и условия доступа лучше проверять прямо на странице — в выгрузке виден в основном каталог продуктов (DGX Cloud, NVIDIA APIs, NGC).\n\n🔗 Источник\n#AI #NVIDIA\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-18-57-650Z-09e3c7f0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-18-57-650Z-09e3c7f0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #nvidia #backend #learning",
+      "title_en": "🛠 NVIDIA self-paced courses on deep learning",
+      "content_en": "🛠 NVIDIA self-paced courses on deep learning\n\nThe page contains online courses in self-paced format: NVIDIA states that you can set up an end-to-end project or a separate development technique in about two hours - at any time and from a regular computer, you only need the Internet.\n\nA good option if you want to close a specific AI gap in one evening and not have to adjust to your schedule. It is better to check the list of courses themselves and access conditions directly on the page - the download mainly shows the product catalog (DGX Cloud, NVIDIA APIs, NGC).\n\n🔗 Source\n#AI #NVIDIA\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-18-57-650Z-09e3c7f0.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-18-57-650Z-09e3c7f0.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #nvidia #backend #learning"
+    },
+    {
+      "id": 3895,
+      "date": "2026-12-29T20:15:48.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-48-3...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3895,
+      "tags": [
+        "ai",
+        "security",
+        "gemini",
+        "google"
+      ],
+      "content": "📰 Из тестовой среды Google утек код Gemini 4\n\n24–25 декабря 2026 года злоумышленник попал в изолированное облачное тестовое окружение Google через уязвимость с учётными данными сотрудника и скопировал код версий Gemini 4 Hydrogen и Gemini 4 Carbon.\n\nПо заявлению Google, доступ закрыли: следов подмены моделей, инсайдеров или утечки пользовательских и обучающих данных нет. Невыпущенные модели не задеты. Компания отмечает волну атак на ИИ-лаборатории ради дистилляции и кражи кода и защищается через anti-distillation sampling и SAIF.\n\n🔗 Источник\n#AI #Security\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-48-380Z-e4fc97ec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-48-380Z-e4fc97ec.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #gemini #google",
+      "title_en": "📰 Gemini 4 code leaked from Google's test environment",
+      "content_en": "📰 Gemini 4 code leaked from Google's test environment\n\nOn December 24–25, 2026, an attacker entered Google's isolated cloud test environment through a vulnerability with employee credentials and copied the code of the Gemini 4 Hydrogen and Gemini 4 Carbon versions.\n\nAccording to Google, access was closed: there are no signs of substitution of models, insiders or leakage of user and training data. Unreleased models are not affected. The company notes a wave of attacks on AI laboratories for the sake of distillation and code theft and is defending itself through anti-distillation sampling and SAIF.\n\n🔗 Source\n#AI #Security\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-48-380Z-e4fc97ec.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-48-380Z-e4fc97ec.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #security #gemini #google"
+    },
+    {
+      "id": 3894,
+      "date": "2026-12-29T20:15:33.000Z",
+      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-33-2...",
+      "channel": "DUMP // ИИ, разработка и автоматизация",
+      "telegram_chat_id": -1001329670526,
+      "telegram_message_id": 3894,
+      "tags": [
+        "ai",
+        "codex",
+        "backend",
+        "design",
+        "job",
+        "learning",
+        "openai"
+      ],
+      "content": "🛠 OpenAI Academy: треки по Codex и API\n\nПортал OpenAI с курсами, эфирами и записями воркшопов — не только про промпты, но и про разработку с агентами.\n\n• Build with AI — Codex и OpenAI API\n• Apply AI at Work — воркфлоу и задачи агентам\n• Lead AI Adoption — план и стратегия внедрения\n• В записях есть Codex bootcamp 301 и настройка агентов для разработчиков\n\nУдобно сразу идти в технические треки и смотреть записи без привязки к эфирам.\n\n🔗 Источник\n#AI #Codex\n\n📢 @dump_dump\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-33-205Z-6e94d79d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-33-205Z-6e94d79d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #codex #backend #design #job #learning #openai",
+      "title_en": "🛠 OpenAI Academy: tracks by Codex and API",
+      "content_en": "🛠 OpenAI Academy: tracks by Codex and API\n\nOpenAI portal with courses, broadcasts and recordings of workshops - not only about prompts, but also about development with agents.\n\n• Build with AI - Codex and OpenAI API\n• Apply AI at Work - work flow and tasks for agents\n• Lead AI Adoption - implementation plan and strategy\n• The entries include Codex bootcamp 301 and setting up agents for developers\n\nIt’s convenient to immediately go to the technical tracks and watch recordings without reference to the broadcasts.\n\n🔗 Source\n#AI #Codex\n\n📢 @dump_dump\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-33-205Z-6e94d79d.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/12/2026-12-29T20-15-33-205Z-6e94d79d.jpg\n\n## Tags\n\n#telegram-import #live-sync #ai #codex #backend #design #job #learning #openai"
+    },
+    {
       "id": 3893,
       "date": "2026-12-27T08:25:10.000Z",
       "title": "🎧 Запустил JMF Radio в открытом эфире!",
@@ -5626,88 +5697,6 @@
       "content": "📌 TL;DR: Известный техблогер Дэвид Ондрей предлагает кардинально сменить парадигму разработки и перейти от ручного написания кода к проектированию автономных фабрик программного обеспечения.\n\nВ современной разработке с развитием LLM и агентированных систем классическое кодирование уходит на второй план. Фокус смещается с написания строк кода на создание пайплайнов, систем валидации и архитектурных фреймворков, которые генерируют софт автоматически.\n\nКонцепция Software Factories позволяет инженерам выступать в роли архитекторов и управленцев ИИ-агентами, контролируя качество и логику работы системы на верхнем уровне, а не увязая в рутинной отладке синтаксиса.\n\n• 🔹 Проектирование архитектуры вместо ручного написания кода\n• 🔹 Делегирование рутинных задач автономным агентам\n• 🔹 Фокус на интеграции, тестировании и контроле качества\n• 🔹 Масштабирование разработки за счет автоматизации пайплайнов\n\n💡 Почему это важно: Разработчикам пора адаптироваться к новой реальности, где ценность специалиста измеряется не объемом написанного кода, а способностью выстраивать эффективные системы автоматизации.\n\n🔗 Источник\n\n#AI #SoftwareEngineering #Automation #DevTools #FutureOfWork\n\n## Tags\n\n#telegram-import #live-sync #ai #softwareengineering #automation #devtools #futureofwork #design #tools #кода #написания #автоматизации",
       "title_en": "🚀 Stop coding, build Software Factories instead",
       "content_en": "📌 TL;DR: Well-known tech blogger David Ondrej proposes to radically change the development paradigm and move from manually writing code to designing autonomous software factories.\n\nIn modern development, with the development of LLM and agent-based systems, classical coding is fading into the background. The focus shifts from writing lines of code to creating pipelines, validation systems and architectural frameworks that generate software automatically.\n\nThe Software Factories concept allows engineers to act as architects and managers of AI agents, controlling the quality and logic of the system at the top level, rather than getting bogged down in routine syntax debugging.\n\n• 🔹Architecture design instead of manual coding\n• 🔹Delegation of routine tasks to autonomous agents\n• 🔹 Focus on integration, testing and quality control\n• 🔹 Scaling development by automating pipelines\n\n💡 Why this is important: It’s time for developers to adapt to the new reality, where the value of a specialist is measured not by the amount of code written, but by the ability to build effective automation systems.\n\n🔗 Source\n\n#AI #SoftwareEngineering #Automation #DevTools #FutureOfWork\n## Tags\n\n#telegram-import #live-sync #ai #softwareengineering #automation #devtools #futureofwork #design #tools #кода #написания #автоматизации"
-    },
-    {
-      "id": 3590,
-      "date": "2026-10-12T16:50:33.000Z",
-      "title": "🤖 AI Feels Like Addiction",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3590,
-      "tags": [
-        "ai",
-        "productivity",
-        "techtrends",
-        "psychology",
-        "llm",
-        "devlife"
-      ],
-      "content": "📌 TL;DR: Известный тех-блогер Traversy Media поделился личным опытом взаимодействия с генеративным AI и проблемами психологической зависимости от технологий.\n\nСовременные LLM и инструменты автоматизации стали настолько мощными, что многие разработчики и энтузиасты поймали себя на своеобразной зависимости от постоянного использования ИИ. Блогер Traversy Media разбирает эту тему изнутри, поднимая важные вопросы о балансе между продуктивностью и когнитивной разгрузкой.\n\nВ видео обсуждается, как постоянный поиск новых моделей, генерация кода и делегирование рутины нейросетям меняют наши привычки. Грань между полезным инструментом и замещением собственных мыслительных процессов становится все тоньше.\n\n• 🔹 Психологические аспекты взаимодействия с генеративным AI\n• 🔹 Риски снижения навыков самостоятельного решения задач\n• 🔹 Поиск баланса между эффективностью и сохранением когнитивной независимости\n\n💡 Почему это важно: Индустрия стремительно двидется к гипер-автоматизации, но разработчикам и инженерам критически важно сохранять критическое мышление и не превращать инструменты в костыли.\n\n🔗 Источник\n\n#AI #Productivity #TechTrends #Psychology #LLM #DevLife\n\n## Tags\n\n#telegram-import #live-sync #ai #productivity #techtrends #psychology #llm #devlife #между #важно #взаимодействия",
-      "title_en": "🤖 AI Feels Like Addiction",
-      "content_en": "📌 TL;DR: Well-known tech blogger Traversy Media shared his personal experience of interacting with generative AI and the problems of psychological dependence on technology.\n\nModern LLMs and automation tools have become so powerful that many developers and enthusiasts have found themselves addicted to the constant use of AI. Blogger Traversy Media breaks down this topic from the inside out, raising important questions about the balance between productivity and cognitive load.\n\nThe video discusses how constantly searching for new patterns, generating code, and delegating routines to neural networks is changing our habits. The line between a useful tool and replacing one's own thought processes is becoming thinner.\n\n• 🔹 Psychological aspects of interaction with generative AI\n• 🔹 Risks of reducing independent problem solving skills\n• 🔹 Finding a balance between efficiency and maintaining cognitive independence\n\n💡 Why this matters: The industry is rapidly moving towards hyper-automation, but it is critical for developers and engineers to maintain critical thinking and not turn tools into crutches.\n\n🔗 Source\n\n#AI #Productivity #TechTrends #Psychology #LLM #DevLife\n## Tags\n\n#telegram-import #live-sync #ai #productivity #techtrends #psychology #llm #devlife #между #важно #взаимодействия"
-    },
-    {
-      "id": 3589,
-      "date": "2026-10-11T07:39:45.000Z",
-      "title": "![Post cover](https://alevoldon.com/media/telegram/2026/10/2026-10-11T07-39-44-1...",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3589,
-      "tags": [
-        "maxmsp",
-        "generativeart",
-        "audioprogramming",
-        "javascript",
-        "dsp",
-        "tech",
-        "frontend"
-      ],
-      "content": "📰 Max 9.2: JavaScript, аудио и GPU в одной среде\n\nКомпания Cycling ’74 выпустила масштабное обновление своей среды визуального программирования — Max 9.2.0. Новая версия стирает границы между музыкальным софтом, веб-технологиями и аппаратным ускорением графики, открывая беспрецедентные возможности для разработчиков гибридных мультимедийных систем.\n\n👉 Читать полностью в Instant View ⚡️\n\n#MaxMSP #GenerativeArt #AudioProgramming #JavaScript #DSP #Tech\n\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-11T07-39-44-198Z-53114de4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-11T07-39-44-198Z-53114de4.jpg\n\n## Tags\n\n#telegram-import #live-sync #maxmsp #generativeart #audioprogramming #javascript #dsp #tech #frontend",
-      "title_en": "📰 Max 9.2: JavaScript, audio and GPU in one environment",
-      "content_en": "📰 Max 9.2: JavaScript, audio and GPU in one environment\n\nCycling ’74 has released a major update to its visual programming environment, Max 9.2.0. The new version blurs the boundaries between music software, web technologies and hardware graphics acceleration, opening up unprecedented opportunities for developers of hybrid multimedia systems.\n\n👉 Read in full in Instant View ⚡️\n\n#MaxMSP #GenerativeArt #AudioProgramming #JavaScript #DSP #Tech\n## Media\n\n- [photo](https://alevoldon.com/media/telegram/2026/10/2026-10-11T07-39-44-198Z-53114de4.jpg)\n\n## Links\n\n- https://alevoldon.com/media/telegram/2026/10/2026-10-11T07-39-44-198Z-53114de4.jpg\n\n## Tags\n\n#telegram-import #live-sync #maxmsp #generativeart #audioprogramming #javascript #dsp #tech #frontend"
-    },
-    {
-      "id": 3588,
-      "date": "2026-10-11T06:37:19.000Z",
-      "title": "🚀 Запуск массивных LLM на слабом железе с AirLLM",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3588,
-      "tags": [
-        "ai",
-        "opensource",
-        "llm",
-        "devtools",
-        "machinelearning",
-        "design",
-        "learning",
-        "tools",
-        "airllm",
-        "llama"
-      ],
-      "content": "📌 TL;DR: Open-source инструмент AirLLM позволяет запускать гигантские модели вроде Llama 3.1 405B на видеокартах всего с 8 ГБ VRAM без квантования.\n\nПроблема нехватки видеопамяти для локального запуска тяжелых нейросетей долгое время оставалась главным барьером для разработчиков и энтузиастов. Проект AirLLM радикально меняет подход к инференсу, доказывая, что мощный GPU больше не является обязательным условием для работы с передовым искусственным интеллектом.\n\nСекрет технологии заключается в поэлементном вычислении (Layer-wise Inference). Вместо того чтобы удерживать всю модель в памяти целиком, AirLLM загружает, обрабатывает и выгружает слои нейросети по очереди. Это позволяет эффективно использовать доступные ресурсы и открывает новые возможности для локального тестирования сложных архитектур.\n\n• 🔹 Поддержка флагманских моделей: Llama, Qwen и Mistral\n• 🔹 Работа с гигантами: модель на 70B запускается на 4 ГБ VRAM, а 405B — на 8 ГБ\n• 🔹 Отсутствие обязательного квантования по умолчанию\n• 🔹 Кроссплатформенность: Linux, Windows и macOS\n\n💡 Почему это важно: Разработчики и исследователи могут запускать локально тяжелые языковые модели для экспериментов и продакшена без необходимости инвестировать в дорогие серверные видеокарты.\n\n🔗 Источник\n\n#AI #OpenSource #LLM #DevTools #MachineLearning\n\n## Tags\n\n#telegram-import #live-sync #ai #opensource #llm #devtools #machinelearning #design #learning #tools #для #airllm #llama",
-      "title_en": "🚀 Run massive LLMs on weak hardware with AirLLM",
-      "content_en": "📌 TL;DR: The open-source tool AirLLM allows you to run giant models like Llama 3.1 405B on video cards with only 8 GB VRAM without quantization.\n\nThe problem of insufficient video memory for local launch of heavy neural networks has long remained the main barrier for developers and enthusiasts. The AirLLM project radically changes the approach to inference, proving that a powerful GPU is no longer a prerequisite for working with advanced artificial intelligence.\n\nThe secret of the technology lies in element-wise calculation (Layer-wise Inference). Instead of holding the entire model in memory, AirLLM loads, processes, and unloads neural network layers one at a time. This allows efficient use of available resources and opens up new opportunities for local testing of complex architectures.\n\n• 🔹 Supports flagship models: Llama, Qwen and Mistral\n• 🔹 Working with giants: the 70B model runs on 4 GB VRAM, and the 405B on 8 GB\n• 🔹No mandatory quantization by default\n• 🔹 Cross-platform: Linux, Windows and macOS\n\n💡 Why it matters: Developers and researchers can run heavy language models locally for experimentation and production without having to invest in expensive server graphics cards.\n\n🔗 Source\n\n#AI #OpenSource #LLM #DevTools #MachineLearning\n## Tags\n\n#telegram-import #live-sync #ai #opensource #llm #devtools #machinelearning #design #learning #tools #для #airllm #llama"
-    },
-    {
-      "id": 3587,
-      "date": "2026-10-11T06:36:18.000Z",
-      "title": "🚀 Reverse Engineer Anything: реверс-инжиниринг силами ИИ-агентов",
-      "channel": "DUMP // AI & DEV",
-      "telegram_chat_id": -1001329670526,
-      "telegram_message_id": 3587,
-      "tags": [
-        "ai",
-        "github",
-        "opensource",
-        "devtools",
-        "reverseengineering",
-        "backend",
-        "tools"
-      ],
-      "content": "📌 TL;DR: Лидирующий репозиторий на GitHub позволяет ИИ-агентам воссоздавать нужные функции из любых приложений без доступа к исходному коду.\n\nПроект стремительно выбился в тренды GitHub и привлекает огромное внимание разработчиков. Его ключевая идея заключается в том, чтобы дать автономному агенту возможность изучать поведение готового приложения, анализировать его интерфейс и логику работы, а затем генерировать аналогичный функционал с нуля.\n\nТакой подход кардинально меняет привычные процессы разработки и прототипирования. Вместо ручного изучения чужих API и написания интеграций с нуля разработчики получают инструмент, способный автоматизировать анализ чужих программных решений за считанные минуты.\n\n• 🔹 Анализ интерфейсов и логики работы сторонних приложений\n• 🔹 Генерация готового кода для реализации аналогичных функций\n• 🔹 Работа полностью «вслепую» без доступа к оригинальному исходному коду\n• 🔹 Автоматизация рутинных задач при изучении чужих архитектур\n\n💡 Почему это важно: Инструмент стирает привычные границы между разработкой и исследованием готового софта, позволяя агентам брать на себя самую сложную аналитическую работу.\n\n🔗 Источник\n\n#AI #GitHub #OpenSource #DevTools #ReverseEngineering\n\n## Tags\n\n#telegram-import #live-sync #ai #github #opensource #devtools #reverseengineering #backend #tools #готового #чужих #анализ",
-      "title_en": "🚀 Reverse Engineer Anything: reverse engineering using AI agents",
-      "content_en": "📌 TL;DR: Leading GitHub repository allows AI agents to recreate desired functionality from any application without access to the source code.\n\nThe project has quickly become a GitHub trend and is attracting a lot of attention from developers. Its key idea is to give an autonomous agent the ability to study the behavior of a finished application, analyze its interface and operating logic, and then generate similar functionality from scratch.\n\nThis approach radically changes the usual development and prototyping processes. Instead of manually studying other people's APIs and writing integrations from scratch, developers receive a tool that can automate the analysis of other people's software solutions in a matter of minutes.\n\n• 🔹 Analysis of interfaces and operating logic of third-party applications\n• 🔹 Generation of ready-made code to implement similar functions\n• 🔹 Working completely “blindly” without access to the original source code\n• 🔹 Automation of routine tasks when studying foreign architectures\n\n💡 Why this is important: The tool erases the usual boundaries between the development and research of ready-made software, allowing agents to take on the most complex analytical work.\n\n🔗 Source\n\n#AI #GitHub #OpenSource #DevTools #ReverseEngineering\n## Tags\n\n#telegram-import #live-sync #ai #github #opensource #devtools #reverseengineering #backend #tools #готового #чужих #анализ"
     },
     {
       "id": 3456,
